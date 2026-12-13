@@ -104,7 +104,8 @@ Listas ordena só as estratégias que a coleção já monta. A ordem usa o main:
 - #4 Ema Domain: 72 · coleção completa · 7 cartas do main dependem do oponente.
 - #5 Ema Hate Extra: 69 · coleção completa · 8 cartas do main dependem do oponente.
 - #6 Ema Break: 66 · coleção completa · 9 cartas do main dependem do oponente.
-- #7 Ema Handtrap: 60 · coleção completa · 11 cartas do main dependem do oponente.
+- #7 Ema Zaborg Handtrap: 63 · coleção completa · 10 cartas do main dependem do oponente.
+- #8 Ema Handtrap: 60 · coleção completa · 11 cartas do main dependem do oponente.
 
 ## Variações futuras
 
