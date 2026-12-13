@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monarca — Ema Domain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #0a0908;
+      --bg-panel: #15110e;
+      --bg-lift: #1d1813;
+      --gold: #c9a227;
+      --gold-soft: #e6c86a;
+      --ink: #f3ebe0;
+      --muted: #a89a88;
+      --line: rgba(201, 162, 39, 0.28);
+      --out: #c43c3c;
+      --in: #2f9e6b;
+      --card-w: 108px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Spectral", Georgia, serif;
+      background:
+        radial-gradient(900px 480px at 12% -8%, rgba(155, 44, 44, 0.22), transparent 55%),
+        radial-gradient(700px 420px at 90% 0%, rgba(201, 162, 39, 0.12), transparent 50%),
+        linear-gradient(180deg, #120f0c 0%, var(--bg-deep) 45%, #080706 100%);
+      min-height: 100vh;
+    }
+    .wrap {
+      width: min(1100px, calc(100% - 1.5rem));
+      margin: 0 auto;
+      padding: 1.25rem 0 3.5rem;
+    }
+
+    /* 1) Cabeçalho */
+    .top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1rem;
+    }
+    .brand {
+      margin: 0;
+      font-family: "Cinzel", serif;
+      font-weight: 900;
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      letter-spacing: 0.06em;
+      color: var(--gold-soft);
+      line-height: 1;
+    }
+    .brand small {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-family: "Cinzel", serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      padding: 0.55rem 0.8rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .tab:hover { color: var(--ink); border-color: var(--line); }
+    .tab.active {
+      color: #1a1208;
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+
+    /* 2) Escolha de lista (só no Deck) */
+    .toolbar {
+      display: none;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    body[data-panel="deck"] .toolbar {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+    }
+    @media (max-width: 860px) {
+      body[data-panel="deck"] .toolbar { grid-template-columns: 1fr; }
+    }
+    .toolbar-block {
+      background: rgba(21, 17, 14, 0.85);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 0.75rem 0.9rem;
+    }
+    .toolbar-label {
+      margin: 0 0 0.55rem;
+      font-family: "Cinzel", serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .pill {
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .pill small {
+      display: block;
+      color: var(--muted);
+      font-size: 0.75rem;
+      margin-top: 0.1rem;
+    }
+    .pill:hover { border-color: var(--gold); }
+    .pill.active {
+      border-color: var(--gold);
+      background: rgba(201, 162, 39, 0.14);
+      color: var(--gold-soft);
+    }
+    .plan-row .pill { font-family: "Cinzel", serif; font-size: 0.75rem; letter-spacing: 0.06em; }
+    .plan-hint {
+      margin: 0.65rem 0 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.4;
+    }
+
+    /* 3) Conteúdo */
+    .panel { display: none !important; }
+    .panel.active { display: block !important; }
+    .deck-head h1 {
+      margin: 0 0 0.35rem;
+      font-family: "Cinzel", serif;
+      font-size: 1.45rem;
+      color: var(--gold-soft);
+    }
+    .deck-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 62ch;
+      line-height: 1.4;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.85rem 0 1.2rem;
+    }
+    .chip {
+      border: 1px solid var(--line);
+      background: rgba(29, 24, 19, 0.7);
+      color: var(--gold-soft);
+      font-size: 0.78rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    .section {
+      margin-top: 1.4rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--line);
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-family: "Cinzel", serif;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+    }
+    .section-head span { color: var(--muted); font-size: 0.88rem; }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin: 0 0 0.85rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .legend i {
+      display: inline-block;
+      width: 0.85rem;
+      height: 0.85rem;
+      border-radius: 3px;
+      margin-right: 0.3rem;
+      vertical-align: -1px;
+    }
+    .legend .out { border: 2px solid var(--out); background: rgba(196, 60, 60, 0.15); }
+    .legend .in { border: 2px solid var(--in); background: rgba(47, 158, 107, 0.15); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(var(--card-w), 1fr));
+      gap: 0.65rem;
+    }
+    .card {
+      position: relative;
+      border: 1px solid var(--line);
+      background: linear-gradient(165deg, var(--bg-lift), var(--bg-panel));
+      border-radius: 8px;
+      overflow: hidden;
+      padding: 0;
+      cursor: pointer;
+      text-align: left;
+      color: inherit;
+      font: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .card.can-out {
+      border: 2px solid var(--out);
+      box-shadow: 0 0 14px rgba(196, 60, 60, 0.22);
+    }
+    .card.can-in {
+      border: 2px solid var(--in);
+      box-shadow: 0 0 14px rgba(47, 158, 107, 0.2);
+    }
+    .card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 59 / 86;
+      object-fit: cover;
+      background: #0d0b09;
+    }
+    .card .qty {
+      position: absolute;
+      top: 0.3rem;
+      left: 0.3rem;
+      min-width: 1.4rem;
+      text-align: center;
+      background: rgba(10, 8, 6, 0.88);
+      border: 1px solid var(--gold);
+      color: var(--gold-soft);
+      font-family: "Cinzel", serif;
+      font-size: 0.75rem;
+      padding: 0.08rem 0.28rem;
+      border-radius: 4px;
+    }
+    .card .badge {
+      position: absolute;
+      top: 0.3rem;
+      right: 0.3rem;
+      font-family: "Cinzel", serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.04em;
+      padding: 0.12rem 0.32rem;
+      border-radius: 4px;
+    }
+    .badge.out { background: rgba(120, 20, 20, 0.92); border: 1px solid #e05555; color: #ffd4d4; }
+    .badge.in { background: rgba(16, 70, 45, 0.92); border: 1px solid #45c487; color: #d4ffe8; }
+    .card-name {
+      padding: 0.4rem 0.4rem 0.5rem;
+      font-size: 0.76rem;
+      line-height: 1.2;
+      min-height: 2.3em;
+    }
+    .card .sub {
+      display: block;
+      padding: 0 0.4rem 0.45rem;
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+    .card.short { border-color: var(--out); }
+
+    .empty-extra {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .combo {
+      border: 1px solid var(--line);
+      background: rgba(21, 17, 14, 0.75);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 0.85rem;
+    }
+    .combo h3 {
+      margin: 0 0 0.35rem;
+      font-family: "Cinzel", serif;
+      font-size: 1rem;
+      color: var(--gold-soft);
+    }
+    .combo > p { margin: 0; color: var(--muted); }
+    .combo-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+      gap: 0.5rem;
+      margin: 0.75rem 0 0.4rem;
+    }
+    .combo-cards .card { cursor: default; }
+    .combo-role {
+      display: block;
+      padding: 0 0.35rem 0.4rem;
+      font-size: 0.66rem;
+      color: var(--gold);
+      line-height: 1.2;
+    }
+    .combo ol {
+      margin: 0.45rem 0 0;
+      padding-left: 1.15rem;
+      color: var(--muted);
+    }
+    .notes { margin: 0.5rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+    .notes li { margin-bottom: 0.25rem; }
+
+    .shop-item {
+      border: 1px solid var(--line);
+      background: rgba(21, 17, 14, 0.75);
+      border-radius: 12px;
+      padding: 0.9rem;
+      margin-bottom: 0.75rem;
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      gap: 0.85rem;
+    }
+    .shop-item .prio {
+      display: inline-block;
+      font-family: "Cinzel", serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.08em;
+      padding: 0.12rem 0.4rem;
+      border-radius: 4px;
+      margin-bottom: 0.35rem;
+      border: 1px solid var(--gold);
+      color: var(--gold-soft);
+      background: rgba(201, 162, 39, 0.12);
+    }
+    .shop-item .prio.p2 {
+      border-color: var(--muted);
+      color: var(--muted);
+      background: transparent;
+    }
+    .shop-item h3 {
+      margin: 0 0 0.25rem;
+      font-family: "Cinzel", serif;
+      font-size: 1rem;
+      color: var(--gold-soft);
+    }
+    .shop-item .why { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.35; }
+    .shop-item .need {
+      margin: 0.35rem 0 0;
+      font-size: 0.82rem;
+      color: var(--gold);
+    }
+    .shop-subs {
+      margin-top: 0.65rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid rgba(201, 162, 39, 0.15);
+    }
+    .shop-subs > span {
+      display: block;
+      margin-bottom: 0.4rem;
+      font-family: "Cinzel", serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+    .shop-subs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+      gap: 0.45rem;
+    }
+    .shop-subs .card { cursor: default; }
+    .shop-skip {
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+    @media (max-width: 560px) {
+      .shop-item { grid-template-columns: 1fr; }
+      .shop-item > .card { max-width: 120px; }
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      display: none;
+      place-items: center;
+      background: rgba(5, 4, 3, 0.75);
+      padding: 1rem;
+    }
+    .modal.open { display: grid; }
+    .modal-card {
+      width: min(700px, 100%);
+      max-height: 90vh;
+      overflow: auto;
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 1rem;
+    }
+    .modal-card img { width: 100%; border-radius: 8px; }
+    .modal-card h3 {
+      margin: 0 0 0.4rem;
+      font-family: "Cinzel", serif;
+      color: var(--gold-soft);
+    }
+    .modal-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.45;
+      white-space: pre-wrap;
+    }
+    .modal-close {
+      margin-top: 0.8rem;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      padding: 0.4rem 0.7rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    @media (max-width: 720px) {
+      :root { --card-w: 96px; }
+      .modal-card { grid-template-columns: 1fr; }
+      .modal-card img { width: min(170px, 50%); margin: 0 auto; }
+    }
+  </style>
+</head>
+<body data-panel="deck">
+  <div class="wrap">
+    <header class="top">
+      <h1 class="brand">MONARCA<small>EMA DOMAIN · EXTRA 0</small></h1>
+      <nav class="tabs" id="tabs" aria-label="Seções">
+        <button type="button" class="tab active" data-panel="deck">Deck</button>
+        <button type="button" class="tab" data-panel="combos">Combos</button>
+        <button type="button" class="tab" data-panel="shop">Compras</button>
+        <button type="button" class="tab" data-panel="guide">Guia</button>
+        <button type="button" class="tab" data-panel="inventory">Inventário</button>
+      </nav>
+    </header>
+
+    <div class="toolbar" id="toolbar">
+      <div class="toolbar-block">
+        <p class="toolbar-label">1 · ESCOLHA A LISTA</p>
+        <div class="pill-row" id="ver-list"></div>
+      </div>
+      <div class="toolbar-block">
+        <p class="toolbar-label">2 · PLANO DE SIDE</p>
+        <div class="pill-row plan-row" id="plan-switch"></div>
+        <p class="plan-hint" id="plan-summary"></p>
+      </div>
+    </div>
+
+      <section id="panel-deck" class="panel active">
+      <div class="deck-head">
+        <h1 id="title"></h1>
+        <p id="summary"></p>
+        <div class="meta" id="meta"></div>
+      </div>
+
+      <div class="legend" id="deck-legend">
+        <span><i class="out"></i>Sai do Main (vermelho)</span>
+        <span><i class="in"></i>Entra do Side (verde)</span>
+      </div>
+
+      <section class="section" style="margin-top:0.6rem;padding-top:0.8rem">
+        <div class="section-head">
+          <h2>Main Deck</h2>
+          <span id="main-count"></span>
+        </div>
+        <div class="grid" id="main-grid"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Side Deck</h2>
+          <span id="side-count"></span>
+        </div>
+        <div class="grid" id="side-grid"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2>Extra Deck</h2></div>
+        <p class="empty-extra">Vazio — necessário para Domain.</p>
+      </section>
+    </section>
+
+    <section id="panel-combos" class="panel" hidden>
+      <div class="deck-head">
+        <h1>Combos</h1>
+        <p>Cartas envolvidas + passos. Clique numa carta do deck para ler o efeito.</p>
+      </div>
+      <div id="combos-content"></div>
+    </section>
+
+    <section id="panel-shop" class="panel" hidden>
+      <div class="deck-head">
+        <h1>Compras</h1>
+        <p>Ordem P1: Evenly → Sphere → Fuwalos → Nibiru/Astrazma. Você já joga sem isso; cada item mostra o substituto owned.</p>
+        <div class="meta" id="shop-meta"></div>
+      </div>
+      <div id="shop-content"></div>
+    </section>
+
+    <section id="panel-guide" class="panel" hidden>
+      <div class="deck-head">
+        <h1>Guia</h1>
+        <p>Como jogar a lista selecionada.</p>
+      </div>
+      <div id="guide-content"></div>
+    </section>
+
+    <section id="panel-inventory" class="panel" hidden>
+      <div class="deck-head">
+        <h1>Inventário</h1>
+        <p>Todas as cartas que você tem. “tem N” = owned · texto embaixo = uso na lista atual.</p>
+      </div>
+      <div class="meta" id="inv-meta"></div>
+      <div class="grid" id="inv-grid"></div>
+    </section>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <img id="modal-img" alt="" />
+      <div>
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <button class="modal-close" type="button" id="modal-close">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="deck-data.js?v=refduelvevo1"></script>
+  <script>
+    const data = window.MONARCA_DECK;
+    let current = data.versions.find((v) => v.id === data.recommended) || data.versions[0];
+    let activePlan = "g1";
+    let catalog = { main: [], side: [], inventory: [], shop: [] };
+
+    const PRIORITY_LABEL = {
+      1: { title: "P1 — comprar primeiro (Ir 2º / campeonato)", cls: "" },
+      2: { title: "P2 — opcional", cls: "p2" },
+      3: { title: "P3 — só se sair do Domain (linha Extra / Ema)", cls: "p2" }
+    };
+
+    const sumQty = (arr) => (arr || []).reduce((n, c) => n + Number(c.qty || 0), 0);
+    const planMap = (list) => {
+      const m = {};
+      for (const x of list || []) m[x.name] = Number(x.qty);
+      return m;
+    };
+    const currentSet = () => {
+      if (activePlan === "first") return current.sets && current.sets.first;
+      if (activePlan === "second") return current.sets && current.sets.second;
+      return null;
+    };
+
+    function cardCatalog() {
+      const map = new Map();
+      for (const c of data.inventoryCatalog || []) if (c?.name) map.set(c.name, c);
+      for (const v of data.versions || []) {
+        for (const c of [...(v.main || []), ...(v.side || [])]) if (c?.name) map.set(c.name, c);
+      }
+      for (const combo of data.combos || []) {
+        for (const c of combo.cards || []) if (c?.name && !map.has(c.name)) map.set(c.name, c);
+      }
+      for (const s of data.shop || []) {
+        if (s?.name) map.set(s.name, s);
+        for (const sub of s.substitutes || []) if (sub?.name) map.set(sub.name, sub);
+      }
+      return map;
+    }
+
+    function shopCardHtml(c, opts = {}) {
+      const qty = opts.qty != null ? opts.qty : (c.need || c.qty || c.have || "");
+      const img = c.image || (c.id ? `images/${c.id}.jpg` : "");
+      const name = c.namePt || c.name;
+      const sub = opts.sub || "";
+      const clickable = opts.index != null;
+      const tag = clickable
+        ? `button class="card" type="button" data-key="shop" data-index="${opts.index}"`
+        : `div class="card"`;
+      const close = clickable ? "button" : "div";
+      return `
+        <${tag}>
+          ${qty !== "" ? `<span class="qty">${qty}</span>` : ""}
+          ${img ? `<img src="${img}" alt="${name}" loading="lazy" />` : ""}
+          <div class="card-name">${name}</div>
+          ${sub ? `<span class="sub">${sub}</span>` : ""}
+        </${close}>`;
+    }
+
+    function renderShop() {
+      const items = (data.shop || []).filter((s) => Number(s.need || s.qty || 0) > 0 && !s.banned);
+
+      catalog.shop = [];
+      const pushShop = (c) => {
+        catalog.shop.push(c);
+        return catalog.shop.length - 1;
+      };
+
+      document.getElementById("shop-meta").innerHTML = [
+        `<span class="chip">P1: ${items.filter((s) => s.priority === 1).length}</span>`,
+        `<span class="chip">P2: ${items.filter((s) => s.priority === 2).length}</span>`,
+        `<span class="chip">P3 Extra: ${items.filter((s) => s.priority === 3).length}</span>`,
+        `<span class="chip">${items.filter((s) => s.priority <= 2).reduce((n, s) => n + Number(s.need || s.qty || 0), 0)} cópias Domain</span>`
+      ].join("");
+
+      const renderPrio = (p) => {
+        const list = items.filter((s) => Number(s.priority) === p);
+        if (!list.length) return "";
+        const meta = PRIORITY_LABEL[p];
+        return `
+          <section class="section" style="margin-top:${p === 1 ? "0.4rem" : "1.2rem"};padding-top:${p === 1 ? "0.5rem" : "1rem"}">
+            <div class="section-head"><h2>${meta.title}</h2></div>
+            ${list.map((s) => {
+              const idx = pushShop({
+                ...s,
+                qty: s.need || s.qty,
+                desc: `${s.why || ""}\n\nFalta ${s.need || s.qty}× (tem ${s.have || 0}).`
+              });
+              const subs = (s.substitutes || []).filter((x) => x.owned || Number(x.have) > 0);
+              return `
+                <article class="shop-item">
+                  ${shopCardHtml(s, { qty: s.need || s.qty, index: idx })}
+                  <div>
+                    <span class="prio ${meta.cls}">P${s.priority}</span>
+                    <h3>${s.namePt || s.name}</h3>
+                    <p class="why">${s.why || ""}</p>
+                    <p class="need">Comprar ${s.need || s.qty}× · você tem ${s.have || 0}</p>
+                    ${subs.length ? `
+                      <div class="shop-subs">
+                        <span>USAR ENQUANTO NÃO TEM</span>
+                        <div class="shop-subs-grid">
+                          ${subs.map((sub) => {
+                            const si = pushShop({
+                              ...sub,
+                              qty: sub.have,
+                              desc: sub.note || "Substituta owned."
+                            });
+                            return shopCardHtml(sub, { qty: sub.have, sub: sub.note || "owned", index: si });
+                          }).join("")}
+                        </div>
+                      </div>` : ""}
+                  </div>
+                </article>`;
+            }).join("")}
+          </section>`;
+      };
+
+      const skipBlock = `
+        <div class="shop-skip" style="margin-top:1.2rem">
+          <strong style="color:var(--gold-soft)">Não comprar</strong><br />
+          TCBOO / Summon Limit = Forbidden (fora da lista).<br />
+          P3 (Accesscode, Zeus, Photon, S:P, I:P) só faz sentido se abandonar Domain Extra 0.
+        </div>`;
+
+      document.getElementById("shop-content").innerHTML =
+        [1, 2, 3].map(renderPrio).join("") + skipBlock;
+    }
+
+    function renderVersions() {
+      document.getElementById("ver-list").innerHTML = data.versions.map((v) => `
+        <button type="button" class="pill ${v.id === current.id ? "active" : ""}" data-version="${v.id}">
+          ${v.title}
+          <small>${v.tag || v.subtitle || ""}</small>
+        </button>
+      `).join("");
+    }
+
+    function renderPlanSwitch() {
+      const set = current.sets || {};
+      document.getElementById("plan-switch").innerHTML = [
+        { id: "g1", label: "Game 1" },
+        { id: "first", label: set.first?.title || "Ir 1º" },
+        { id: "second", label: set.second?.title || "Ir 2º" }
+      ].map((p) => `
+        <button type="button" class="pill ${activePlan === p.id ? "active" : ""}" data-plan="${p.id}">${p.label}</button>
+      `).join("");
+
+      const active = currentSet();
+      document.getElementById("plan-summary").textContent = active
+        ? `${active.summary} (${sumQty(active.out)} saem / ${sumQty(active.inn)} entram)`
+        : "Game 1: sem troca. Vermelho/verde só aparecem em Ir 1º ou Ir 2º.";
+      document.getElementById("deck-legend").style.opacity = active ? "1" : "0.45";
+    }
+
+    function renderGrid(el, cards, key) {
+      catalog[key] = cards;
+      const set = currentSet();
+      const outMap = planMap(set && set.out);
+      const inMap = planMap(set && set.inn);
+      el.innerHTML = cards.map((c, i) => {
+        let cls = "";
+        let badge = "";
+        if (key === "main" && outMap[c.name]) {
+          cls = "can-out";
+          badge = `<span class="badge out">sai ${outMap[c.name]}</span>`;
+        } else if (key === "side" && inMap[c.name]) {
+          cls = "can-in";
+          badge = `<span class="badge in">entra ${inMap[c.name]}</span>`;
+        }
+        return `
+          <button class="card ${cls}" type="button" data-key="${key}" data-index="${i}">
+            <span class="qty">${c.qty}</span>
+            ${badge}
+            <img src="${c.image}" alt="${c.namePt}" loading="lazy" />
+            <div class="card-name">${c.namePt}</div>
+          </button>`;
+      }).join("");
+    }
+
+    function renderDeck() {
+      document.getElementById("title").textContent = current.title;
+      document.getElementById("summary").textContent = current.plan || "";
+      document.getElementById("meta").innerHTML = [
+        `<span class="chip">Main ${sumQty(current.main)}</span>`,
+        `<span class="chip">Side ${sumQty(current.side)}</span>`,
+        `<span class="chip">Extra 0</span>`,
+        `<span class="chip">Ema ×3</span>`
+      ].join("");
+      const set = currentSet();
+      const n = set ? sumQty(set.out) : 0;
+      document.getElementById("main-count").textContent = set ? `${n} saem neste plano` : `${sumQty(current.main)} cartas`;
+      document.getElementById("side-count").textContent = set ? `${n} entram neste plano` : `${sumQty(current.side)} cartas`;
+      renderVersions();
+      renderPlanSwitch();
+      renderGrid(document.getElementById("main-grid"), current.main, "main");
+      renderGrid(document.getElementById("side-grid"), current.side, "side");
+    }
+
+    function renderCombos() {
+      document.getElementById("combos-content").innerHTML = (data.combos || []).map((c) => `
+        <article class="combo">
+          <h3>${c.title || c.id}</h3>
+          <p>${c.summary || ""}</p>
+          <div class="combo-cards">
+            ${(c.cards || []).map((card) => `
+              <div class="card">
+                ${card.qty ? `<span class="qty">${card.qty}</span>` : ""}
+                <img src="${card.image}" alt="${card.namePt || card.name}" loading="lazy" />
+                <div class="card-name">${card.namePt || card.name}</div>
+                ${card.roleInCombo ? `<span class="combo-role">${card.roleInCombo}</span>` : ""}
+              </div>
+            `).join("")}
+          </div>
+          <ol>${(c.steps || []).map((s) => `<li>${s}</li>`).join("")}</ol>
+          ${c.notes ? `<p style="margin-top:0.55rem;font-size:0.88rem">${c.notes}</p>` : ""}
+        </article>
+      `).join("") || "<p class='empty-extra'>Sem combos.</p>";
+    }
+
+    function renderGuide() {
+      const bits = (current.mainGuide || []).map((g) => `<li><strong>${g.namePt}:</strong> ${g.text}</li>`).join("");
+      document.getElementById("guide-content").innerHTML = `
+        <article class="combo">
+          <h3>${current.title}</h3>
+          <p>${current.plan || ""}</p>
+          <ul class="notes">${(current.notes || []).map((n) => `<li>${n}</li>`).join("")}</ul>
+        </article>
+        <article class="combo">
+          <h3>Peças-chave</h3>
+          <ul class="notes">
+            ${bits || "<li>Ema dump → Domain → Majesty no fecho.</li>"}
+            <li><strong>Seleglare:</strong> Ehther no turno deles → traz do Deck → rouba monstro ≤2400 ATK.</li>
+          </ul>
+        </article>
+        <article class="combo">
+          <h3>YDK</h3>
+          <p>Importe <strong>Monarca-ema-domain.ydk</strong> (lista recomendada).</p>
+        </article>`;
+    }
+
+    function renderInventory() {
+      const need = {};
+      for (const c of [...current.main, ...current.side]) {
+        need[c.name] = (need[c.name] || 0) + Number(c.qty);
+      }
+      const cat = cardCatalog();
+      const ownedEntries = Object.entries(data.owned || {})
+        .filter(([, qty]) => Number(qty) > 0)
+        .sort((a, b) => (cat.get(a[0])?.namePt || a[0]).localeCompare(cat.get(b[0])?.namePt || b[0], "pt-BR"));
+
+      const totalOwned = ownedEntries.reduce((n, [, q]) => n + Number(q), 0);
+      document.getElementById("inv-meta").innerHTML = [
+        `<span class="chip">${ownedEntries.length} nomes</span>`,
+        `<span class="chip">${totalOwned} cópias</span>`,
+        `<span class="chip">${Object.keys(need).length} na lista atual</span>`
+      ].join("");
+
+      catalog.inventory = ownedEntries.map(([name, have]) => {
+        const base = cat.get(name) || { name, namePt: name, image: "", id: 0 };
+        return { ...base, name, qty: Number(have), have: Number(have), used: need[name] || 0 };
+      });
+
+      document.getElementById("inv-grid").innerHTML = catalog.inventory.map((c, i) => {
+        const img = c.image || (c.id ? `images/${c.id}.jpg` : "");
+        return `
+          <button class="card ${c.used > c.have ? "short" : ""}" type="button" data-key="inventory" data-index="${i}">
+            <span class="qty">${c.have}</span>
+            ${img ? `<img src="${img}" alt="${c.namePt || c.name}" loading="lazy" />` : `<div style="aspect-ratio:59/86;display:grid;place-items:center;padding:0.5rem;text-align:center;color:var(--muted);font-size:0.75rem;background:#1a1510">${c.namePt || c.name}</div>`}
+            <div class="card-name">${c.namePt || c.name}</div>
+            <span class="sub">${c.used ? `usa ${c.used} nesta lista` : "fora da lista atual"}</span>
+          </button>`;
+      }).join("");
+    }
+
+    function showPanel(id) {
+      document.body.dataset.panel = id;
+      document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.panel === id));
+      document.querySelectorAll(".panel").forEach((p) => {
+        const on = p.id === `panel-${id}`;
+        p.classList.toggle("active", on);
+        p.hidden = !on;
+      });
+    }
+
+    function renderAll() {
+      renderDeck();
+      renderCombos();
+      renderShop();
+      renderGuide();
+      renderInventory();
+    }
+
+    document.getElementById("tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-panel]");
+      if (!btn) return;
+      showPanel(btn.dataset.panel);
+    });
+
+    document.getElementById("ver-list").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-version]");
+      if (!btn) return;
+      current = data.versions.find((v) => v.id === btn.dataset.version);
+      activePlan = "g1";
+      showPanel("deck");
+      renderAll();
+    });
+
+    document.getElementById("plan-switch").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-plan]");
+      if (!btn) return;
+      activePlan = btn.dataset.plan;
+      renderDeck();
+    });
+
+    document.querySelector(".wrap").addEventListener("click", (e) => {
+      const card = e.target.closest(".card[data-key]");
+      if (!card) return;
+      const c = catalog[card.dataset.key][Number(card.dataset.index)];
+      if (!c) return;
+      const set = currentSet();
+      const outQty = set && planMap(set.out)[c.name];
+      const inQty = set && planMap(set.inn)[c.name];
+      let extra = "";
+      if (outQty) extra = `\n\nNeste plano: sai ${outQty}×.`;
+      if (inQty) extra = `\n\nNeste plano: entra ${inQty}×.`;
+      if (c.have != null) extra += `\n\nOwned: ${c.have}× · Usa nesta lista: ${c.used || 0}×.`;
+      document.getElementById("modal-img").src = c.image || (c.id ? `images/${c.id}.jpg` : "");
+      document.getElementById("modal-title").textContent = `${c.qty || c.have || 1}× ${c.namePt || c.name}`;
+      document.getElementById("modal-desc").textContent = (c.desc || c.name) + extra;
+      document.getElementById("modal").classList.add("open");
+    });
+
+    document.getElementById("modal-close").addEventListener("click", () => {
+      document.getElementById("modal").classList.remove("open");
+    });
+    document.getElementById("modal").addEventListener("click", (e) => {
+      if (e.target.id === "modal") e.currentTarget.classList.remove("open");
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>

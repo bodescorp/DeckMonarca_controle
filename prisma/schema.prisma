@@ -1,0 +1,180 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Card {
+  id            Int      @id
+  name          String
+  namePt        String
+  type          String
+  frameType     String
+  desc          String
+  descPt        String
+  atk           Int?
+  def           Int?
+  level         Int?
+  attribute     String?
+  race          String?
+  archetype     String?
+  banTcg        String?
+  ygoprodeckUrl String?
+  imagePath     String
+  pricesJson    Json?
+  syncedAt      DateTime
+
+  inventory InventoryItem?
+  slots     DeckSlot[]
+  shopItems ShopItem[]
+  shopSubs  ShopSubstitute[]
+  comboCards ComboCard[]
+
+  @@index([name])
+  @@index([namePt])
+}
+
+model InventoryItem {
+  cardId Int  @id
+  qty    Int
+  card   Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+}
+
+model DeckVersion {
+  id          String      @id
+  sort        Int
+  title       String
+  subtitle    String?
+  tag         String?
+  format      String?
+  plan        String
+  notes       Json
+  recommended Boolean     @default(false)
+  extraNote   String?
+  slots       DeckSlot[]
+  sidePlans   SidePlan[]
+  guides      DeckGuide[]
+}
+
+model DeckSlot {
+  id        Int         @id @default(autoincrement())
+  versionId String
+  section   String
+  qty       Int
+  cardId    Int
+  namePt    String
+  role      String?
+  sort      Int
+  version   DeckVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+  card      Card        @relation(fields: [cardId], references: [id])
+
+  @@index([versionId, section, sort])
+}
+
+model SidePlan {
+  id        Int         @id @default(autoincrement())
+  versionId String
+  kind      String
+  title     String
+  summary   String
+  out       Json
+  inn       Json
+  version   DeckVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+
+  @@unique([versionId, kind])
+}
+
+model DeckGuide {
+  id        Int         @id @default(autoincrement())
+  versionId String
+  namePt    String
+  text      String
+  sort      Int
+  version   DeckVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+}
+
+model Combo {
+  id        String      @id
+  title     String
+  summary   String
+  scenario  String?
+  scenarios Json?
+  steps     Json
+  notes     String?
+  sort      Int
+  cards     ComboCard[]
+}
+
+model ComboCard {
+  id          Int     @id @default(autoincrement())
+  comboId     String
+  cardId      Int
+  qty         Int?
+  roleInCombo String?
+  namePt      String
+  sort        Int
+  combo       Combo   @relation(fields: [comboId], references: [id], onDelete: Cascade)
+  card        Card    @relation(fields: [cardId], references: [id])
+}
+
+model ShopItem {
+  id         Int               @id @default(autoincrement())
+  cardId     Int
+  want       Int
+  have       Int
+  need       Int
+  qty        Int
+  priority   Int
+  groupName  String?
+  why        String
+  noGoodSub  Boolean           @default(false)
+  banned     Boolean           @default(false)
+  sort       Int
+  card       Card              @relation(fields: [cardId], references: [id])
+  substitutes ShopSubstitute[]
+}
+
+model ShopSubstitute {
+  id     Int      @id @default(autoincrement())
+  shopId Int
+  cardId Int
+  have   Int
+  owned  Boolean
+  note   String?
+  sort   Int
+  shop   ShopItem @relation(fields: [shopId], references: [id], onDelete: Cascade)
+  card   Card     @relation(fields: [cardId], references: [id])
+}
+
+model SyncState {
+  id              Int       @id @default(1)
+  databaseVersion String?
+  lastSyncedAt    DateTime?
+}
+
+model AppMeta {
+  id                     Int    @id @default(1)
+  brand                  String
+  inventoryNote          String
+  recommendedVersionId   String
+}
+
+model MetaDeck {
+  id              String   @id
+  deckNum         Int
+  name            String
+  format          String
+  tournamentName  String?
+  placement       String?
+  playerName      String?
+  submitDate      String?
+  sourceUrl       String
+  mainIds         Json
+  extraIds        Json
+  sideIds         Json
+  fetchedAt       DateTime
+}

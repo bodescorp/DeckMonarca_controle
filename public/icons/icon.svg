@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Monarca">
+  <rect width="512" height="512" fill="#0a0908"/>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#c9a227" stroke-width="18"/>
+  <path fill="#e6c86a" d="M118 318 L154 168 L214 248 L256 132 L298 248 L358 168 L394 318 Z"/>
+  <rect x="118" y="318" width="276" height="42" rx="8" fill="#c9a227"/>
+  <circle cx="154" cy="168" r="16" fill="#e6c86a"/>
+  <circle cx="256" cy="132" r="18" fill="#e6c86a"/>
+  <circle cx="358" cy="168" r="16" fill="#e6c86a"/>
+</svg>
