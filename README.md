@@ -8,6 +8,7 @@ Linha ativa: o topo do ranking de estratégias que a coleção já monta. Futuro
 
 - Listas: ranking das estratégias deste deck que a coleção já monta. Abrir uma lista mostra a decklist; voltar retorna ao ranking.
 - Futuro: ranking das variações futuras deste deck. Abrir uma lista mostra a decklist; as compras ficam em Compras.
+- Personalizada: suas listas. Crie a partir de uma lista pronta, edite main e side, e volte ao ranking pessoal.
 - Cada lista mantém os planos de side Ir 1º / Ir 2º.
 - Coleção editável
 - Compras recalculadas pelo inventário: primeiro o que falta para as variações futuras, depois o campeonato legal próximo

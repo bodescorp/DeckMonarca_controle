@@ -1,4 +1,5 @@
 import { prisma } from "./db";
+import { loadCustomLists } from "./custom-lists";
 import { getAiStatus } from "./ai";
 import { loadGuide, type GuideCard, type GuidePayload } from "./guide";
 import { countIds, overlapAgainstInventory } from "./meta";
@@ -69,6 +70,7 @@ export type BuyPlan = {
 
 export type WorkbenchPayload = Omit<GuidePayload, "versions" | "shop"> & {
   versions: PlayableVersion[];
+  customLists: PlayableVersion[];
   shop: Array<GuidePayload["shop"][number] & { haveLive: number; needLive: number }>;
   buyPlan: BuyPlan;
   meta: MetaView[];
@@ -104,10 +106,11 @@ function versionNeed(version: GuidePayload["versions"][number]) {
 }
 
 export async function loadWorkbench(): Promise<WorkbenchPayload> {
-  const [guide, metaRows, cards] = await Promise.all([
+  const [guide, metaRows, cards, customSource] = await Promise.all([
     loadGuide(),
     prisma.metaDeck.findMany({ orderBy: { fetchedAt: "desc" } }),
     prisma.card.findMany(),
+    loadCustomLists(),
   ]);
 
   const owned = ownedMap(guide.inventory);
@@ -133,6 +136,8 @@ export async function loadWorkbench(): Promise<WorkbenchPayload> {
   };
 
   const versions: PlayableVersion[] = guide.versions.map(enrich);
+  const customLists: PlayableVersion[] = customSource.map(enrich);
+
   const shop = guide.shop.map((item) => {
     const haveLive = owned[item.id] || 0;
     const banned = item.banned || item.banTcg === "Forbidden";
@@ -257,6 +262,7 @@ export async function loadWorkbench(): Promise<WorkbenchPayload> {
   return {
     ...guide,
     versions,
+    customLists,
     shop,
     buyPlan,
     meta,

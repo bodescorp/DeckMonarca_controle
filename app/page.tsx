@@ -3,7 +3,7 @@ import { loadWorkbench } from "@/lib/workbench";
 
 export const dynamic = "force-dynamic";
 
-const ABAS = ["listas", "futuro", "colecao", "compras", "meta", "estudo", "assistente"] as const;
+const ABAS = ["listas", "futuro", "personalizada", "colecao", "compras", "meta", "estudo", "assistente"] as const;
 
 export default async function HomePage({
   searchParams,

@@ -109,6 +109,7 @@ Listas ordena só as estratégias que a coleção já monta. A ordem usa o main:
 ## Variações futuras
 
 Futuro ordena as variações deste deck que usam o pacote novo: Fuwalos, Esfera, Confronto Justo e Nibiru. Elas ficam fora do ranking jogável até as compras.
+Personalizada guarda as versões que o jogador monta. Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.
 
 - Duel Evolution futuro: 91 · faltam 8 cópias · mais peças para começar o tributo. main quase só com o próprio combo.
 - Ema Lock futuro: 81 · faltam 8 cópias · fecho de Domain e tributo no turno seguinte. 4 cartas do main dependem do oponente.

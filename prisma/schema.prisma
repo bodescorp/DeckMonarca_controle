@@ -30,6 +30,7 @@ model Card {
 
   inventory InventoryItem?
   slots     DeckSlot[]
+  customSlots CustomSlot[]
   shopItems ShopItem[]
   shopSubs  ShopSubstitute[]
   comboCards ComboCard[]
@@ -86,6 +87,29 @@ model SidePlan {
   version   DeckVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
 
   @@unique([versionId, kind])
+}
+
+model CustomList {
+  id        String       @id
+  title     String
+  plan      String
+  baseId    String?
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  slots     CustomSlot[]
+}
+
+model CustomSlot {
+  id      Int        @id @default(autoincrement())
+  listId  String
+  section String
+  qty     Int
+  cardId  Int
+  sort    Int
+  list    CustomList @relation(fields: [listId], references: [id], onDelete: Cascade)
+  card    Card       @relation(fields: [cardId], references: [id])
+
+  @@index([listId, section, sort])
 }
 
 model DeckGuide {

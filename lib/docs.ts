@@ -58,6 +58,7 @@ export async function buildDocs() {
     "## Variações futuras",
     "",
     "Futuro ordena as variações deste deck que usam o pacote novo: Fuwalos, Esfera, Confronto Justo e Nibiru. Elas ficam fora do ranking jogável até as compras.",
+    "Personalizada guarda as versões que o jogador monta. Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.",
     "",
     ...rankLists(data.versions.filter((version) => !version.playable)).map((item) => {
       const version = data.versions.find((entry) => entry.id === item.id);

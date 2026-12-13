@@ -994,6 +994,53 @@ body.nav-lock { overflow: hidden; }
 
 .list-back { margin-bottom: 0.7rem; }
 
+.custom-create,
+.custom-add {
+  display: grid;
+  gap: 0.55rem;
+  max-width: 36rem;
+  margin-bottom: 0.9rem;
+}
+
+.custom-create label,
+.custom-title {
+  display: grid;
+  gap: 0.25rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.custom-create input,
+.custom-create select,
+.custom-title input,
+.custom-search input {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+}
+
+.custom-title input {
+  font-family: var(--font-display), Cinzel, serif;
+  font-size: 1.15rem;
+  color: var(--gold-soft);
+}
+
+.custom-search,
+.custom-hit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.custom-hits {
+  display: grid;
+  gap: 0.35rem;
+}
+
 .deck-card {
   display: grid;
   gap: 0.2rem;

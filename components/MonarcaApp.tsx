@@ -1,18 +1,19 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { banLabel, legalityIssues } from "@/lib/banlist";
+import { banLabel, legalityIssues, maxCopies } from "@/lib/banlist";
 import { cardKind, cardSearchScore } from "@/lib/card-search";
 import type { GuideCard } from "@/lib/guide";
 import { bestPlayableId, rankLists, type RankedList } from "@/lib/list-rank";
 import type { BuyPlan, BuyRow, MetaView, PlayableVersion, WorkbenchPayload } from "@/lib/workbench";
 
-type Panel = "listas" | "futuro" | "colecao" | "compras" | "meta" | "estudo" | "assistente";
+type Panel = "listas" | "futuro" | "personalizada" | "colecao" | "compras" | "meta" | "estudo" | "assistente";
 type PlanId = "g1" | "first" | "second";
 
 const PANELS: Array<{ id: Panel; label: string }> = [
   { id: "listas", label: "Listas" },
   { id: "futuro", label: "Futuro" },
+  { id: "personalizada", label: "Personalizada" },
   { id: "colecao", label: "Coleção" },
   { id: "compras", label: "Compras" },
   { id: "meta", label: "Campeonato" },
@@ -21,9 +22,12 @@ const PANELS: Array<{ id: Panel; label: string }> = [
 ];
 
 function isListPanel(panel: Panel) {
-  return panel === "listas" || panel === "futuro";
+  return panel === "listas" || panel === "futuro" || panel === "personalizada";
 }
 
+function isExtraCard(type?: string) {
+  return /fusion|synchro|xyz|link|extra/i.test(type || "");
+}
 
 const BUY_LANES: Array<{ id: keyof Pick<BuyPlan, "alvo" | "campeonato" | "opcional" | "sair">; title: string; hint: string }> = [
   {
@@ -96,12 +100,20 @@ export function MonarcaApp({
   const [workbench, setWorkbench] = useState<WorkbenchPayload>(data);
   const initialRank = rankLists(workbench.versions);
   const initialId = bestPlayableId(workbench.versions, initialRank) || workbench.versions[0]?.id;
-  const openedVersion = workbench.versions.find((version) => version.id === initialLista);
+  const customSource = workbench.customLists || [];
+  const openedVersion =
+    workbench.versions.find((version) => version.id === initialLista) ||
+    customSource.find((version) => version.id === initialLista);
   const openedId = openedVersion?.id || "";
-  const startPanel =
-    openedId && isListPanel(initialAba) && !openedVersion?.playable ? "futuro" : initialAba;
+  const openedCustom = customSource.some((version) => version.id === openedId);
+  const startPanel = openedCustom
+    ? "personalizada"
+    : openedId && isListPanel(initialAba) && !openedVersion?.playable
+      ? "futuro"
+      : initialAba;
   const initial =
-    workbench.versions.find((version) => version.id === (openedId || initialId)) || workbench.versions[0];
+    [...workbench.versions, ...customSource].find((version) => version.id === (openedId || initialId)) ||
+    workbench.versions[0];
   const [panel, setPanel] = useState<Panel>(startPanel);
   const [desktopNav, setDesktopNav] = useState(true);
   const [mobileNav, setMobileNav] = useState(false);
@@ -133,7 +145,8 @@ export function MonarcaApp({
   const [docText, setDocText] = useState("");
   const headerRef = useRef<HTMLElement>(null);
 
-  const current = workbench.versions.find((version) => version.id === versionId) || initial;
+  const current =
+    [...workbench.versions, ...(workbench.customLists || [])].find((version) => version.id === versionId) || initial;
   const currentSet = activePlan === "first" ? current.sets.first : activePlan === "second" ? current.sets.second : null;
   const ownedById = useMemo(() => {
     const map: Record<number, number> = {};
@@ -186,10 +199,12 @@ export function MonarcaApp({
     const onPop = () => {
       const nextPanel = panelFromUrl();
       setPanel(nextPanel);
-      const ids = workbench.versions.map((version) => version.id);
+      const customIds = (workbench.customLists || []).map((version) => version.id);
+      const ids = [...workbench.versions.map((version) => version.id), ...customIds];
       const lista = isListPanel(nextPanel) ? listFromUrl(ids) : "";
       const opened = workbench.versions.find((version) => version.id === lista);
-      setPanel(opened && !opened.playable ? "futuro" : nextPanel);
+      const custom = customIds.includes(lista);
+      setPanel(custom ? "personalizada" : opened && !opened.playable ? "futuro" : nextPanel);
       setOpenListId(lista);
       if (lista) {
         setVersionId(lista);
@@ -198,7 +213,7 @@ export function MonarcaApp({
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
-  }, [workbench.versions]);
+  }, [workbench.versions, workbench.customLists]);
 
   const needByName = useMemo(() => {
     const need: Record<string, number> = {};
@@ -231,9 +246,10 @@ export function MonarcaApp({
     writeUrl(next);
   }
 
-  function openDeck(id: string) {
+  function openDeck(id: string, customLists = workbench.customLists) {
+    const custom = (customLists || []).some((item) => item.id === id);
     const version = liveVersions.find((item) => item.id === id);
-    const nextPanel: Panel = version && !version.playable ? "futuro" : "listas";
+    const nextPanel: Panel = custom ? "personalizada" : version && !version.playable ? "futuro" : "listas";
     setPanel(nextPanel);
     setVersionId(id);
     setActivePlan("g1");
@@ -242,7 +258,7 @@ export function MonarcaApp({
   }
 
   function backToLists() {
-    const indexPanel: Panel = panel === "futuro" ? panel : "listas";
+    const indexPanel: Panel = panel === "futuro" || panel === "personalizada" ? panel : "listas";
     if (window.history.state?.lista) {
       window.history.back();
       return;
@@ -327,6 +343,129 @@ export function MonarcaApp({
     await refreshWorkbench();
     setBusy(null);
     setNotice("Carta adicionada à coleção.");
+  }
+
+  async function createCustom(title: string, baseId: string) {
+    if (!requireOnline("Criar a lista personalizada")) return;
+    setBusy("custom");
+    const response = await fetch("/api/custom", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ title, baseId }),
+    });
+    const payload = (await response.json()) as { error?: string; id?: string; data?: WorkbenchPayload };
+    setBusy(null);
+    if (!response.ok || !payload.id || !payload.data) {
+      setNotice(payload.error || "Não consegui criar a lista.");
+      return;
+    }
+    setWorkbench(payload.data);
+    setInventory(payload.data.inventory);
+    setMeta(payload.data.meta);
+    openDeck(payload.id, payload.data.customLists);
+    setNotice("Lista personalizada criada.");
+  }
+
+  async function saveCustom(list: PlayableVersion) {
+    if (!requireOnline("Salvar a lista personalizada")) return;
+    if (busy === "custom") return;
+    setBusy("custom");
+    const response = await fetch("/api/custom", {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        id: list.id,
+        title: list.title,
+        main: list.main.map((card) => ({ id: card.id, qty: card.qty })),
+        side: list.side.map((card) => ({ id: card.id, qty: card.qty })),
+      }),
+    });
+    const payload = (await response.json()) as { error?: string; data?: WorkbenchPayload };
+    setBusy(null);
+    if (!response.ok || !payload.data) {
+      setNotice(payload.error || "Não consegui salvar a lista.");
+      return;
+    }
+    setWorkbench(payload.data);
+    setInventory(payload.data.inventory);
+    setMeta(payload.data.meta);
+  }
+
+  async function removeCustom(id: string) {
+    if (!requireOnline("Apagar a lista personalizada")) return;
+    if (!window.confirm("Apagar esta lista personalizada?")) return;
+    setBusy("custom");
+    const response = await fetch(`/api/custom?id=${encodeURIComponent(id)}`, { method: "DELETE" });
+    const payload = (await response.json()) as { error?: string; data?: WorkbenchPayload };
+    setBusy(null);
+    if (!response.ok || !payload.data) {
+      setNotice(payload.error || "Não consegui apagar a lista.");
+      return;
+    }
+    setWorkbench(payload.data);
+    setInventory(payload.data.inventory);
+    setMeta(payload.data.meta);
+    setOpenListId("");
+    setPanel("personalizada");
+    const url = new URL(window.location.href);
+    url.searchParams.set("aba", "personalizada");
+    url.searchParams.delete("lista");
+    window.history.replaceState({ aba: "personalizada", lista: "" }, "", url);
+    setNotice("Lista personalizada apagada.");
+  }
+
+  function copiesIn(list: PlayableVersion, cardId: number) {
+    return [...list.main, ...list.side].reduce((total, card) => total + (card.id === cardId ? card.qty : 0), 0);
+  }
+
+  async function changeCustomQty(section: "main" | "side", cardId: number, qty: number) {
+    const list = liveCustom.find((item) => item.id === currentLive.id);
+    if (!list) return;
+    const nextQty = Math.max(0, qty);
+    const card = list[section].find((item) => item.id === cardId);
+    if (!card) return;
+    const without = copiesIn(list, cardId) - card.qty;
+    if (without + nextQty > maxCopies(card.banTcg)) {
+      setNotice(`${card.namePt} passa do limite da F/L.`);
+      return;
+    }
+    const nextSection = list[section]
+      .map((item) => (item.id === cardId ? { ...item, qty: nextQty } : item))
+      .filter((item) => item.qty > 0);
+    await saveCustom({ ...list, [section]: nextSection });
+  }
+
+  async function addCustomCard(
+    section: "main" | "side",
+    card: { id: number; name: string; namePt: string; imagePath?: string; image?: string; banTcg?: string | null; type?: string },
+  ) {
+    const list = liveCustom.find((item) => item.id === currentLive.id);
+    if (!list) return;
+    if (isExtraCard(card.type)) {
+      setNotice(`${card.namePt} é Extra Deck. Domain exige Extra vazio.`);
+      return;
+    }
+    if (copiesIn(list, card.id) + 1 > maxCopies(card.banTcg)) {
+      setNotice(`${card.namePt} passa do limite da F/L.`);
+      return;
+    }
+    const existing = list[section].find((item) => item.id === card.id);
+    const nextSection = existing
+      ? list[section].map((item) => (item.id === card.id ? { ...item, qty: item.qty + 1 } : item))
+      : [
+          ...list[section],
+          {
+            id: card.id,
+            qty: 1,
+            name: card.name,
+            namePt: card.namePt,
+            image: card.imagePath || card.image || `/cards/${card.id}.jpg`,
+            desc: "",
+            type: card.type || "",
+            banTcg: card.banTcg ?? null,
+          },
+        ];
+    await saveCustom({ ...list, [section]: nextSection });
   }
 
   async function searchCards() {
@@ -424,12 +563,14 @@ export function MonarcaApp({
     return { ...version, legal, issues, playable: missingCopies === 0 && legal, missingCopies, missing };
   };
   const liveVersions = workbench.versions.map(enrichLive);
+  const liveCustom = (workbench.customLists || []).map(enrichLive);
   const currentLive: PlayableVersion =
-    liveVersions.find((version) => version.id === current.id) || liveVersions[0] || current;
+    [...liveVersions, ...liveCustom].find((version) => version.id === current.id) || liveVersions[0] || current;
   const strategyLists = liveVersions.filter((version) => version.playable);
   const futureLists = liveVersions.filter((version) => !version.playable);
   const rankedLists = rankLists(strategyLists);
   const rankedFuture = rankLists(futureLists);
+  const rankedCustom = rankLists(liveCustom);
 
   const ownedCopies = inventory.reduce((total, card) => total + card.have, 0);
   const panelMeta = PANELS.find((item) => item.id === panel) || PANELS[0];
@@ -543,6 +684,41 @@ export function MonarcaApp({
               onOpen={openDeckCard}
               onGo={go}
             />
+          ) : null}
+
+          {panel === "personalizada" ? (
+            <>
+              {!openListId ? (
+                <CustomCreate
+                  bases={liveVersions}
+                  busy={busy === "custom"}
+                  onCreate={(title, baseId) => void createCustom(title, baseId)}
+                />
+              ) : null}
+              <ListsPanel
+                data={{ ...workbench, versions: liveCustom }}
+                current={currentLive}
+                ranked={rankedCustom}
+                shop={workbench.buyPlan}
+                meta={meta}
+                activePlan={activePlan}
+                currentSet={currentSet}
+                ownedById={ownedById}
+                view={openListId ? "deck" : "index"}
+                hint="Suas listas. Abra uma para editar main e side."
+                backLabel="Voltar para a personalizada"
+                editable={Boolean(openListId)}
+                onVersion={openDeck}
+                onBack={backToLists}
+                onPlan={setActivePlan}
+                onOpen={openDeckCard}
+                onGo={go}
+                onRename={(title) => void saveCustom({ ...currentLive, title })}
+                onDelete={() => void removeCustom(currentLive.id)}
+                onQty={(section, cardId, qty) => void changeCustomQty(section, cardId, qty)}
+                onAdd={(section, card) => void addCustomCard(section, card)}
+              />
+            </>
           ) : null}
 
           {panel === "futuro" ? (
@@ -1028,6 +1204,102 @@ function RankButtons({
   );
 }
 
+function CustomCreate({
+  bases,
+  busy,
+  onCreate,
+}: {
+  bases: PlayableVersion[];
+  busy: boolean;
+  onCreate: (title: string, baseId: string) => void;
+}) {
+  const [title, setTitle] = useState("Minha lista");
+  const [baseId, setBaseId] = useState(bases.find((item) => item.playable)?.id || bases[0]?.id || "");
+  return (
+    <section className="custom-create">
+      <p className="plan-hint">Crie uma lista a partir de uma versão pronta. Depois edite main e side.</p>
+      <label>
+        Nome
+        <input value={title} onChange={(event) => setTitle(event.target.value)} />
+      </label>
+      <label>
+        Copiar de
+        <select value={baseId} onChange={(event) => setBaseId(event.target.value)}>
+          {bases.map((version) => (
+            <option key={version.id} value={version.id}>
+              {version.title}
+            </option>
+          ))}
+        </select>
+      </label>
+      <button type="button" className="pill" disabled={busy || !baseId} onClick={() => onCreate(title, baseId)}>
+        Criar lista
+      </button>
+    </section>
+  );
+}
+
+function CustomAdd({
+  onAdd,
+}: {
+  onAdd: (
+    section: "main" | "side",
+    card: { id: number; name: string; namePt: string; imagePath?: string; image?: string; banTcg?: string | null; type?: string },
+  ) => void;
+}) {
+  const [query, setQuery] = useState("");
+  const [hits, setHits] = useState<
+    Array<{ id: number; name: string; namePt: string; imagePath?: string; banTcg?: string | null; type?: string }>
+  >([]);
+  const [busy, setBusy] = useState(false);
+
+  async function search() {
+    if (!query.trim()) return;
+    setBusy(true);
+    try {
+      const response = await fetch(`/api/cards?q=${encodeURIComponent(query.trim())}`);
+      const payload = (await response.json()) as { data?: typeof hits };
+      setHits(payload.data || []);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <section className="section custom-add">
+      <div className="section-head">
+        <h2>Adicionar carta</h2>
+      </div>
+      <div className="custom-search">
+        <input
+          value={query}
+          placeholder="Nome da carta"
+          onChange={(event) => setQuery(event.target.value)}
+          onKeyDown={(event) => {
+            if (event.key === "Enter") void search();
+          }}
+        />
+        <button type="button" className="pill" disabled={busy} onClick={() => void search()}>
+          Buscar
+        </button>
+      </div>
+      <div className="custom-hits">
+        {hits.map((card) => (
+          <article key={card.id} className="custom-hit">
+            <span>{card.namePt}</span>
+            <button type="button" className="pill" onClick={() => onAdd("main", card)}>
+              Main
+            </button>
+            <button type="button" className="pill" onClick={() => onAdd("side", card)}>
+              Side
+            </button>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function closeMeta(meta: MetaView[]) {
   return meta.filter((deck) => deck.legal && deck.domainLine && deck.extraCount === 0 && deck.overlapPct >= 85);
 }
@@ -1044,11 +1316,16 @@ function ListsPanel({
   view,
   hint,
   backLabel,
+  editable = false,
   onVersion,
   onBack,
   onPlan,
   onOpen,
   onGo,
+  onRename,
+  onDelete,
+  onQty,
+  onAdd,
 }: {
   data: WorkbenchPayload;
   current: PlayableVersion;
@@ -1061,11 +1338,19 @@ function ListsPanel({
   view: "index" | "deck";
   hint: string;
   backLabel: string;
+  editable?: boolean;
   onVersion: (id: string) => void;
   onBack: () => void;
   onPlan: (plan: PlanId) => void;
   onOpen: (card: GuideCard, section: "main" | "side") => void;
   onGo: (panel: Panel) => void;
+  onRename?: (title: string) => void;
+  onDelete?: () => void;
+  onQty?: (section: "main" | "side", cardId: number, qty: number) => void;
+  onAdd?: (
+    section: "main" | "side",
+    card: { id: number; name: string; namePt: string; imagePath?: string; image?: string; banTcg?: string | null; type?: string },
+  ) => void;
 }) {
   const futureMeta = closeMeta(meta);
   const [champOpen, setChampOpen] = useState(false);
@@ -1089,7 +1374,21 @@ function ListsPanel({
           {backLabel}
         </button>
         <div className="deck-head">
-          <h2>{current.title}</h2>
+          {editable ? (
+            <label className="custom-title">
+              Nome
+              <input
+                key={current.id}
+                defaultValue={current.title}
+                onBlur={(event) => {
+                  const title = event.target.value.trim();
+                  if (title && title !== current.title) onRename?.(title);
+                }}
+              />
+            </label>
+          ) : (
+            <h2>{current.title}</h2>
+          )}
             <p>{current.plan}</p>
             <div className="meta">
               <span className="chip">Main {sumQty(current.main)}</span>
@@ -1105,9 +1404,14 @@ function ListsPanel({
                   ))
                 : null}
             </div>
-            {current.missingCopies ? (
+            {current.missingCopies && !editable ? (
               <button type="button" className="pill" onClick={() => onGo("compras")}>
                 Faltam {current.missingCopies} · ver compras
+              </button>
+            ) : null}
+            {editable ? (
+              <button type="button" className="pill" onClick={onDelete}>
+                Apagar lista
               </button>
             ) : null}
           </div>
@@ -1146,6 +1450,7 @@ function ListsPanel({
               plan={currentSet}
               ownedById={ownedById}
               onOpen={onOpen}
+              onQty={editable ? onQty : undefined}
             />
           </section>
           <section className="section">
@@ -1159,7 +1464,8 @@ function ListsPanel({
                 plan={currentSet}
                 ownedById={ownedById}
                 onOpen={onOpen}
-                />
+                onQty={editable ? onQty : undefined}
+              />
             ) : (
               <p className="empty-extra">Esta lista não tem side.</p>
             )}
@@ -1170,7 +1476,8 @@ function ListsPanel({
             </div>
             <p className="empty-extra">{current.extraNote || "Vazio — necessário para Domain."}</p>
           </section>
-          {futureMeta.length ? (
+          {editable && onAdd ? <CustomAdd onAdd={onAdd} /> : null}
+          {!editable && futureMeta.length ? (
             <section className="section">
               <button
                 type="button"
@@ -1214,12 +1521,14 @@ function CardGrid({
   plan,
   ownedById,
   onOpen,
+  onQty,
 }: {
   cards: GuideCard[];
   section: "main" | "side";
   plan: { out: Array<{ name: string; qty: number }>; inn: Array<{ name: string; qty: number }> } | null;
   ownedById: Record<number, number>;
   onOpen: (card: GuideCard, section: "main" | "side") => void;
+  onQty?: (section: "main" | "side", cardId: number, qty: number) => void;
 }) {
   const outMap = planMap(plan?.out);
   const inMap = planMap(plan?.inn);
@@ -1243,6 +1552,16 @@ function CardGrid({
               <div className="card-name">{card.namePt}</div>
               {short ? <span className="sub">falta na coleção</span> : null}
             </button>
+            {onQty ? (
+              <div className="qty-edit">
+                <button type="button" aria-label={`Tirar uma cópia de ${card.namePt}`} onClick={() => onQty(section, card.id, card.qty - 1)}>
+                  −
+                </button>
+                <button type="button" aria-label={`Adicionar uma cópia de ${card.namePt}`} onClick={() => onQty(section, card.id, card.qty + 1)}>
+                  +
+                </button>
+              </div>
+            ) : null}
           </article>
         );
       })}
