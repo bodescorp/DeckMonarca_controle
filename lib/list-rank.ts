@@ -4,6 +4,7 @@ export type RankedList = {
   id: string;
   rank: number;
   score: number;
+  motorScore: number;
   why: string;
 };
 
@@ -76,13 +77,68 @@ function engineScore(main: RankCard[]) {
   };
 }
 
-function whyOf(parts: ReturnType<typeof engineScore>) {
+/**
+ * Score vs TCG Advanced atual (F/L 19/10/2026): campo dominado por Extra
+ * (Angelechy, Elfnote/Ars Magna, Toon). Domain corta Extra; handtrap e
+ * quebra de board decidem o Swiss. Não usa overlap de listas Monarca.
+ */
+function metaScore(main: RankCard[]) {
+  const lock =
+    Math.min(3, qty(main, "Domain of the True Monarchs")) * 5 +
+    qty(main, "Majesty's Fiend") * 4 +
+    Math.min(2, qty(main, "Vanity's Fiend")) * 4 +
+    qty(main, "The Monarchs Erupt") * 3 +
+    Math.min(2, qty(main, "Escalation of the Monarchs")) * 3 +
+    qty(main, "March of the Monarchs");
+
+  const interact =
+    Math.min(3, qty(main, "Ash Blossom & Joyous Spring")) * 5 +
+    Math.min(1, qty(main, "Droll & Lock Bird")) * 5 +
+    Math.min(3, qty(main, "Infinite Impermanence")) * 4 +
+    Math.min(3, qty(main, "Effect Veiler")) * 3;
+
+  const breakers =
+    Math.min(3, qty(main, 'Spell Card "Soul Exchange"')) * 3 +
+    Math.min(3, qty(main, "The Monarchs Stormforth")) * 2 +
+    Math.min(2, qty(main, "Forbidden Droplet")) * 3 +
+    qty(main, "Dark Ruler No More") * 3 +
+    Math.min(3, qty(main, "Evenly Matched")) * 5 +
+    Math.min(3, qty(main, "The Winged Dragon of Ra - Sphere Mode")) * 5 +
+    Math.min(3, qty(main, "Mulcharmy Fuwalos")) * 5 +
+    Math.min(3, qty(main, "Nibiru, the Primal Being")) * 5 +
+    Math.min(2, qty(main, "Cosmic Cyclone")) * 2 +
+    Math.min(2, qty(main, "Mystical Space Typhoon"));
+
+  const extraHate = Math.min(2, qty(main, "Zaborg the Mega Monarch")) * 2;
+
+  const engine = Math.min(
+    12,
+    Math.min(3, qty(main, "Demiurge Ema")) * 2 +
+      Math.min(3, qty(main, "Tessera the Primal Squire")) +
+      Math.min(3, qty(main, "Pantheism of the Monarchs")) +
+      Math.min(3, qty(main, "Tenacity of the Monarchs")),
+  );
+
+  return {
+    score: lock + interact + breakers + extraHate + engine,
+    lock,
+    interact,
+    breakers,
+    extraHate,
+  };
+}
+
+function whyMeta(parts: ReturnType<typeof metaScore>, motor: ReturnType<typeof engineScore>) {
   const bits: string[] = [];
-  if (parts.extra >= 9) bits.push("motor com Reforço, Um por Um, Enterro ou Retorno");
-  if (parts.lock >= 20) bits.push("fecho de Domain e tributo no turno seguinte");
-  if (parts.starters >= 30) bits.push("mais peças para começar o tributo");
-  if (parts.opponentSlots <= 2) bits.push("main quase só com o próprio combo");
-  else bits.push(`${parts.opponentSlots} cartas do main dependem do oponente`);
+  if (parts.interact >= 20) bits.push("handtraps para o Swiss contra Extra");
+  else if (parts.interact >= 10) bits.push("interação parcial no Game 1");
+  else bits.push("pouca interação no Game 1");
+  if (parts.lock >= 24) bits.push("fecho Domain forte");
+  else if (parts.lock >= 16) bits.push("Domain no main");
+  if (parts.breakers >= 20) bits.push("quebra de board para Ir 2º");
+  else if (parts.breakers >= 10) bits.push("alguma pressão Ir 2º");
+  if (parts.extraHate >= 4) bits.push("Zaborg contra Extra no campo");
+  if (motor.score >= 85 && parts.interact < 10) bits.push("motor alto, fraco no meta atual");
   return bits.join(". ") + ".";
 }
 
@@ -91,20 +147,23 @@ export function rankLists(
 ): RankedList[] {
   return versions
     .map((version) => {
-      const parts = engineScore(version.main);
+      const motor = engineScore(version.main);
+      const meta = metaScore(version.main);
       return {
         id: version.id,
         title: version.title,
         legal: version.legal,
-        score: version.legal ? parts.score : -1,
-        why: version.legal ? whyOf(parts) : "Lista ilegal na banlist atual.",
+        score: version.legal ? meta.score : -1,
+        motorScore: version.legal ? motor.score : -1,
+        why: version.legal ? whyMeta(meta, motor) : "Lista ilegal na banlist atual.",
       };
     })
-    .sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, "pt-BR"))
+    .sort((a, b) => b.score - a.score || b.motorScore - a.motorScore || a.title.localeCompare(b.title, "pt-BR"))
     .map((item, index) => ({
       id: item.id,
       rank: index + 1,
       score: item.score,
+      motorScore: item.motorScore,
       why: item.why,
     }));
 }
