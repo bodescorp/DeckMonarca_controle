@@ -60,12 +60,12 @@ window.MONARCA_DECK = {
       "image": "images/27204311.jpg",
       "type": "Effect Monster",
       "want": 2,
-      "have": 0,
-      "need": 2,
+      "have": 1,
+      "need": 1,
       "qty": 2,
       "priority": 1,
       "group": "alvo",
-      "why": "Pacote Swiss #2. Corta extensão Extra (Elfnote/Raise Moon). Mantenha 2, não 1.",
+      "why": "Pacote Swiss #2. Você tem ×1; falta ×1 para o pacote de 8 (alvo ×2).",
       "substitutes": [],
       "noGoodSub": true,
       "banned": false
@@ -590,7 +590,8 @@ window.MONARCA_DECK = {
     "Ash Blossom & Joyous Spring": 3,
     "Mithra the Thunder Vassal": 2,
     "Demiurge Ema": 3,
-    "Seleglare the Luminous Lunar Dragon": 1
+    "Seleglare the Luminous Lunar Dragon": 1,
+    "Nibiru, the Primal Being": 1
   },
   "versions": [
     {
