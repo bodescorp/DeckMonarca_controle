@@ -50,6 +50,7 @@ Domain Extra 0. Listas: Síntese (Swiss misto / mais competitiva), Meta Local (a
 - 1× Landrobe, o Vassalo da Rocha (Landrobe the Rock Vassal)
 - 3× Marcha dos Monarcas (March of the Monarchs)
 - 2× Mithra, o Vassalo do Trovão (Mithra the Thunder Vassal)
+- 1× Nibiru, o Ser Primitivo (Nibiru, the Primal Being)
 - 3× O Monarca Avança (The Monarchs Stormforth)
 - 3× O Monarca Primordial (The Prime Monarch)
 - 3× O Plano Principal dos Monarcas (The Monarchs Masterplan)
@@ -152,19 +153,19 @@ Pool físico para montar qualquer lista meta owned (6 versões): 63 cópias / 29
 Futuro tem cinco papéis com o pacote novo (Fuwalos, Esfera, Confronto Justo, Nibiru): Swiss (Handtrap), pacote no main (Alvo), Ir 2º (Break), Extra/backrow (Extra), Ir 1º (Lock). A nota vs meta já assume a lista montada; faltar cópia só diz que ainda não dá para jogar. Domain futuro e Duel Evolution futuro saíram: repetiam o pacote ou eram motor puro fraco no meta atual.
 Personalizada guarda listas do jogador e arquivos fora do Swiss (Duel Evolution, Ema Motor, Claude, ChatGPT, Domain, Hate Extra). Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.
 
-- #1 Ema Handtrap futuro: meta 87 · motor 58 · faltam 8 cópias · handtraps para o Swiss contra Extra. Domain no main. quebra de board para Ir 2º.
-- #2 Ema Alvo: meta 79 · motor 64 · faltam 8 cópias · handtraps para o Swiss contra Extra. quebra de board para Ir 2º.
-- #3 Ema Break futuro: meta 71 · motor 61 · faltam 8 cópias · pouca interação no Game 1. Domain no main. quebra de board para Ir 2º.
-- #4 Ema Extra futuro: meta 70 · motor 64 · faltam 7 cópias · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º. Zaborg contra Extra no campo.
-- #5 Ema Lock futuro: meta 66 · motor 81 · faltam 8 cópias · interação parcial no Game 1. fecho Domain forte.
+- #1 Ema Handtrap futuro: meta 87 · motor 58 · faltam 7 cópias · handtraps para o Swiss contra Extra. Domain no main. quebra de board para Ir 2º.
+- #2 Ema Alvo: meta 79 · motor 64 · faltam 7 cópias · handtraps para o Swiss contra Extra. quebra de board para Ir 2º.
+- #3 Ema Break futuro: meta 71 · motor 61 · faltam 7 cópias · pouca interação no Game 1. Domain no main. quebra de board para Ir 2º.
+- #4 Ema Extra futuro: meta 70 · motor 64 · faltam 6 cópias · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º. Zaborg contra Extra no campo.
+- #5 Ema Lock futuro: meta 66 · motor 81 · faltam 7 cópias · interação parcial no Game 1. fecho Domain forte.
 
 ## Compras
 
 ### Variações futuras
 - 2× Confronto Justo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
 - 2× Mulcharmy Fuwalos: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
-- 2× Nibiru, o Ser Primitivo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
 - 2× O Dragão Alado de Rá - Modo Esfera: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
+- 1× Nibiru, o Ser Primitivo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
 
 ### Campeonato legal próximo
 - 3× Mobius, o Mega Monarca: Aparece em lista legal próxima de Domain: Monarch (October 2026). Não entra na próxima lista.
@@ -203,22 +204,22 @@ Side fora do cache: Domain Monarch 2016.
 - Monarch (October 2026) · sem colocação · jogador n/d · overlap 98% · legal na F/L atual · https://ygoprodeck.com/deck/monarch-october-2026-739548
 - Monarch · sem colocação · jogador n/d · overlap 93% · legal na F/L atual · https://ygoprodeck.com/deck/monarch-669106
 - Domain Monarch 2016 · sem colocação · jogador n/d · overlap 85% · legal na F/L atual · https://ygoprodeck.com/deck/domain-monarch-2016-739937
-- Domain of the Kashtira · sem colocação · jogador n/d · overlap 63% · legal na F/L atual · https://ygoprodeck.com/deck/domain-of-the-kashtira-616367
+- Domain of the Kashtira · sem colocação · jogador n/d · overlap 65% · legal na F/L atual · https://ygoprodeck.com/deck/domain-of-the-kashtira-616367
 - Monarch · sem colocação · jogador n/d · overlap 98% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-622587
-- Monarch · sem colocação · jogador n/d · overlap 95% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-681368
 - Monarch win regional · sem colocação · jogador n/d · overlap 95% · ilegal agora: Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-win-regional-659212
+- Monarch · sem colocação · jogador n/d · overlap 95% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-681368
 - Rochester WCQ Regional · Winner · Chandler Scott · overlap 93% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/domain-monarch-659214
 - Monarch Peeps · sem colocação · jogador n/d · overlap 93% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, Julgamento Solene · https://ygoprodeck.com/deck/monarch-peeps-628354
 - Mega monarch cometitive · sem colocação · jogador n/d · overlap 91% · ilegal agora: Limitar Invocação, Só Pode Haver Um · https://ygoprodeck.com/deck/mega-monarch-cometitive-708901
 - Mega monarch · sem colocação · jogador n/d · overlap 91% · ilegal agora: Limitar Invocação, Só Pode Haver Um · https://ygoprodeck.com/deck/mega-monarch-708893
 - Monarchs Local 19 07 2025 · sem colocação · jogador n/d · overlap 90% · ilegal agora: Chamado da Cova, Julgamento Solene, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarchs-local-19-07-2025-623941
 - Monarch Extra Deck Lock V1 · sem colocação · jogador n/d · overlap 88% · ilegal agora: Fragrância Anti-Magia, Designador de Crossout · https://ygoprodeck.com/deck/monarch-extra-deck-lock-v1-508893
+- Trinidad and Tobago National Championship 2026 · Top 8 · Marcel Phillips · overlap 88% · ilegal agora: Chamado da Cova, Designador de Crossout, PSÍ-Armação Senhor Omega, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-715895
 - Brisbane WCQ Regional · Top 8 · Jake Truswell · overlap 85% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/dogmatika-monarch-705141
-- Trinidad and Tobago National Championship 2026 · Top 8 · Marcel Phillips · overlap 85% · ilegal agora: Chamado da Cova, Designador de Crossout, PSÍ-Armação Senhor Omega, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-715895
 - Saint Peters WCQ Regional · Top 4 · Michael Warfield · overlap 85% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/dogmatika-monarch-689721
 - Old School Monarch · sem colocação · jogador n/d · overlap 83% · ilegal agora: Julgamento Solene · https://ygoprodeck.com/deck/old-school-monarch-544837
 - Cork WCQ Regional · Top 8 · Cormac Ward · overlap 68% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/dogmatika-monarch-673542
-- Monarch Mitsufodase · sem colocação · jogador n/d · overlap 53% · ilegal agora: Ame no Habakiri no Mitsurugi, Chamado da Cova, Talento da Tática Tripla · https://ygoprodeck.com/deck/monarch-mitsufodase-611090
+- Monarch Mitsufodase · sem colocação · jogador n/d · overlap 55% · ilegal agora: Ame no Habakiri no Mitsurugi, Chamado da Cova, Talento da Tática Tripla · https://ygoprodeck.com/deck/monarch-mitsufodase-611090
 - Swansea WCQ Regional · Top 8 · Ben Gregson · overlap 50% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, Fusão do Marcado, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Almas dos Magos · https://ygoprodeck.com/deck/branded-dogmatika-monarch-708035
 - Monarch Branded Slop · sem colocação · jogador n/d · overlap 44% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Almas dos Magos · https://ygoprodeck.com/deck/monarch-branded-slop-714949
 - Macro monarch stun · sem colocação · jogador n/d · overlap 35% · ilegal agora: Só Pode Haver Um · https://ygoprodeck.com/deck/macro-monarch-stun-716516
