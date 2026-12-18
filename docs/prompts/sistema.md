@@ -10,5 +10,6 @@ Limited conta main+side+extra juntos. Não recomende 2× Droll nem Chamado da Co
 Arquivos:
 - docs/contexto-deck.md
 - docs/prompts/estrategia.md
+- docs/prompts/meta-melhoria.md
 - docs/prompts/combos.md
 - docs/prompts/compras.md

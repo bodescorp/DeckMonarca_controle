@@ -12,10 +12,12 @@ function listBlock(title: string, cards: Array<{ qty: number; namePt: string; na
 export async function buildDocs() {
   const data = await loadWorkbench();
   const ranked = rankLists(data.versions);
+  const playable = data.versions.filter((version) => version.playable);
   const recommended =
-    data.versions.find((version) => version.id === bestPlayableId(data.versions, ranked)) ||
-    data.versions.find((version) => version.id === data.recommended) ||
+    playable.find((version) => version.id === data.recommended) ||
+    playable.find((version) => version.id === bestPlayableId(data.versions, ranked)) ||
     data.versions[0];
+  const topMeta = ranked.find((item) => playable.some((version) => version.id === item.id));
 
   const contexto = [
     "# Contexto do deck — Monarca 2026",
@@ -23,7 +25,7 @@ export async function buildDocs() {
     "Use este arquivo como contexto para qualquer modelo de IA.",
     "O jogador quer montar um deck competitivo com as cartas que já tem, comparar variações e decidir compras.",
     "",
-    `Linha ativa: ${recommended?.title ?? "Ema Domain"}, topo do ranking de motor entre as listas que a coleção completa. Extra 0 para Domain of the True Monarchs.`,
+    `Linha ativa (Swiss / consenso): ${recommended?.title ?? "Ema Domain"}. Ranking bruto vs meta pode apontar outra lista (#1 atual: ${topMeta ? data.versions.find((v) => v.id === topMeta.id)?.title : "—"}; score ${topMeta?.score ?? "—"}). Extra 0 para Domain of the True Monarchs.`,
     data.inventoryNote,
     "",
     "## Regras do formato desta coleção",
@@ -48,22 +50,32 @@ export async function buildDocs() {
     recommended ? listBlock(`Side — ${recommended.title}`, recommended.side) : "",
     "## Ranking das estratégias",
     "",
-    "Listas ordena só as estratégias que a coleção já monta. A ordem usa o main: início do tributo, buscas, fecho de Domain e combos próprios. Cartas que dependem do oponente, campeonato e histórico de partidas não entram. Ir 1º e Ir 2º são planos de side dentro de cada lista, não listas separadas.",
+    "Listas tem cinco papéis owned: Síntese (Swiss), Gemini (Domain×3/Tenacity×3), Zaborg Handtrap, Lock e Break. Claude, ChatGPT, Domain base e Hate Extra foram para Personalizada (arquivo) — clones ou base morta. A nota de motor não decide o #1. Ir 1º e Ir 2º são planos de side, não listas separadas.",
     "",
     ...rankLists(data.versions.filter((version) => version.playable)).map((item) => {
       const version = data.versions.find((entry) => entry.id === item.id);
-      return `- #${item.rank} ${version?.title ?? item.id}: ${item.score} · coleção completa · ${item.why}`;
+      return `- #${item.rank} ${version?.title ?? item.id}: meta ${item.score} · motor ${item.motorScore} · coleção completa · ${item.why}`;
+    }),
+    "",
+    "## Cartas principais (levar no case)",
+    "",
+    `Pool físico para montar qualquer lista meta owned (${data.carryPool.versionCount} versões): ${data.carryPool.copies} cópias / ${data.carryPool.names} nomes. União do máximo main+side de cada versão — não é uma lista registrada de 40/15.`,
+    "",
+    ...data.carryPool.cards.map((card) => {
+      const tag = card.inAll ? "núcleo" : "flex";
+      const short = card.short ? ` · falta ${card.short}` : "";
+      return `- ${card.need}× ${card.namePt} (${tag}${short}) · ${card.versions.join(", ")}`;
     }),
     "",
     "## Variações futuras",
     "",
-    "Futuro ordena as variações deste deck que usam o pacote novo: Fuwalos, Esfera, Confronto Justo e Nibiru. Elas ficam fora do ranking jogável até as compras.",
-    "Personalizada guarda as versões que o jogador monta. Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.",
+    "Futuro tem cinco papéis com o pacote novo (Fuwalos, Esfera, Confronto Justo, Nibiru): Swiss (Handtrap), pacote no main (Alvo), Ir 2º (Break), Extra/backrow (Extra), Ir 1º (Lock). A nota vs meta já assume a lista montada; faltar cópia só diz que ainda não dá para jogar. Domain futuro e Duel Evolution futuro saíram: repetiam o pacote ou eram motor puro fraco no meta atual.",
+    "Personalizada guarda listas do jogador e arquivos fora do Swiss (Duel Evolution, Ema Motor, Claude, ChatGPT, Domain, Hate Extra). Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.",
     "",
     ...rankLists(data.versions.filter((version) => !version.playable)).map((item) => {
       const version = data.versions.find((entry) => entry.id === item.id);
       const ready = version?.legal ? `faltam ${version.missingCopies} cópias` : "ilegal";
-      return `- ${version?.title ?? item.id}: ${item.score} · ${ready} · ${item.why}`;
+      return `- #${item.rank} ${version?.title ?? item.id}: meta ${item.score} · motor ${item.motorScore} · ${ready} · ${item.why}`;
     }),
     "",
     "## Compras",
@@ -110,7 +122,7 @@ export async function buildDocs() {
     "Responda em português do Brasil, direto, sem inventar carta que não esteja no contexto.",
     "",
     "Tarefa:",
-    "1. A melhor montagem interna é o topo do ranking de motor: efeitos e combos do main. Não use campeonato nem histórico de partidas para essa ordem. Se a pergunta for contra um oponente, diga que esse ranking ignora Ir 2º.",
+    "1. A melhor lista para torneio é o topo do ranking vs meta (nota meta). Domain + handtraps + quebra de board. A nota de motor mede só o combo interno e não decide o #1. Futuro com pontuação alta ainda falta carta até as compras.",
     "2. Separe o plano de Ir 1º e Ir 2º.",
     "3. Aponte 3 erros comuns: Majesty cedo demais, Extra no Domain, side genérico.",
     "4. Se uma lista de campeonato tiver overlap baixo, diga o que ela faz diferente e o que ainda não dá para copiar.",
@@ -158,6 +170,7 @@ export async function buildDocs() {
     "Arquivos:",
     "- docs/contexto-deck.md",
     "- docs/prompts/estrategia.md",
+    "- docs/prompts/meta-melhoria.md",
     "- docs/prompts/combos.md",
     "- docs/prompts/compras.md",
     "",

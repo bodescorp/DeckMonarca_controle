@@ -2,13 +2,14 @@
 
 Sistema para montar Monarca competitivo com as cartas que você tem: coleção, variações locais, compras, listas de campeonato e contexto para IA.
 
-Linha ativa: o topo do ranking de estratégias que a coleção já monta. Futuro é a lista das variações dessas estratégias depois das cartas novas.
+Linha ativa: Ema Handtrap (Síntese). Em Listas: Síntese, Gemini, Zaborg HT, Lock, Break. Claude/ChatGPT/Domain/Hate Extra estão na Personalizada.
 
 ## O que o app faz
 
-- Listas: ranking das estratégias deste deck que a coleção já monta. Abrir uma lista mostra a decklist; voltar retorna ao ranking.
-- Futuro: ranking das variações futuras deste deck. Abrir uma lista mostra a decklist; as compras ficam em Compras.
-- Personalizada: suas listas. Crie a partir de uma lista pronta, edite main e side, e volte ao ranking pessoal.
+- Listas: ranking vs meta Advanced (Extra + interação). Cinco papéis owned: Síntese, Gemini, Zaborg HT, Lock, Break.
+- Cartas principais: pool físico (case) para montar qualquer lista meta owned — união do máximo main+side.
+- Futuro: cinco papéis depois do pacote de 8 (Fuwalos, Nibiru, Sphere, Confronto Justo). Ghost Ogre×2 é compra opcional depois. Faltar carta não muda a nota.
+- Personalizada: suas listas e arquivos (Duel Evolution, Motor, Claude, ChatGPT, Domain, Hate Extra). Crie a partir de uma lista pronta, edite main e side.
 - Cada lista mantém os planos de side Ir 1º / Ir 2º.
 - Coleção editável
 - Compras recalculadas pelo inventário: primeiro o que falta para as variações futuras, depois o campeonato legal próximo

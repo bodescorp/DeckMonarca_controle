@@ -3,8 +3,8 @@
 Use este arquivo como contexto para qualquer modelo de IA.
 O jogador quer montar um deck competitivo com as cartas que já tem, comparar variações e decidir compras.
 
-Linha ativa: Domain Ema — Duel Evolution, topo do ranking de motor entre as listas que a coleção completa. Extra 0 para Domain of the True Monarchs.
-Domain Extra 0. Listas reúne as estratégias que a coleção já monta. Futuro lista as variações dessas estratégias depois do pacote novo: Fuwalos, Esfera, Confronto Justo e Nibiru. Astrazma fica opcional. Campeonato legal próximo entra em Compras. P3 Extra = sair do Domain.
+Linha ativa (Swiss / consenso): Ema Handtrap. Ranking bruto vs meta pode apontar outra lista (#1 atual: Ema Hybrid Gemini; score 77). Extra 0 para Domain of the True Monarchs.
+Domain Extra 0. Listas: Síntese, Gemini, Zaborg HT, Lock, Break. Claude/ChatGPT/Domain/Hate Extra estão na Personalizada (arquivo). Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru. Campeonato legal próximo entra em Compras. P3 Extra = sair do Domain.
 
 ## Regras do formato desta coleção
 
@@ -60,6 +60,7 @@ Domain Extra 0. Listas reúne as estratégias que a coleção já monta. Futuro 
 - 1× Raiza, a Mega Monarca (Raiza the Mega Monarch)
 - 1× Reforço do Exército (Reinforcement of the Army)
 - 3× Retorno dos Monarcas (Return of the Monarchs)
+- 1× Sacrifício de Cordas de Aço (Steel-Stringed Sacrifice)
 - 1× Seleglare, o Dragão Lunar Brilhante (Seleglare the Luminous Lunar Dragon)
 - 3× Tenacidade dos Monarcas (Tenacity of the Monarchs)
 - 3× Tessera, a Escudeira Primordial (Tessera the Primal Squire)
@@ -68,65 +69,101 @@ Domain Extra 0. Listas reúne as estratégias que a coleção já monta. Futuro 
 - 1× Zaborg o Trovão Monarca (Zaborg the Thunder Monarch)
 - 2× Zaborg, o Mega Monarca (Zaborg the Mega Monarch)
 
-## Main — Domain Ema — Duel Evolution
+## Main — Ema Handtrap
 
 - 3× Demiurgo Ema (Demiurge Ema)
 - 2× Erebus, o Monarca do Submundo (Erebus the Underworld Monarch)
-- 3× Ehther, o Monarca Celestial (Ehther the Heavenly Monarch)
-- 1× Demônio da Vaidade (Vanity's Fiend)
-- 1× Seleglare, o Dragão Lunar Brilhante (Seleglare the Luminous Lunar Dragon)
+- 2× Ehther, o Monarca Celestial (Ehther the Heavenly Monarch)
 - 3× Eidos, o Monarca do Submundo (Eidos the Underworld Monarch)
+- 1× Demônio da Vaidade (Vanity's Fiend)
 - 1× Demônio da Sua Majestade (Majesty's Fiend)
-- 2× Eidos, o Escudeiro do Submundo (Eidos the Underworld Squire)
 - 3× Tessera, a Escudeira Primordial (Tessera the Primal Squire)
-- 3× Edea, a Escudeira Celestial (Edea the Heavenly Squire)
-- 3× A Revolta dos Monarcas (The Monarchs Revolt)
+- 2× Edea, a Escudeira Celestial (Edea the Heavenly Squire)
+- 3× Flor de Cinzas & Primavera Alegre (Ash Blossom & Joyous Spring)
+- 1× Droll & Pássaro Tranca (Droll & Lock Bird)
+- 2× Véu de Efeitos (Effect Veiler)
+- 3× Impermanência Infinita (Infinite Impermanence)
 - 3× Panteísmo dos Monarcas (Pantheism of the Monarchs)
-- 3× Tenacidade dos Monarcas (Tenacity of the Monarchs)
-- 2× O Plano Principal dos Monarcas (The Monarchs Masterplan)
-- 1× A Tempestade dos Monarcas (The Monarchs Stormforth)
-- 1× Retorno dos Monarcas (Return of the Monarchs)
+- 2× Tenacidade dos Monarcas (Tenacity of the Monarchs)
+- 3× A Revolta dos Monarcas (The Monarchs Revolt)
+- 2× A Tempestade dos Monarcas (The Monarchs Stormforth)
 - 2× Domínio dos Verdadeiros Monarcas (Domain of the True Monarchs)
-- 1× A Erupção dos Monarcas (The Monarchs Erupt)
 - 1× O Monarca Primordial (The Prime Monarch)
-- 1× Perfeição Monárquica (Monarchic Perfection)
+- 1× A Erupção dos Monarcas (The Monarchs Erupt)
 
-## Side — Domain Ema — Duel Evolution
+## Side — Ema Handtrap
 
+- 3× Card de Magia "Troca de Almas" (Spell Card "Soul Exchange")
+- 1× Eidos, o Escudeiro do Submundo (Eidos the Underworld Squire)
+- 2× Gotícula Proibida (Forbidden Droplet)
+- 1× Não Mais o Senhor das Trevas (Dark Ruler No More)
+- 2× Escalada dos Monarcas (Escalation of the Monarchs)
+- 2× Zaborg, o Mega Monarca (Zaborg the Mega Monarch)
+- 1× Demônio da Vaidade (Vanity's Fiend)
+- 3× Ciclone Cósmico (Cosmic Cyclone)
 
 ## Ranking das estratégias
 
-Listas ordena só as estratégias que a coleção já monta. A ordem usa o main: início do tributo, buscas, fecho de Domain e combos próprios. Cartas que dependem do oponente, campeonato e histórico de partidas não entram. Ir 1º e Ir 2º são planos de side dentro de cada lista, não listas separadas.
+Listas tem cinco papéis owned: Síntese (Swiss), Gemini (Domain×3/Tenacity×3), Zaborg Handtrap, Lock e Break. Claude, ChatGPT, Domain base e Hate Extra foram para Personalizada (arquivo) — clones ou base morta. A nota de motor não decide o #1. Ir 1º e Ir 2º são planos de side, não listas separadas.
 
-- #1 Domain Ema — Duel Evolution: 91 · coleção completa · mais peças para começar o tributo. main quase só com o próprio combo.
-- #2 Ema Lock: 81 · coleção completa · fecho de Domain e tributo no turno seguinte. 4 cartas do main dependem do oponente.
-- #3 Ema Motor: 76 · coleção completa · motor com Reforço, Um por Um, Enterro ou Retorno. 7 cartas do main dependem do oponente.
-- #4 Ema Domain: 72 · coleção completa · 7 cartas do main dependem do oponente.
-- #5 Ema Hate Extra: 69 · coleção completa · 8 cartas do main dependem do oponente.
-- #6 Ema Break: 66 · coleção completa · 9 cartas do main dependem do oponente.
-- #7 Ema Zaborg Handtrap: 63 · coleção completa · 10 cartas do main dependem do oponente.
-- #8 Ema Handtrap: 60 · coleção completa · 11 cartas do main dependem do oponente.
+- #1 Ema Hybrid Gemini: meta 77 · motor 64 · coleção completa · handtraps para o Swiss contra Extra. fecho Domain forte.
+- #2 Ema Handtrap: meta 75 · motor 60 · coleção completa · handtraps para o Swiss contra Extra. Domain no main.
+- #3 Ema Zaborg Handtrap: meta 69 · motor 63 · coleção completa · handtraps para o Swiss contra Extra. Domain no main. Zaborg contra Extra no campo.
+- #4 Ema Lock: meta 66 · motor 81 · coleção completa · interação parcial no Game 1. fecho Domain forte.
+- #5 Ema Break: meta 61 · motor 66 · coleção completa · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º.
+
+## Cartas principais (levar no case)
+
+Pool físico para montar qualquer lista meta owned (5 versões): 63 cópias / 29 nomes. União do máximo main+side de cada versão — não é uma lista registrada de 40/15.
+
+- 3× A Revolta dos Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× A Tempestade dos Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Card de Magia "Troca de Almas" (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Demiurgo Ema (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Domínio dos Verdadeiros Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Eidos, o Monarca do Submundo (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Flor de Cinzas & Primavera Alegre (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Impermanência Infinita (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Panteísmo dos Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Tenacidade dos Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Tessera, a Escudeira Primordial (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Véu de Efeitos (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Demônio da Vaidade (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Edea, a Escudeira Celestial (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Ehther, o Monarca Celestial (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Eidos, o Escudeiro do Submundo (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Erebus, o Monarca do Submundo (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Escalada dos Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Gotícula Proibida (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 2× Zaborg, o Mega Monarca (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 1× A Erupção dos Monarcas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 1× Demônio da Sua Majestade (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 1× Droll & Pássaro Tranca (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 1× Não Mais o Senhor das Trevas (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 1× O Monarca Primordial (núcleo) · Ema Lock, Ema Zaborg Handtrap, Ema Break, Ema Hybrid Gemini, Ema Handtrap
+- 3× Ciclone Cósmico (flex) · Ema Hybrid Gemini, Ema Handtrap
+- 1× Marcha dos Monarcas (flex) · Ema Lock
+- 1× O Plano Principal dos Monarcas (flex) · Ema Lock, Ema Break
+- 1× Seleglare, o Dragão Lunar Brilhante (flex) · Ema Lock, Ema Zaborg Handtrap, Ema Break
 
 ## Variações futuras
 
-Futuro ordena as variações deste deck que usam o pacote novo: Fuwalos, Esfera, Confronto Justo e Nibiru. Elas ficam fora do ranking jogável até as compras.
-Personalizada guarda as versões que o jogador monta. Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.
+Futuro tem cinco papéis com o pacote novo (Fuwalos, Esfera, Confronto Justo, Nibiru): Swiss (Handtrap), pacote no main (Alvo), Ir 2º (Break), Extra/backrow (Extra), Ir 1º (Lock). A nota vs meta já assume a lista montada; faltar cópia só diz que ainda não dá para jogar. Domain futuro e Duel Evolution futuro saíram: repetiam o pacote ou eram motor puro fraco no meta atual.
+Personalizada guarda listas do jogador e arquivos fora do Swiss (Duel Evolution, Ema Motor, Claude, ChatGPT, Domain, Hate Extra). Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.
 
-- Duel Evolution futuro: 91 · faltam 8 cópias · mais peças para começar o tributo. main quase só com o próprio combo.
-- Ema Lock futuro: 81 · faltam 8 cópias · fecho de Domain e tributo no turno seguinte. 4 cartas do main dependem do oponente.
-- Ema Domain futuro: 70 · faltam 7 cópias · 8 cartas do main dependem do oponente.
-- Ema Alvo: 68 · faltam 8 cópias · motor com Reforço, Um por Um, Enterro ou Retorno. 10 cartas do main dependem do oponente.
-- Ema Hate Extra futuro: 64 · faltam 7 cópias · 10 cartas do main dependem do oponente.
-- Ema Break futuro: 61 · faltam 8 cópias · 11 cartas do main dependem do oponente.
-- Ema Handtrap futuro: 58 · faltam 8 cópias · 12 cartas do main dependem do oponente.
+- #1 Ema Handtrap futuro: meta 87 · motor 58 · faltam 8 cópias · handtraps para o Swiss contra Extra. Domain no main. quebra de board para Ir 2º.
+- #2 Ema Alvo: meta 79 · motor 64 · faltam 8 cópias · handtraps para o Swiss contra Extra. quebra de board para Ir 2º.
+- #3 Ema Break futuro: meta 71 · motor 61 · faltam 8 cópias · pouca interação no Game 1. Domain no main. quebra de board para Ir 2º.
+- #4 Ema Extra futuro: meta 70 · motor 64 · faltam 7 cópias · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º. Zaborg contra Extra no campo.
+- #5 Ema Lock futuro: meta 66 · motor 81 · faltam 8 cópias · interação parcial no Game 1. fecho Domain forte.
 
 ## Compras
 
 ### Variações futuras
-- 2× Confronto Justo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Hate Extra futuro, Ema Domain futuro, Duel Evolution futuro. Sem essas cópias a lista não fica completa.
-- 2× Mulcharmy Fuwalos: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Hate Extra futuro, Ema Domain futuro, Duel Evolution futuro. Sem essas cópias a lista não fica completa.
-- 2× Nibiru, o Ser Primitivo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Hate Extra futuro, Ema Domain futuro, Duel Evolution futuro. Sem essas cópias a lista não fica completa.
-- 2× O Dragão Alado de Rá - Modo Esfera: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Hate Extra futuro, Ema Domain futuro, Duel Evolution futuro. Sem essas cópias a lista não fica completa.
+- 2× Confronto Justo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
+- 2× Mulcharmy Fuwalos: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
+- 2× Nibiru, o Ser Primitivo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
+- 2× O Dragão Alado de Rá - Modo Esfera: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
 
 ### Campeonato legal próximo
 - 3× Mobius, o Mega Monarca: Aparece em lista legal próxima de Domain: Monarch (October 2026). Não entra na próxima lista.
@@ -142,12 +179,12 @@ Personalizada guarda as versões que o jogador monta. Editar uma lista pessoal n
 - 1× Fascinação das Trevas: Aparece em lista legal próxima de Domain: Domain Monarch 2016. Não entra na próxima lista.
 - 1× Grandmarg, o Monarca da Rocha: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
 - 1× Julgamento Solene: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
-- 1× Sacrifício de Cordas de Aço: Aparece em lista legal próxima de Domain: Monarch (October 2026). Não entra na próxima lista.
 - 1× Thestalos, o Mega Monarca: Aparece em lista legal próxima de Domain: Domain Monarch 2016, Monarch. Não entra na próxima lista.
 
 ### Opcional
 - 2× Astrazma Urania: 2400/1000 com negate. Ema Alvo não usa. Seleglare já cobre o slot. Compre só se quiser o efeito extra.
 - 2× Mulcharmy Purulia: Só se o meta Special Summon muito da mão. Compre Fuwalos primeiro.
+- 2× Ogro Fantasma & Coelho da Neve: Depois do pacote de 8. Anti-Angelechy/backrow contínuo. Não compre Typhoon: a coleção já tem MST×3.
 - 1× Ataque dos Monarcas: Protege Tribute / muda Atributo. Baixa urgência com Imperm/Veiler/Droplet.
 - 1× Tempestade de Relâmpagos: Limpa ATK ou S/T. Você já tem Cosmic×2 + MST×2 + Frost — compre só se quiser wipe barato Ir 2º.
 - 1× Transformação Campal: Busca Domain. Tenacidade×3 + Eidos já acham Domain — luxo anti-brick.
@@ -162,15 +199,15 @@ Side fora do cache: Domain Monarch 2016.
 
 ## Referências de campeonato
 
-- Monarch (October 2026) · sem colocação · jogador n/d · overlap 95% · legal na F/L atual · https://ygoprodeck.com/deck/monarch-october-2026-739548
+- Monarch (October 2026) · sem colocação · jogador n/d · overlap 98% · legal na F/L atual · https://ygoprodeck.com/deck/monarch-october-2026-739548
 - Monarch · sem colocação · jogador n/d · overlap 93% · legal na F/L atual · https://ygoprodeck.com/deck/monarch-669106
 - Domain Monarch 2016 · sem colocação · jogador n/d · overlap 85% · legal na F/L atual · https://ygoprodeck.com/deck/domain-monarch-2016-739937
 - Domain of the Kashtira · sem colocação · jogador n/d · overlap 63% · legal na F/L atual · https://ygoprodeck.com/deck/domain-of-the-kashtira-616367
 - Monarch · sem colocação · jogador n/d · overlap 98% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-622587
+- Monarch · sem colocação · jogador n/d · overlap 95% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-681368
 - Monarch win regional · sem colocação · jogador n/d · overlap 95% · ilegal agora: Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-win-regional-659212
 - Rochester WCQ Regional · Winner · Chandler Scott · overlap 93% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/domain-monarch-659214
 - Monarch Peeps · sem colocação · jogador n/d · overlap 93% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, Julgamento Solene · https://ygoprodeck.com/deck/monarch-peeps-628354
-- Monarch · sem colocação · jogador n/d · overlap 93% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-681368
 - Mega monarch cometitive · sem colocação · jogador n/d · overlap 91% · ilegal agora: Limitar Invocação, Só Pode Haver Um · https://ygoprodeck.com/deck/mega-monarch-cometitive-708901
 - Mega monarch · sem colocação · jogador n/d · overlap 91% · ilegal agora: Limitar Invocação, Só Pode Haver Um · https://ygoprodeck.com/deck/mega-monarch-708893
 - Monarchs Local 19 07 2025 · sem colocação · jogador n/d · overlap 90% · ilegal agora: Chamado da Cova, Julgamento Solene, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarchs-local-19-07-2025-623941
@@ -181,7 +218,7 @@ Side fora do cache: Domain Monarch 2016.
 - Old School Monarch · sem colocação · jogador n/d · overlap 83% · ilegal agora: Julgamento Solene · https://ygoprodeck.com/deck/old-school-monarch-544837
 - Cork WCQ Regional · Top 8 · Cormac Ward · overlap 68% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/dogmatika-monarch-673542
 - Monarch Mitsufodase · sem colocação · jogador n/d · overlap 53% · ilegal agora: Ame no Habakiri no Mitsurugi, Chamado da Cova, Talento da Tática Tripla · https://ygoprodeck.com/deck/monarch-mitsufodase-611090
-- Swansea WCQ Regional · Top 8 · Ben Gregson · overlap 48% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, Fusão do Marcado, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Almas dos Magos · https://ygoprodeck.com/deck/branded-dogmatika-monarch-708035
+- Swansea WCQ Regional · Top 8 · Ben Gregson · overlap 50% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, Fusão do Marcado, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Almas dos Magos · https://ygoprodeck.com/deck/branded-dogmatika-monarch-708035
 - Monarch Branded Slop · sem colocação · jogador n/d · overlap 44% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, PSÍ-Armação Senhor Omega, Albion, o Dragão Marcado, Almas dos Magos · https://ygoprodeck.com/deck/monarch-branded-slop-714949
 - Macro monarch stun · sem colocação · jogador n/d · overlap 35% · ilegal agora: Só Pode Haver Um · https://ygoprodeck.com/deck/macro-monarch-stun-716516
 - Enneacraft Monarch · sem colocação · jogador n/d · overlap 5% · ilegal agora: Albion, o Dragão Marcado, Deslocador Dimensional · https://ygoprodeck.com/deck/enneacraft-monarch-699483
