@@ -199,6 +199,47 @@ async function main() {
     }
   }
 
+  for (const archived of deck.archivedPersonal ?? []) {
+    const slots = [
+      ...(archived.main ?? []).map((card, sort) => ({ card, section: "main", sort })),
+      ...(archived.side ?? []).map((card, sort) => ({ card, section: "side", sort })),
+    ];
+    await prisma.customSlot.deleteMany({ where: { listId: archived.id } });
+    await prisma.customList.upsert({
+      where: { id: archived.id },
+      create: {
+        id: archived.id,
+        title: archived.title,
+        plan: archived.plan ?? "Arquivo pessoal.",
+        baseId: archived.baseId ?? null,
+        slots: {
+          create: slots.map((slot) => ({
+            section: slot.section,
+            qty: Number(slot.card.qty ?? 1),
+            cardId: requireCardId(slot.card, idByName),
+            sort: slot.sort,
+          })),
+        },
+      },
+      update: {
+        title: archived.title,
+        plan: archived.plan ?? "Arquivo pessoal.",
+        baseId: archived.baseId ?? null,
+        slots: {
+          create: slots.map((slot) => ({
+            section: slot.section,
+            qty: Number(slot.card.qty ?? 1),
+            cardId: requireCardId(slot.card, idByName),
+            sort: slot.sort,
+          })),
+        },
+      },
+    });
+  }
+  if ((deck.archivedPersonal ?? []).length) {
+    console.log(`Arquivo pessoal: ${(deck.archivedPersonal ?? []).length} lista(s) na Personalizada`);
+  }
+
   try {
     const { syncMetaDecks } = await import("../lib/meta");
     const meta = await syncMetaDecks();

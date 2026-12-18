@@ -58,7 +58,11 @@ export async function loadCustomLists(): Promise<CustomListView[]> {
     tag: "Personalizada",
     subtitle: list.baseId ? "Cópia editável" : "Lista própria",
     plan: list.plan,
-    notes: ["Lista pessoal. Alterar cartas aqui não muda a coleção nem as listas prontas."],
+    notes: [
+      list.plan.startsWith("Arquivo")
+        ? "Arquivo fora do ranking de Listas. Continua editável; não muda a coleção."
+        : "Lista pessoal. Alterar cartas aqui não muda a coleção nem as listas prontas.",
+    ],
     extraNote: "Vazio — necessário para Domain.",
     main: list.slots.filter((slot) => slot.section === "main").map(toCard),
     side: list.slots.filter((slot) => slot.section === "side").map(toCard),

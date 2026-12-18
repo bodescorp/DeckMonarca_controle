@@ -1,10 +1,10 @@
 window.MONARCA_DECK = {
   "brand": "Monarca 2026",
-  "inventoryNote": "Domain Extra 0. Listas reúne as estratégias que a coleção já monta. Futuro lista as variações dessas estratégias depois do pacote novo: Fuwalos, Esfera, Confronto Justo e Nibiru. Astrazma fica opcional. Campeonato legal próximo entra em Compras. P3 Extra = sair do Domain.",
+  "inventoryNote": "Domain Extra 0. Listas: Síntese, Gemini, Zaborg HT, Lock, Break. Claude/ChatGPT/Domain/Hate Extra estão na Personalizada (arquivo). Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru. Campeonato legal próximo entra em Compras. P3 Extra = sair do Domain.",
   "shop": [
     {
       "name": "Evenly Matched",
-      "namePt": "Empate Técnico",
+      "namePt": "Confronto Justo",
       "id": 15693423,
       "image": "images/15693423.jpg",
       "type": "Trap Card",
@@ -13,43 +13,15 @@ window.MONARCA_DECK = {
       "need": 2,
       "qty": 2,
       "priority": 1,
-      "group": "geral",
-      "why": "Prioridade #1 Ir 2º Domain. Droplet/DRNM que você tem não limpam sets/backrow igual.",
-      "substitutes": [
-        {
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "image": "images/15735108.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem ×3 — tributa 1"
-        },
-        {
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "image": "images/24299458.jpg",
-          "have": 2,
-          "owned": true,
-          "note": "Você tem ×2 — negate, não limpa"
-        },
-        {
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "image": "images/54693926.jpg",
-          "have": 1,
-          "owned": true,
-          "note": "Você tem ×1 — apaga efeitos"
-        }
-      ],
-      "noGoodSub": false,
+      "group": "alvo",
+      "why": "Pacote Swiss #4 (Confronto Justo). Ir 2º vs backrow/board. Compre 2 no pacote.",
+      "substitutes": [],
+      "noGoodSub": true,
       "banned": false
     },
     {
       "name": "The Winged Dragon of Ra - Sphere Mode",
-      "namePt": "Modo Esfera de Rá",
+      "namePt": "O Dragão Alado de Rá - Modo Esfera",
       "id": 10000080,
       "image": "images/10000080.jpg",
       "type": "Effect Monster",
@@ -58,38 +30,10 @@ window.MONARCA_DECK = {
       "need": 2,
       "qty": 2,
       "priority": 1,
-      "group": "geral",
-      "why": "Prioridade #1 Ir 2º. Kaiju de 3 — SE×3 cobre 1 corpo, Sphere limpa board cheio.",
-      "substitutes": [
-        {
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "image": "images/15735108.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem ×3 — tributa 1"
-        },
-        {
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "image": "images/24299458.jpg",
-          "have": 2,
-          "owned": true,
-          "note": "Você tem"
-        },
-        {
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "image": "images/54693926.jpg",
-          "have": 1,
-          "owned": true,
-          "note": "Você tem"
-        }
-      ],
-      "noGoodSub": false,
+      "group": "alvo",
+      "why": "Pacote Swiss #3. Limpa board Ir 2º. Não é opcional do pacote de 8.",
+      "substitutes": [],
+      "noGoodSub": true,
       "banned": false
     },
     {
@@ -103,43 +47,15 @@ window.MONARCA_DECK = {
       "need": 2,
       "qty": 2,
       "priority": 1,
-      "group": "geral",
-      "why": "Prioridade #1 gás Ir 2º. Ash/Droll interagem, mas não compram cartas sob pressão.",
-      "substitutes": [
-        {
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "image": "images/14558128.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem ×3 — HT sem draw"
-        },
-        {
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "image": "images/94145021.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem — Limited 1 no deck"
-        },
-        {
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "image": "images/22842126.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem — draw interno"
-        }
-      ],
-      "noGoodSub": false,
+      "group": "alvo",
+      "why": "Pacote Swiss #1. Compre 2 primeiro; 3º só depois de Nibiru/Sphere/Evenly. Não substitua o pacote por Ghost Ogre.",
+      "substitutes": [],
+      "noGoodSub": true,
       "banned": false
     },
     {
       "name": "Nibiru, the Primal Being",
-      "namePt": "Nibiru, o Ser Primordial",
+      "namePt": "Nibiru, o Ser Primitivo",
       "id": 27204311,
       "image": "images/27204311.jpg",
       "type": "Effect Monster",
@@ -148,38 +64,10 @@ window.MONARCA_DECK = {
       "need": 2,
       "qty": 2,
       "priority": 1,
-      "group": "geral",
-      "why": "Corta extensão Ir 2º (5+ invocações). Bom, mas Evenly/Sphere/Fuwalos vêm antes se o orçamento for curto.",
-      "substitutes": [
-        {
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "image": "images/14558128.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem"
-        },
-        {
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "image": "images/10045474.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem ×3"
-        },
-        {
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "image": "images/94145021.jpg",
-          "have": 3,
-          "owned": true,
-          "note": "Você tem"
-        }
-      ],
-      "noGoodSub": false,
+      "group": "alvo",
+      "why": "Pacote Swiss #2. Corta extensão Extra (Elfnote/Raise Moon). Mantenha 2, não 1.",
+      "substitutes": [],
+      "noGoodSub": true,
       "banned": false
     },
     {
@@ -288,12 +176,12 @@ window.MONARCA_DECK = {
       "image": "images/7166709.jpg",
       "type": "Effect Monster",
       "want": 1,
-      "have": 0,
-      "need": 1,
+      "have": 1,
+      "need": 0,
       "qty": 1,
       "priority": 2,
       "group": "geral",
-      "why": "Fodder flex moderno. Baixa urgência: Tessera×3 + Escudeiro×2 já cobrem tributo.",
+      "why": "Você tem ×1. Não entra no main Handtrap/Gemini: corta handtrap e o meta cai. Tessera×3 + Escudeiro cobrem tributo; Steel é recover de GY / binder. Side opcional no lugar do Escudeiro se quiser recycle, não se quiser Tribute extra.",
       "substitutes": [
         {
           "name": "Eidos the Underworld Squire",
@@ -635,6 +523,31 @@ window.MONARCA_DECK = {
       "substitutes": [],
       "noGoodSub": true,
       "banned": false
+    },
+    {
+      "name": "Ghost Ogre & Snow Rabbit",
+      "namePt": "Ogro Fantasma & Coelho da Neve",
+      "id": 59438930,
+      "type": "Tuner Monster",
+      "qty": 2,
+      "want": 2,
+      "need": 2,
+      "have": 0,
+      "priority": 2,
+      "group": "opcional",
+      "why": "Depois do pacote de 8. Anti-Angelechy/backrow contínuo. Não compre Typhoon: a coleção já tem MST×3.",
+      "substitutes": [
+        {
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "have": 3,
+          "owned": true,
+          "note": "Já owned"
+        }
+      ],
+      "noGoodSub": false,
+      "banned": false
     }
   ],
   "owned": {
@@ -681,20 +594,20 @@ window.MONARCA_DECK = {
   },
   "versions": [
     {
-      "id": "ema-motor",
-      "num": 1,
-      "title": "Ema Motor",
-      "subtitle": "Reforço · Um por Um · Enterro · Retorno",
-      "tag": "Recomendada",
+      "id": "ema-ht",
+      "num": 6,
+      "title": "Ema Handtrap",
+      "subtitle": "Síntese · Swiss",
+      "tag": "Meta · Síntese",
       "format": "TCG Advanced · Extra vazio",
-      "plan": "Ema Domain com o motor que já está na caixa: Reforço, Um por Um, Enterro Tolo e Retorno. Hipótese de consistência, sem resultado de mesa.",
+      "plan": "Consenso pós-Gemini/Claude/ChatGPT: Handtrap Swiss, Domain×2, Tenacity×2, Vanity no main, Cosmic×3 no side. Critério: winrate vs Extra/Synchro, não motor.",
       "notes": [
-        "Lista para jogar agora. Todas as cópias estão na coleção e a F/L de 19/10/2026 permite a lista.",
-        "Reforço busca Edea ou Tessera. Um por Um invoca Edea ou Tessera, que são Nível 1. Eidos Escudeiro é Nível 2 e não sai por Um por Um.",
-        "Enterro Tolo manda Eidos Monarca ou Erebus para o cemitério. Retorno×1 busca o próximo Monarca depois do tributo.",
-        "Ash×3 e Droll×1 ficam no main. Impermanência sobe para 3 no total: 1 no main e 2 no side.",
-        "Seleglare, Erupção e Plano saem do main e ficam no side. A base Ema Domain continua disponível para comparar.",
-        "Isto é a melhor hipótese com o que você tem. Não há histórico de partidas para cravar a melhor lista."
+        "Lista Swiss oficial deste app depois do cruzamento das 3 IAs.",
+        "Owned agora: Cosmic×3 no side (sai Tempestade do side). Não corta Vanity nem Eidos Monarca.",
+        "Ir 1º: Escalada×2, Zaborg Mega×2, Vanity, Escudeiro; vs Angelechy troque 1 Mega por Cosmic.",
+        "Ir 2º: SE×3, Droplet×2, DRNM; saem Domain/Erupção/Vanity/Prime/Droll.",
+        "G2/G3 Extra (Elfnote): Lock ou Mega. Angelechy: Domain + HT + Cosmic/MST.",
+        "Compras: Fuwalos×2, Nibiru×2, Sphere×2, Evenly×2; depois Ghost Ogre×2. Não comprar Typhoon (já tem MST×3)."
       ],
       "main": [
         {
@@ -710,7 +623,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "starter",
+          "role": "flex",
           "image": "images/26364381.jpg"
         },
         {
@@ -726,7 +639,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "boss",
+          "role": "flex",
           "image": "images/23064604.jpg"
         },
         {
@@ -742,7 +655,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "boss",
+          "role": "flex",
           "image": "images/96570609.jpg"
         },
         {
@@ -758,7 +671,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "search",
+          "role": "flex",
           "image": "images/31596518.jpg"
         },
         {
@@ -774,7 +687,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "lock",
+          "role": "flex",
           "image": "images/47084486.jpg"
         },
         {
@@ -790,7 +703,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "lock",
+          "role": "flex",
           "image": "images/33746252.jpg"
         },
         {
@@ -806,7 +719,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "engine",
+          "role": "flex",
           "image": "images/67584223.jpg"
         },
         {
@@ -822,24 +735,8 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "engine",
+          "role": "flex",
           "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/59463312.jpg"
         },
         {
           "qty": 3,
@@ -854,7 +751,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "handtrap",
+          "role": "flex",
           "image": "images/14558128.jpg"
         },
         {
@@ -870,218 +767,8 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "handtrap",
+          "role": "flex",
           "image": "images/94145021.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Reinforcement of the Army",
-          "namePt": "Reforço do Exército",
-          "id": 32807846,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/32807846.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "One for One",
-          "namePt": "Um por Um",
-          "id": 2295440,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/2295440.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Foolish Burial",
-          "namePt": "Enterro Tolo",
-          "id": 81439173,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/81439173.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Return of the Monarchs",
-          "namePt": "Retorno dos Monarcas",
-          "id": 61466310,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/61466310.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "draw",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Prime Monarch",
-          "namePt": "O Monarca Primordial",
-          "id": 54241725,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "recycle",
-          "image": "images/54241725.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/10045474.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 3,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/79844764.jpg"
         },
         {
           "qty": 2,
@@ -1096,43 +783,11 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "handtrap",
+          "role": "flex",
           "image": "images/97268402.jpg"
         },
         {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 2,
+          "qty": 3,
           "name": "Infinite Impermanence",
           "namePt": "Impermanência Infinita",
           "id": 10045474,
@@ -1144,995 +799,8 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "handtrap",
+          "role": "flex",
           "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Cosmic Cyclone",
-          "namePt": "Ciclone Cósmico",
-          "id": 8267140,
-          "type": "Spell Card",
-          "frameType": "spell",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tech",
-          "image": "images/8267140.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/48716527.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "recycle",
-          "image": "images/63899196.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai Tempestade×2, Impermanência do main e 1 Ash. Entra Erupção, Plano e Véu×2. Droll Limited e Retorno ficam. Ciclone e Seleglare entram se o matchup pedir.",
-          "out": [
-            {
-              "name": "The Monarchs Stormforth",
-              "qty": 2
-            },
-            {
-              "name": "Infinite Impermanence",
-              "qty": 1
-            },
-            {
-              "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "The Monarchs Masterplan",
-              "qty": 1
-            },
-            {
-              "name": "Effect Veiler",
-              "qty": 2
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain×2, Vanity, Droll e Prime. Entra Troca de Almas×3 e Droplet×2. Tempestade, Ash e Impermanência ficam.",
-          "out": [
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Droll & Lock Bird",
-              "qty": 1
-            },
-            {
-              "name": "The Prime Monarch",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
-            },
-            {
-              "name": "Forbidden Droplet",
-              "qty": 2
-            }
-          ]
-        }
-      },
-      "mainGuide": [
-        {
-          "namePt": "Reforço / Um por Um",
-          "text": "Reforço busca Edea ou Tessera. Um por Um descarta 1 monstro e invoca Edea ou Tessera do deck ou da mão."
-        },
-        {
-          "namePt": "Enterro Tolo",
-          "text": "Mande Eidos Monarca ou Erebus. Os dois voltam a trabalhar do cemitério depois do tributo."
-        },
-        {
-          "namePt": "Retorno dos Monarcas",
-          "text": "Depois do Invocação-Tributo, busca o próximo Monarca 2400/1000. Uma cópia basta."
-        },
-        {
-          "namePt": "Ash / Droll / Impermanência",
-          "text": "Interação no turno do oponente. Majesty e Vanity entram só no fecho."
-        }
-      ]
-    },
-    {
-      "id": "ema-alvo",
-      "num": 2,
-      "title": "Ema Alvo",
-      "subtitle": "Motor · pacote novo no main",
-      "tag": "Futuro",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "Teto pretendido da linha Ema depois de Fuwalos, Esfera, Confronto Justo e Nibiru. Ainda faltam essas cópias. Não é lista de campeonato medida.",
-      "notes": [
-        "Mantém Ema×3 e o motor da Ema Motor. Entram Fuwalos×2, Esfera×2 e Confronto Justo×2 no main.",
-        "Nibiru×2 fica no side. Astrazma fica de fora desta versão: o efeito nega, e Esfera/Confronto cobrem o tabuleiro primeiro.",
-        "Faltam 8 cópias: Fuwalos×2, Esfera×2, Confronto Justo×2 e Nibiru×2. A lista só fica jogável depois dessas compras.",
-        "Ir 1º tira Esfera, Fuwalos e Confronto. Ir 2º tira Domain, Majesty, Droll e Retorno.",
-        "A lista legal de outubro de 2026 é outra linha: sem Ema e sem handtrap no main. Esta versão não copia essa lista."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "boss",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "boss",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/94145021.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Mulcharmy Fuwalos",
-          "namePt": "Mulcharmy Fuwalos",
-          "id": 42141493,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/42141493.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Winged Dragon of Ra - Sphere Mode",
-          "namePt": "Modo Esfera de Rá",
-          "id": 10000080,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/10000080.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Reinforcement of the Army",
-          "namePt": "Reforço do Exército",
-          "id": 32807846,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/32807846.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "One for One",
-          "namePt": "Um por Um",
-          "id": 2295440,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/2295440.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Foolish Burial",
-          "namePt": "Enterro Tolo",
-          "id": 81439173,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/81439173.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Return of the Monarchs",
-          "namePt": "Retorno dos Monarcas",
-          "id": 61466310,
-          "type": "Spell Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/61466310.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "draw",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Evenly Matched",
-          "namePt": "Empate Técnico",
-          "id": 15693423,
-          "type": "Trap Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/15693423.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 2,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Nibiru, the Primal Being",
-          "namePt": "Nibiru, o Ser Primordial",
-          "id": 27204311,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/27204311.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/48716527.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai Esfera×2, Fuwalos×2 e Confronto×2. Entra Vanity, Erupção, Impermanência×2, Seleglare e Ash do side.",
-          "out": [
-            {
-              "name": "The Winged Dragon of Ra - Sphere Mode",
-              "qty": 2
-            },
-            {
-              "name": "Mulcharmy Fuwalos",
-              "qty": 2
-            },
-            {
-              "name": "Evenly Matched",
-              "qty": 2
-            }
-          ],
-          "inn": [
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "Infinite Impermanence",
-              "qty": 2
-            },
-            {
-              "name": "Seleglare the Luminous Lunar Dragon",
-              "qty": 1
-            },
-            {
-              "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain×2, Majesty, Droll e Retorno. Entra Troca de Almas×2, Droplet×2 e DRNM. Esfera, Fuwalos e Confronto ficam.",
-          "out": [
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "Majesty's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Droll & Lock Bird",
-              "qty": 1
-            },
-            {
-              "name": "Return of the Monarchs",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Spell Card \"Soul Exchange\"",
-              "qty": 2
-            },
-            {
-              "name": "Forbidden Droplet",
-              "qty": 2
-            },
-            {
-              "name": "Dark Ruler No More",
-              "qty": 1
-            }
-          ]
-        }
-      },
-      "mainGuide": [
-        {
-          "namePt": "Fuwalos",
-          "text": "Mão vazia de campo: descarte e compre quando o oponente invocar do Deck ou do Extra."
-        },
-        {
-          "namePt": "Modo Esfera",
-          "text": "Tributo 3 de qualquer lado. Cobre tabuleiro cheio que Tempestade e Troca de Almas não limpam sozinhas."
-        },
-        {
-          "namePt": "Confronto Justo",
-          "text": "No fim da Battle Phase, o oponente bane até igualar o seu campo. Sem cards seus, pode ativar da mão."
-        },
-        {
-          "namePt": "Motor Ema",
-          "text": "Reforço, Um por Um, Enterro Tolo e Retorno continuam. Majesty só no fecho."
-        }
-      ]
-    },
-    {
-      "id": "ema-domain",
-      "num": 3,
-      "title": "Ema Domain",
-      "subtitle": "Base · equilíbrio",
-      "tag": "Base",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "Lista base anterior: Ema×3, Domain e handtraps. A próxima versão owned é Ema Motor.",
-      "notes": [
-        "Base anterior, ainda jogável com a coleção.",
-        "Ema dump → Domain/Majesty. Ash×3 + Droll + Impermanência no main e no side.",
-        "Não usa Reforço, Um por Um, Enterro Tolo nem Retorno. Ema Motor é a próxima lista owned.",
-        "Seleglare×1 no main: Ehther no turno deles → SS Seleglare → rouba monstro ≤2400 ATK."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/94145021.jpg"
         },
         {
           "qty": 3,
@@ -2151,7 +819,7 @@ window.MONARCA_DECK = {
           "image": "images/22842126.jpg"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "name": "Tenacity of the Monarchs",
           "namePt": "Tenacidade dos Monarcas",
           "id": 33609262,
@@ -2165,22 +833,6 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "flex",
           "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/63899196.jpg"
         },
         {
           "qty": 3,
@@ -2261,22 +913,6 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "flex",
           "image": "images/48716527.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
         }
       ],
       "side": [
@@ -2298,9 +934,9 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
           "type": "Effect Monster",
           "frameType": "effect",
           "desc": "",
@@ -2310,23 +946,7 @@ window.MONARCA_DECK = {
           "attribute": null,
           "race": null,
           "role": "flex",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Effect Veiler",
-          "namePt": "Véu de Efeitos",
-          "id": 97268402,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/97268402.jpg"
+          "image": "images/59463312.jpg"
         },
         {
           "qty": 2,
@@ -2394,6 +1014,364 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/8267140.jpg"
+        }
+      ],
+      "extra": [],
+      "sets": {
+        "first": {
+          "title": "Ir 1º",
+          "summary": "Sai Tempestade×2 e parte das HTs. Entram Escalada×2, Zaborg×2, Vanity e Escudeiro. Vs Angelechy: 1 Zaborg → Cosmic (manual).",
+          "out": [
+            {
+              "name": "The Monarchs Stormforth",
+              "namePt": "A Tempestade dos Monarcas",
+              "qty": 2,
+              "id": 79844764
+            },
+            {
+              "name": "Infinite Impermanence",
+              "namePt": "Impermanência Infinita",
+              "qty": 2,
+              "id": 10045474
+            },
+            {
+              "name": "Effect Veiler",
+              "namePt": "Véu de Efeitos",
+              "qty": 1,
+              "id": 97268402
+            },
+            {
+              "name": "Ash Blossom & Joyous Spring",
+              "namePt": "Flor de Cinzas & Primavera Alegre",
+              "qty": 1,
+              "id": 14558128
+            }
+          ],
+          "inn": [
+            {
+              "name": "Escalation of the Monarchs",
+              "namePt": "Escalada dos Monarcas",
+              "qty": 2,
+              "id": 18235309
+            },
+            {
+              "name": "Zaborg the Mega Monarch",
+              "namePt": "Zaborg, o Mega Monarca",
+              "qty": 2,
+              "id": 87602890
+            },
+            {
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
+            },
+            {
+              "name": "Eidos the Underworld Squire",
+              "namePt": "Eidos, o Escudeiro do Submundo",
+              "qty": 1,
+              "id": 59463312
+            }
+          ]
+        },
+        "second": {
+          "title": "Ir 2º",
+          "summary": "Sai Domain×2, Erupção, Vanity, Majesty e Prime. Entram SE×3, Droplet×2 e DRNM. Droll fica. Vs Angelechy: Cosmic no lugar de 1 SE.",
+          "out": [
+            {
+              "name": "Domain of the True Monarchs",
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "qty": 2,
+              "id": 84171830
+            },
+            {
+              "name": "The Monarchs Erupt",
+              "namePt": "A Erupção dos Monarcas",
+              "qty": 1,
+              "id": 48716527
+            },
+            {
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
+            },
+            {
+              "name": "Majesty's Fiend",
+              "namePt": "Demônio da Sua Majestade",
+              "qty": 1,
+              "id": 33746252
+            },
+            {
+              "name": "The Prime Monarch",
+              "namePt": "O Monarca Primordial",
+              "qty": 1,
+              "id": 54241725
+            }
+          ],
+          "inn": [
+            {
+              "name": "Spell Card \"Soul Exchange\"",
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "qty": 3,
+              "id": 15735108
+            },
+            {
+              "name": "Forbidden Droplet",
+              "namePt": "Gotícula Proibida",
+              "qty": 2,
+              "id": 24299458
+            },
+            {
+              "name": "Dark Ruler No More",
+              "namePt": "Não Mais o Senhor das Trevas",
+              "qty": 1,
+              "id": 54693926
+            }
+          ]
+        }
+      },
+      "mainGuide": [
+        {
+          "namePt": "Demiurgo Ema",
+          "text": "Dump de 4 bosses/clássicos → campo grande; depois Domain/Majesty."
+        },
+        {
+          "namePt": "Eidos Monarca",
+          "text": "Busca Domain / Tempestade / Ehther antes do fecho."
+        },
+        {
+          "namePt": "Ash / Droll / Imperm",
+          "text": "Interação no turno do oponente sem quebrar Domain."
+        },
+        {
+          "namePt": "Majesty",
+          "text": "Só no fecho — trava efeitos de monstro dos dois lados."
+        }
+      ]
+    },
+    {
+      "id": "ema-ht-gemini",
+      "num": 6,
+      "title": "Ema Hybrid Gemini",
+      "subtitle": "Domain×3 · Tenacity×3",
+      "tag": "Meta · Gemini",
+      "format": "TCG Advanced · Extra vazio",
+      "plan": "Proposta Gemini corrigida: Domain×3 e Tenacity×3 para a wincon. Mantém 1 Veiler e Eidos Monarca×3. Não usa a lista 41 cartas nem corta Majesty.",
+      "notes": [
+        "Origem: Gemini. Ajustes nossos: Veiler fica em 1 (não 0); Eidos Monarca×3; Majesty no main; lista fecha 40.",
+        "Sai 1 Veiler e 1 Revolt. Entram +1 Domain e +1 Tenacity.",
+        "Side: Cosmic×3. Ir 1º/2º iguais à Síntese, com Domain×3 no main.",
+        "Hipótese owned. Testar se Domain×3 brickar sem tributo."
+      ],
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 3,
           "name": "Infinite Impermanence",
           "namePt": "Impermanência Infinita",
           "id": 10045474,
@@ -2407,87 +1385,361 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "flex",
           "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/48716527.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Zaborg the Mega Monarch",
+          "namePt": "Zaborg, o Mega Monarca",
+          "id": 87602890,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/87602890.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/8267140.jpg"
         }
       ],
       "extra": [],
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "Sai Tempestade/Imperm/Escudeiro/Plano/1 Ash. Entra Escalada, Mega, Veiler×2. Seleglare FICA (roubo no turno deles). Droll Limited fica no main.",
+          "summary": "Sai Tempestade×2 e parte das HTs. Entram Escalada×2, Zaborg×2, Vanity e Escudeiro. Vs Angelechy: 1 Zaborg → Cosmic (manual).",
           "out": [
             {
               "name": "The Monarchs Stormforth",
-              "qty": 2
+              "namePt": "A Tempestade dos Monarcas",
+              "qty": 2,
+              "id": 79844764
             },
             {
               "name": "Infinite Impermanence",
-              "qty": 1
+              "namePt": "Impermanência Infinita",
+              "qty": 2,
+              "id": 10045474
             },
             {
-              "name": "Eidos the Underworld Squire",
-              "qty": 1
-            },
-            {
-              "name": "The Monarchs Masterplan",
-              "qty": 1
+              "name": "Effect Veiler",
+              "namePt": "Véu de Efeitos",
+              "qty": 1,
+              "id": 97268402
             },
             {
               "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
+              "namePt": "Flor de Cinzas & Primavera Alegre",
+              "qty": 1,
+              "id": 14558128
             }
           ],
           "inn": [
             {
               "name": "Escalation of the Monarchs",
-              "qty": 2
+              "namePt": "Escalada dos Monarcas",
+              "qty": 2,
+              "id": 18235309
             },
             {
               "name": "Zaborg the Mega Monarch",
-              "qty": 2
+              "namePt": "Zaborg, o Mega Monarca",
+              "qty": 2,
+              "id": 87602890
             },
             {
-              "name": "Effect Veiler",
-              "qty": 2
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
+            },
+            {
+              "name": "Eidos the Underworld Squire",
+              "namePt": "Eidos, o Escudeiro do Submundo",
+              "qty": 1,
+              "id": 59463312
             }
           ]
         },
         "second": {
           "title": "Ir 2º",
-          "summary": "Sai Domain/Erupt/Vanity/Droll/Prime. Entra SE×3 + Droplet×2 + DRNM.",
+          "summary": "Sai Domain×2, Erupção, Vanity, Majesty e Prime (1 Domain podia ficar só se o matchup exigir). Entram SE×3, Droplet×2 e DRNM. Droll fica. Vs Angelechy: priorize Cosmic no lugar de 1 SE.",
           "out": [
             {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
               "name": "Domain of the True Monarchs",
-              "qty": 2
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "qty": 2,
+              "id": 84171830
             },
             {
               "name": "The Monarchs Erupt",
-              "qty": 1
+              "namePt": "A Erupção dos Monarcas",
+              "qty": 1,
+              "id": 48716527
             },
             {
-              "name": "Droll & Lock Bird",
-              "qty": 1
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
+            },
+            {
+              "name": "Majesty's Fiend",
+              "namePt": "Demônio da Sua Majestade",
+              "qty": 1,
+              "id": 33746252
             },
             {
               "name": "The Prime Monarch",
-              "qty": 1
+              "namePt": "O Monarca Primordial",
+              "qty": 1,
+              "id": 54241725
             }
           ],
           "inn": [
             {
               "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "qty": 3,
+              "id": 15735108
             },
             {
               "name": "Forbidden Droplet",
-              "qty": 2
+              "namePt": "Gotícula Proibida",
+              "qty": 2,
+              "id": 24299458
             },
             {
               "name": "Dark Ruler No More",
-              "qty": 1
+              "namePt": "Não Mais o Senhor das Trevas",
+              "qty": 1,
+              "id": 54693926
             }
           ]
         }
@@ -2522,7 +1774,8 @@ window.MONARCA_DECK = {
       "notes": [
         "Domain×3 + Vanity×2 + Escalada×2 no main.",
         "Handtraps ficam mais no side (Ash/Imperm/Droplet Ir 2º).",
-        "Ema×3 permanece — dump + lock."
+        "Ema×3 permanece — dump + lock.",
+        "G2/G3 contra Extra pesado (Elfnote/Artmage): esta lista é a troca a partir da Ema Handtrap. Contra Angelechy continue na Handtrap com Cosmic."
       ],
       "main": [
         {
@@ -3012,7 +2265,7 @@ window.MONARCA_DECK = {
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "Sai Tempestade + 1 Ash. Entra Mega×2.",
+          "summary": "Sai Tempestade×1 e Ash×1. Entra Zaborg×2 (pressão Extra Ir 1º).",
           "out": [
             {
               "name": "The Monarchs Stormforth",
@@ -3032,7 +2285,7 @@ window.MONARCA_DECK = {
         },
         "second": {
           "title": "Ir 2º",
-          "summary": "Sai Escalada/March/Vanitys/Domain. Entra SE + Droplet/DRNM + HTs.",
+          "summary": "Sai Escalada×2, March, Vanity×2, Domain×2, Erupção e Droll. Entra SE×3, Droplet×2, DRNM, Imperm×2 e Ash. Majesty fica (pode sair manual se brick).",
           "out": [
             {
               "name": "Escalation of the Monarchs",
@@ -3078,1799 +2331,6 @@ window.MONARCA_DECK = {
             },
             {
               "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
-            }
-          ]
-        }
-      },
-      "mainGuide": [
-        {
-          "namePt": "Demiurgo Ema",
-          "text": "Dump de 4 bosses/clássicos → campo grande; depois Domain/Majesty."
-        },
-        {
-          "namePt": "Eidos Monarca",
-          "text": "Busca Domain / Tempestade / Ehther antes do fecho."
-        },
-        {
-          "namePt": "Ash / Droll / Imperm",
-          "text": "Interação no turno do oponente sem quebrar Domain."
-        },
-        {
-          "namePt": "Majesty",
-          "text": "Só no fecho — trava efeitos de monstro dos dois lados."
-        }
-      ]
-    },
-    {
-      "id": "ema-break",
-      "num": 5,
-      "title": "Ema Break",
-      "subtitle": "SE×3 + Droplet no main",
-      "tag": "Break",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "Pressão indo segundo: Soul Exchange×3 e Droplet no main. Domain×2 mantém a linha.",
-      "notes": [
-        "Game 1 já assume Ir 2º com frequência.",
-        "Ir 1º: side Escalada/Vanity/Droll e tire SE/Droplet.",
-        "Ema ainda dumpa para grind pós-quebra."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/63899196.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Prime Monarch",
-          "namePt": "O Monarca Primordial",
-          "id": 54241725,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54241725.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/48716527.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 1,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/94145021.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Effect Veiler",
-          "namePt": "Véu de Efeitos",
-          "id": 97268402,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/97268402.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Zaborg the Mega Monarch",
-          "namePt": "Zaborg, o Mega Monarca",
-          "id": 87602890,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/87602890.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai SE×3 + Droplet. Entra Escalada, Vanity, Droll, Veiler, Imperm.",
-          "out": [
-            {
-              "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
-            },
-            {
-              "name": "Forbidden Droplet",
-              "qty": 1
-            },
-            {
-              "name": "The Monarchs Stormforth",
-              "qty": 2
-            }
-          ],
-          "inn": [
-            {
-              "name": "Escalation of the Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Droll & Lock Bird",
-              "qty": 1
-            },
-            {
-              "name": "Effect Veiler",
-              "qty": 1
-            },
-            {
-              "name": "Infinite Impermanence",
-              "qty": 1
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain/Erupt/Vanity. Entra Droplet, DRNM, Ash, Imperm×2.",
-          "out": [
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "The Prime Monarch",
-              "qty": 1
-            },
-            {
-              "name": "Eidos the Underworld Squire",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Forbidden Droplet",
-              "qty": 1
-            },
-            {
-              "name": "Dark Ruler No More",
-              "qty": 1
-            },
-            {
-              "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
-            },
-            {
-              "name": "Infinite Impermanence",
-              "qty": 2
-            },
-            {
-              "name": "Droll & Lock Bird",
-              "qty": 1
-            }
-          ]
-        }
-      },
-      "mainGuide": [
-        {
-          "namePt": "Demiurgo Ema",
-          "text": "Dump de 4 bosses/clássicos → campo grande; depois Domain/Majesty."
-        },
-        {
-          "namePt": "Eidos Monarca",
-          "text": "Busca Domain / Tempestade / Ehther antes do fecho."
-        },
-        {
-          "namePt": "Ash / Droll / Imperm",
-          "text": "Interação no turno do oponente sem quebrar Domain."
-        },
-        {
-          "namePt": "Majesty",
-          "text": "Só no fecho — trava efeitos de monstro dos dois lados."
-        }
-      ]
-    },
-    {
-      "id": "ema-ht",
-      "num": 6,
-      "title": "Ema Handtrap",
-      "subtitle": "Ash×3 · Imperm×3 · Droll×1",
-      "tag": "Interação",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "Máximo de handtrap owned no main. Motor um pouco mais magro; Ema×3 + Domain×2.",
-      "notes": [
-        "Ash×3, Imperm×3, Droll×1, Veiler×2 no main. Droll está Limited: 1 no main+side.",
-        "Menos Stormforth/Masterplan — prioriza interromper o oponente.",
-        "Side carrega SE/Escalada/Mega/Droplet."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/94145021.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Effect Veiler",
-          "namePt": "Véu de Efeitos",
-          "id": 97268402,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/97268402.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Prime Monarch",
-          "namePt": "O Monarca Primordial",
-          "id": 54241725,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54241725.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/48716527.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 3,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Zaborg the Mega Monarch",
-          "namePt": "Zaborg, o Mega Monarca",
-          "id": 87602890,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/87602890.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Cosmic Cyclone",
-          "namePt": "Ciclone Cósmico",
-          "id": 8267140,
-          "type": "Spell Card",
-          "frameType": "spell",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/8267140.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai Tempestade + parte dos HTs Ir 2º. Entra Escalada, Mega, Vanity, Escudeiro.",
-          "out": [
-            {
-              "name": "The Monarchs Stormforth",
-              "qty": 2
-            },
-            {
-              "name": "Infinite Impermanence",
-              "qty": 2
-            },
-            {
-              "name": "Effect Veiler",
-              "qty": 1
-            },
-            {
-              "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Escalation of the Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "Zaborg the Mega Monarch",
-              "qty": 2
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Eidos the Underworld Squire",
-              "qty": 1
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain/Erupt/Vanity/Prime. Entra SE×3 + Droplet×2 + DRNM.",
-          "out": [
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "The Prime Monarch",
-              "qty": 1
-            },
-            {
-              "name": "Droll & Lock Bird",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
-            },
-            {
-              "name": "Forbidden Droplet",
-              "qty": 2
-            },
-            {
-              "name": "Dark Ruler No More",
-              "qty": 1
-            }
-          ]
-        }
-      },
-      "mainGuide": [
-        {
-          "namePt": "Demiurgo Ema",
-          "text": "Dump de 4 bosses/clássicos → campo grande; depois Domain/Majesty."
-        },
-        {
-          "namePt": "Eidos Monarca",
-          "text": "Busca Domain / Tempestade / Ehther antes do fecho."
-        },
-        {
-          "namePt": "Ash / Droll / Imperm",
-          "text": "Interação no turno do oponente sem quebrar Domain."
-        },
-        {
-          "namePt": "Majesty",
-          "text": "Só no fecho — trava efeitos de monstro dos dois lados."
-        }
-      ]
-    },
-    {
-      "id": "ema-mega",
-      "num": 7,
-      "title": "Ema Hate Extra",
-      "subtitle": "Zaborg Mega×2 no main",
-      "tag": "Vs Extra",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "Zaborg Mega no main + Domain. Forte vs decks de Extra; Ema dumpa para alimentar rip.",
-      "notes": [
-        "Mega×2 no Game 1 sem depender de side.",
-        "Clássicos Caius/Kuraz no side via Plano se precisar.",
-        "Ir 2º: Mega pode sair se o matchup não for Extra."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Zaborg the Mega Monarch",
-          "namePt": "Zaborg, o Mega Monarca",
-          "id": 87602890,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/87602890.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/94145021.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/63899196.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Prime Monarch",
-          "namePt": "O Monarca Primordial",
-          "id": 54241725,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54241725.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/48716527.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 3,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Effect Veiler",
-          "namePt": "Véu de Efeitos",
-          "id": 97268402,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/97268402.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Caius the Shadow Monarch",
-          "namePt": "Caius, o Monarca das Sombras",
-          "id": 9748752,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/9748752.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Kuraz the Light Monarch",
-          "namePt": "Kuraz, o Monarca da Luz",
-          "id": 57666212,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Warrior",
-          "role": "boss",
-          "image": "images/57666212.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Cosmic Cyclone",
-          "namePt": "Ciclone Cósmico",
-          "id": 8267140,
-          "type": "Spell Card",
-          "frameType": "spell",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/8267140.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai Tempestade. Entra Escalada×2.",
-          "out": [
-            {
-              "name": "The Monarchs Stormforth",
-              "qty": 2
-            }
-          ],
-          "inn": [
-            {
-              "name": "Escalation of the Monarchs",
-              "qty": 2
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Mega/Domain/Erupt/Vanity. Entra SE×3 + Droplet×2 + DRNM.",
-          "out": [
-            {
-              "name": "Zaborg the Mega Monarch",
-              "qty": 2
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
-            },
-            {
-              "name": "Forbidden Droplet",
-              "qty": 2
-            },
-            {
-              "name": "Dark Ruler No More",
               "qty": 1
             }
           ]
@@ -5457,41 +2917,57 @@ window.MONARCA_DECK = {
         },
         "second": {
           "title": "Ir 2º",
-          "summary": "Sai 1 Zaborg, Domain, Erupção, Vanity e Prime. Entra Troca de Almas, Droplet e Governante Sombrio. Handtraps ficam.",
+          "summary": "Sai Zaborg×1, Domain×2, Erupção, Vanity e Majesty. Entra Troca de Almas×3, Droplet×2 e DRNM. Handtraps ficam.",
           "out": [
             {
               "name": "Zaborg the Mega Monarch",
-              "qty": 1
+              "namePt": "Zaborg, o Mega Monarca",
+              "qty": 1,
+              "id": 87602890
             },
             {
               "name": "Domain of the True Monarchs",
-              "qty": 2
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "qty": 2,
+              "id": 84171830
             },
             {
               "name": "The Monarchs Erupt",
-              "qty": 1
+              "namePt": "A Erupção dos Monarcas",
+              "qty": 1,
+              "id": 48716527
             },
             {
               "name": "Vanity's Fiend",
-              "qty": 1
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
             },
             {
-              "name": "The Prime Monarch",
-              "qty": 1
+              "name": "Majesty's Fiend",
+              "namePt": "Demônio da Sua Majestade",
+              "qty": 1,
+              "id": 33746252
             }
           ],
           "inn": [
             {
               "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "qty": 3,
+              "id": 15735108
             },
             {
               "name": "Forbidden Droplet",
-              "qty": 2
+              "namePt": "Gotícula Proibida",
+              "qty": 2,
+              "id": 24299458
             },
             {
               "name": "Dark Ruler No More",
-              "qty": 1
+              "namePt": "Não Mais o Senhor das Trevas",
+              "qty": 1,
+              "id": 54693926
             }
           ]
         }
@@ -5520,39 +2996,17 @@ window.MONARCA_DECK = {
       ]
     },
     {
-      "id": "ref-domain-duel-evo",
-      "title": "Domain Ema — Duel Evolution",
-      "subtitle": "Referência internet",
-      "tag": "Referência internet",
-      "plan": "Lista Domain Extra 0 do vídeo Duel Evolution (MDPRO3). Motor puro Ema/Seleglare — sem handtraps no main.",
+      "id": "ema-break",
+      "num": 5,
+      "title": "Ema Break",
+      "subtitle": "SE×3 + Droplet no main",
+      "tag": "Break",
+      "format": "TCG Advanced · Extra vazio",
+      "plan": "Pressão indo segundo: Soul Exchange×3 e Droplet no main. Domain×2 mantém a linha.",
       "notes": [
-        "Fonte: https://www.youtube.com/watch?v=GZ5noMgHcj8 (Decklist ~14:36).",
-        "Mesma linha da sua Ema Domain owned (Extra 0 + Ema×3 + Seleglare×1).",
-        "Diferença vs owned: esta ref é motor puro (sem Ash/Droll/Imperm no main).",
-        "Vs owned: Tempestade×1 (você usa mais), Escudeiro×2 + Edea×3, Plano×2, Perfection×1.",
-        "Side Ir 2º (Evenly/Sphere/Fuwalos) não veio nesta lista — compras P1 continuam valendo."
-      ],
-      "mainGuide": [
-        {
-          "namePt": "Demiurgo Ema",
-          "text": "Dump 4× 2400+/1000 → sobe; abre Domain/Majesty."
-        },
-        {
-          "namePt": "Seleglare",
-          "text": "Ehther no turno deles → traz do Deck → rouba ≤2400 ATK."
-        },
-        {
-          "namePt": "Eidos Monarca",
-          "text": "Busca Domain / Tempestade / Ehther antes do fecho."
-        },
-        {
-          "namePt": "Majesty",
-          "text": "Só no fecho — trava efeitos de monstro dos dois lados."
-        },
-        {
-          "namePt": "Monarchic Perfection",
-          "text": "Tech de proteção/pressão Monarca; nesta ref no main."
-        }
+        "Game 1 já assume Ir 2º com frequência.",
+        "Ir 1º: side Escalada/Vanity/Droll e tire SE/Droplet.",
+        "Ema ainda dumpa para grind pós-quebra."
       ],
       "main": [
         {
@@ -5568,7 +3022,7 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "engine",
+          "role": "flex",
           "image": "images/26364381.jpg"
         },
         {
@@ -5584,11 +3038,11 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "boss",
+          "role": "flex",
           "image": "images/23064604.jpg"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "name": "Ehther the Heavenly Monarch",
           "namePt": "Ehther, o Monarca Celestial",
           "id": 96570609,
@@ -5600,8 +3054,24 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "boss",
+          "role": "flex",
           "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/31596518.jpg"
         },
         {
           "qty": 1,
@@ -5616,8 +3086,394 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "lock",
+          "role": "flex",
           "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Masterplan",
+          "namePt": "O Plano Principal dos Monarcas",
+          "id": 63899196,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/63899196.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/48716527.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 1,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Zaborg the Mega Monarch",
+          "namePt": "Zaborg, o Mega Monarca",
+          "id": 87602890,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/87602890.jpg"
         },
         {
           "qty": 1,
@@ -5634,251 +3490,153 @@ window.MONARCA_DECK = {
           "race": "Dragon",
           "role": "tech",
           "image": "images/29303524.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "closer",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "fodder",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "draw",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/63899196.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tribute",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Return of the Monarchs",
-          "namePt": "Retorno dos Monarcas",
-          "id": 61466310,
-          "type": "Spell Card",
-          "role": "search",
-          "image": "images/61466310.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/48716527.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Prime Monarch",
-          "namePt": "O Monarca Primordial",
-          "id": 54241725,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "recycle",
-          "image": "images/54241725.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Monarchic Perfection",
-          "namePt": "Perfeição Monárquica",
-          "id": 59983249,
-          "type": "Trap Card",
-          "role": "tech",
-          "image": "images/59983249.jpg"
         }
       ],
-      "side": [],
-      "sets": null,
-      "num": 8
+      "extra": [],
+      "sets": {
+        "first": {
+          "title": "Ir 1º",
+          "summary": "Sai Troca de Almas×3, Droplet e Tempestade×2. Entra Escalada×2, Vanity, Droll, Véu e Imperm.",
+          "out": [
+            {
+              "name": "Spell Card \"Soul Exchange\"",
+              "qty": 3
+            },
+            {
+              "name": "Forbidden Droplet",
+              "qty": 1
+            },
+            {
+              "name": "The Monarchs Stormforth",
+              "qty": 2
+            }
+          ],
+          "inn": [
+            {
+              "name": "Escalation of the Monarchs",
+              "qty": 2
+            },
+            {
+              "name": "Vanity's Fiend",
+              "qty": 1
+            },
+            {
+              "name": "Droll & Lock Bird",
+              "qty": 1
+            },
+            {
+              "name": "Effect Veiler",
+              "qty": 1
+            },
+            {
+              "name": "Infinite Impermanence",
+              "qty": 1
+            }
+          ]
+        },
+        "second": {
+          "title": "Ir 2º",
+          "summary": "Sai Domain×2, Vanity, Majesty, Erupção e Prime. Entra Droplet, DRNM, Ash, Imperm×2 e Droll. Troca de Almas e Tempestade ficam.",
+          "out": [
+            {
+              "name": "Domain of the True Monarchs",
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "id": 84171830,
+              "qty": 2
+            },
+            {
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "id": 47084486,
+              "qty": 1
+            },
+            {
+              "name": "Majesty's Fiend",
+              "namePt": "Demônio da Sua Majestade",
+              "id": 33746252,
+              "qty": 1
+            },
+            {
+              "name": "The Monarchs Erupt",
+              "namePt": "A Erupção dos Monarcas",
+              "id": 48716527,
+              "qty": 1
+            },
+            {
+              "name": "The Prime Monarch",
+              "namePt": "O Monarca Primordial",
+              "id": 54241725,
+              "qty": 1
+            }
+          ],
+          "inn": [
+            {
+              "name": "Forbidden Droplet",
+              "namePt": "Gotícula Proibida",
+              "id": 24299458,
+              "qty": 1
+            },
+            {
+              "name": "Dark Ruler No More",
+              "namePt": "Não Mais o Senhor das Trevas",
+              "id": 54693926,
+              "qty": 1
+            },
+            {
+              "name": "Ash Blossom & Joyous Spring",
+              "namePt": "Flor de Cinzas & Primavera Alegre",
+              "id": 14558128,
+              "qty": 1
+            },
+            {
+              "name": "Infinite Impermanence",
+              "namePt": "Impermanência Infinita",
+              "id": 10045474,
+              "qty": 2
+            },
+            {
+              "name": "Droll & Lock Bird",
+              "namePt": "Droll & Pássaro Tranca",
+              "id": 94145021,
+              "qty": 1
+            }
+          ]
+        }
+      },
+      "mainGuide": [
+        {
+          "namePt": "Demiurgo Ema",
+          "text": "Dump de 4 bosses/clássicos → campo grande; depois Domain/Majesty."
+        },
+        {
+          "namePt": "Eidos Monarca",
+          "text": "Busca Domain / Tempestade / Ehther antes do fecho."
+        },
+        {
+          "namePt": "Ash / Droll / Imperm",
+          "text": "Interação no turno do oponente sem quebrar Domain."
+        },
+        {
+          "namePt": "Majesty",
+          "text": "Só no fecho — trava efeitos de monstro dos dois lados."
+        }
+      ]
     },
     {
-      "id": "fut-lock",
-      "num": 20,
-      "title": "Ema Lock futuro",
-      "subtitle": "Lock no main · pacote novo no side",
-      "tag": "Futuro",
+      "id": "fut-handtrap",
+      "num": 22,
+      "title": "Ema Handtrap futuro",
+      "subtitle": "Swiss · Ash · Fuwalos · Nibiru",
+      "tag": "Futuro · Swiss",
       "format": "TCG Advanced · Extra vazio",
-      "plan": "Mantém o fecho de Domain e Vanity da Ema Lock. O pacote novo fica no side para as partidas em que você perde o dado.",
+      "plan": "Game 1 no meta atual: handtraps + Fuwalos + Nibiru no main. Domain continua. Side leva Esfera, Confronto e Cosmic para Angelechy/backrow.",
       "notes": [
-        "Variação futura da Ema Lock. O main continua montável com a coleção atual.",
-        "Fuwalos, Esfera, Confronto Justo e Nibiru entram no side. A lista fica completa depois dessas compras.",
-        "Ir 1º tira o pacote de ir segundo. Ir 2º tira Domain, Vanity e Erupção.",
-        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem."
+        "Papel: Swiss / Game 1 desconhecido contra Extra (Angelechy, Elfnote, Toon).",
+        "Main: Ash×3, Imperm×3, Droll×1, Fuwalos×2, Nibiru×2, Domain×2.",
+        "Side: Esfera×2, Confronto×2, Cosmic×2, Troca de Almas×3, Droplet×2. Cosmic cobre magia contínua; Zaborg sai do side.",
+        "Faltam 8 cópias do pacote novo. Droll fica em 1.",
+        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem.",
+        "Depois do pacote de 8, Ghost Ogre×2 é a próxima compra anti-Angelechy — não entra neste main sem compra."
       ],
       "main": [
         {
@@ -5946,7 +3704,7 @@ window.MONARCA_DECK = {
           "image": "images/31596518.jpg"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "name": "Vanity's Fiend",
           "namePt": "Demônio da Vaidade",
           "id": 47084486,
@@ -6010,23 +3768,7 @@ window.MONARCA_DECK = {
           "image": "images/95457011.jpg"
         },
         {
-          "qty": 1,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "fodder",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 2,
+          "qty": 3,
           "name": "Ash Blossom & Joyous Spring",
           "namePt": "Flor de Cinzas & Primavera Alegre",
           "id": 14558128,
@@ -6059,6 +3801,22 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 3,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 3,
           "name": "Pantheism of the Monarchs",
           "namePt": "Panteísmo dos Monarcas",
           "id": 22842126,
@@ -6088,22 +3846,6 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "search",
           "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/63899196.jpg"
         },
         {
           "qty": 3,
@@ -6138,7 +3880,7 @@ window.MONARCA_DECK = {
           "image": "images/79844764.jpg"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "name": "Domain of the True Monarchs",
           "namePt": "Domínio dos Verdadeiros Monarcas",
           "id": 84171830,
@@ -6155,54 +3897,6 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 1,
-          "name": "March of the Monarchs",
-          "namePt": "Marcha dos Monarcas",
-          "id": 19870120,
-          "type": "Spell Card",
-          "frameType": "spell",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": "Continuous",
-          "role": "going-1st",
-          "image": "images/19870120.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Prime Monarch",
-          "namePt": "O Monarca Primordial",
-          "id": 54241725,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "recycle",
-          "image": "images/54241725.jpg"
-        },
-        {
-          "qty": 1,
           "name": "The Monarchs Erupt",
           "namePt": "A Erupção dos Monarcas",
           "id": 48716527,
@@ -6216,72 +3910,6 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "floodgate",
           "image": "images/48716527.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 1,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
         },
         {
           "qty": 2,
@@ -6298,6 +3926,120 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "handtrap",
           "image": "images/42141493.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Nibiru, the Primal Being",
+          "namePt": "Nibiru, o Ser Primordial",
+          "id": 27204311,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/27204311.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tribute",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/47084486.jpg"
         },
         {
           "qty": 2,
@@ -6333,6 +4075,561 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 2,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
+        }
+      ],
+      "extra": [],
+      "sets": {
+        "first": {
+          "title": "Ir 1º",
+          "summary": "Sai Fuwalos×2 e 1 Nibiru. Entram Escalada, Vanity e Cosmic (Angelechy). Domain já no main.",
+          "out": [
+            {
+              "name": "Mulcharmy Fuwalos",
+              "namePt": "Mulcharmy Fuwalos",
+              "qty": 2,
+              "id": 42141493
+            },
+            {
+              "name": "Nibiru, the Primal Being",
+              "namePt": "Nibiru, o Ser Primordial",
+              "qty": 1,
+              "id": 27204311
+            }
+          ],
+          "inn": [
+            {
+              "name": "Escalation of the Monarchs",
+              "namePt": "Escalada dos Monarcas",
+              "qty": 1,
+              "id": 18235309
+            },
+            {
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
+            },
+            {
+              "name": "Cosmic Cyclone",
+              "namePt": "Ciclone Cósmico",
+              "qty": 1,
+              "id": 8267140
+            }
+          ]
+        },
+        "second": {
+          "title": "Ir 2º",
+          "summary": "Sai Domain×2, Erupção, Vanity, Tempestade e Revolta×3. Entram SE×3, Droplet×2, Confronto×2 e Esfera×1.",
+          "out": [
+            {
+              "name": "Domain of the True Monarchs",
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "id": 84171830,
+              "qty": 2
+            },
+            {
+              "name": "The Monarchs Erupt",
+              "namePt": "A Erupção dos Monarcas",
+              "id": 48716527,
+              "qty": 1
+            },
+            {
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "id": 47084486,
+              "qty": 1
+            },
+            {
+              "name": "The Monarchs Stormforth",
+              "namePt": "A Tempestade dos Monarcas",
+              "id": 79844764,
+              "qty": 1
+            },
+            {
+              "name": "The Monarchs Revolt",
+              "namePt": "A Revolta dos Monarcas",
+              "id": 9283801,
+              "qty": 3
+            }
+          ],
+          "inn": [
+            {
+              "name": "Spell Card \"Soul Exchange\"",
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "id": 15735108,
+              "qty": 3
+            },
+            {
+              "name": "Forbidden Droplet",
+              "namePt": "Gotícula Proibida",
+              "id": 24299458,
+              "qty": 2
+            },
+            {
+              "name": "Evenly Matched",
+              "namePt": "Empate Técnico",
+              "id": 15693423,
+              "qty": 2
+            },
+            {
+              "name": "The Winged Dragon of Ra - Sphere Mode",
+              "namePt": "Modo Esfera de Rá",
+              "id": 10000080,
+              "qty": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ema-alvo",
+      "num": 2,
+      "title": "Ema Alvo",
+      "subtitle": "Pacote no main · coin flip",
+      "tag": "Futuro · Pacote",
+      "format": "TCG Advanced · Extra vazio",
+      "plan": "Pacote novo no main (Fuwalos, Esfera, Confronto) com Imperm×2. Serve quando o dado é incerto. Nibiru e Cosmic no side.",
+      "notes": [
+        "Papel: depois das compras, lista única com o pacote no main.",
+        "Entram Imperm×2 no main (saem do side). Side ganha Cosmic×2 no lugar.",
+        "Faltam 8 cópias: Fuwalos×2, Esfera×2, Confronto×2, Nibiru×2.",
+        "Ir 1º tira Esfera/Fuwalos/Confronto. Ir 2º tira Domain/Majesty/Droll.",
+        "Hipótese de lista. Não copia a lista legal de outubro sem Ema."
+      ],
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "starter",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "boss",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "boss",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Mulcharmy Fuwalos",
+          "namePt": "Mulcharmy Fuwalos",
+          "id": 42141493,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/42141493.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Winged Dragon of Ra - Sphere Mode",
+          "namePt": "Modo Esfera de Rá",
+          "id": 10000080,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/10000080.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Reinforcement of the Army",
+          "namePt": "Reforço do Exército",
+          "id": 32807846,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/32807846.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "One for One",
+          "namePt": "Um por Um",
+          "id": 2295440,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/2295440.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Foolish Burial",
+          "namePt": "Enterro Tolo",
+          "id": 81439173,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/81439173.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "draw",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Evenly Matched",
+          "namePt": "Empate Técnico",
+          "id": 15693423,
+          "type": "Trap Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/15693423.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/10045474.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 2,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
           "name": "Nibiru, the Primal Being",
           "namePt": "Nibiru, o Ser Primordial",
           "id": 27204311,
@@ -6360,14 +4657,30 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "floodgate",
+          "role": "lock",
           "image": "images/48716527.jpg"
         },
         {
           "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Seleglare the Luminous Lunar Dragon",
+          "namePt": "Seleglare, o Dragão Lunar Brilhante",
+          "id": 29303524,
           "type": "Effect Monster",
           "frameType": "effect",
           "desc": "",
@@ -6376,65 +4689,167 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "closer",
-          "image": "images/33746252.jpg"
+          "role": "tech",
+          "image": "images/29303524.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
         }
       ],
       "extra": [],
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "O main já é o plano de ir primeiro. O pacote novo permanece no side.",
-          "out": [],
-          "inn": []
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain×2, Vanity×2 e Erupção. Entra Esfera×2, Confronto×2 e Nibiru.",
+          "summary": "Sai Esfera×2, Fuwalos×2 e Confronto×2. Entra Vanity, Erupção, Ash, Seleglare e Tempestade×2 do side. Imperm já está no main.",
           "out": [
             {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
+              "name": "The Winged Dragon of Ra - Sphere Mode",
+              "namePt": "Modo Esfera de Rá",
+              "qty": 2,
+              "id": 10000080
             },
             {
-              "name": "Vanity's Fiend",
-              "qty": 2
+              "name": "Mulcharmy Fuwalos",
+              "namePt": "Mulcharmy Fuwalos",
+              "qty": 2,
+              "id": 42141493
             },
             {
-              "name": "The Monarchs Erupt",
-              "qty": 1
+              "name": "Evenly Matched",
+              "namePt": "Empate Técnico",
+              "qty": 2,
+              "id": 15693423
             }
           ],
           "inn": [
             {
-              "name": "The Winged Dragon of Ra - Sphere Mode",
-              "qty": 2
+              "name": "Vanity's Fiend",
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
             },
             {
-              "name": "Evenly Matched",
-              "qty": 2
+              "name": "The Monarchs Erupt",
+              "namePt": "A Erupção dos Monarcas",
+              "qty": 1,
+              "id": 48716527
             },
             {
-              "name": "Nibiru, the Primal Being",
-              "qty": 1
+              "name": "Ash Blossom & Joyous Spring",
+              "namePt": "Flor de Cinzas & Primavera Alegre",
+              "qty": 1,
+              "id": 14558128
+            },
+            {
+              "name": "Seleglare the Luminous Lunar Dragon",
+              "namePt": "Seleglare, o Dragão Lunar Brilhante",
+              "qty": 1,
+              "id": 29303524
+            },
+            {
+              "name": "The Monarchs Stormforth",
+              "namePt": "A Tempestade dos Monarcas",
+              "qty": 2,
+              "id": 79844764
+            }
+          ]
+        },
+        "second": {
+          "title": "Ir 2º",
+          "summary": "Sai Domain×2, Majesty, Droll e Revolta×1. Entra Troca de Almas×2, Droplet×2 e DRNM. Esfera, Fuwalos e Confronto ficam.",
+          "out": [
+            {
+              "name": "Domain of the True Monarchs",
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "qty": 2,
+              "id": 84171830
+            },
+            {
+              "name": "Majesty's Fiend",
+              "namePt": "Demônio da Sua Majestade",
+              "qty": 1,
+              "id": 33746252
+            },
+            {
+              "name": "Droll & Lock Bird",
+              "namePt": "Droll & Pássaro Tranca",
+              "qty": 1,
+              "id": 94145021
+            },
+            {
+              "name": "The Monarchs Revolt",
+              "namePt": "A Revolta dos Monarcas",
+              "qty": 1,
+              "id": 9283801
+            }
+          ],
+          "inn": [
+            {
+              "name": "Spell Card \"Soul Exchange\"",
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "qty": 2,
+              "id": 15735108
+            },
+            {
+              "name": "Forbidden Droplet",
+              "namePt": "Gotícula Proibida",
+              "qty": 2,
+              "id": 24299458
+            },
+            {
+              "name": "Dark Ruler No More",
+              "namePt": "Não Mais o Senhor das Trevas",
+              "qty": 1,
+              "id": 54693926
             }
           ]
         }
-      }
+      },
+      "mainGuide": [
+        {
+          "namePt": "Fuwalos",
+          "text": "Mão vazia de campo: descarte e compre quando o oponente invocar do Deck ou do Extra."
+        },
+        {
+          "namePt": "Modo Esfera",
+          "text": "Tributo 3 de qualquer lado. Cobre tabuleiro cheio que Tempestade e Troca de Almas não limpam sozinhas."
+        },
+        {
+          "namePt": "Confronto Justo",
+          "text": "No fim da Battle Phase, o oponente bane até igualar o seu campo. Sem cards seus, pode ativar da mão."
+        },
+        {
+          "namePt": "Motor Ema",
+          "text": "Reforço, Um por Um, Enterro Tolo e Retorno continuam. Majesty só no fecho."
+        }
+      ]
     },
     {
       "id": "fut-break",
       "num": 21,
       "title": "Ema Break futuro",
-      "subtitle": "SE e Droplet · Esfera e Confronto",
-      "tag": "Futuro",
+      "subtitle": "Ir 2º · SE · Evenly · Esfera",
+      "tag": "Futuro · Ir 2º",
       "format": "TCG Advanced · Extra vazio",
-      "plan": "Pressão de ir segundo: Troca de Almas e Droplet continuam, e entram Esfera e Confronto Justo para tabuleiro cheio.",
+      "plan": "Assume Ir 2º no meta: Troca de Almas, Confronto e Esfera no main. Side traz Fuwalos, Nibiru, handtraps e Cosmic.",
       "notes": [
-        "Variação futura da Ema Break.",
-        "Saem Ash×2, Plano e Prime para abrir Esfera×2 e Confronto×2 no main.",
-        "Fuwalos×2 e Nibiru×2 ficam no side.",
-        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem."
+        "Papel: partidas em que você perde o dado com frequência.",
+        "Main mantém SE×3, Confronto×2, Esfera×2, Droplet×1.",
+        "Side: Fuwalos×2, Nibiru×2, Cosmic×2 no lugar de Zaborg.",
+        "Faltam 8 cópias do pacote. Hipótese de lista."
       ],
       "main": [
         {
@@ -6856,22 +5271,6 @@ window.MONARCA_DECK = {
           "image": "images/47084486.jpg"
         },
         {
-          "qty": 2,
-          "name": "Zaborg the Mega Monarch",
-          "namePt": "Zaborg, o Mega Monarca",
-          "id": 87602890,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/87602890.jpg"
-        },
-        {
           "qty": 1,
           "name": "Seleglare the Luminous Lunar Dragon",
           "namePt": "Seleglare, o Dragão Lunar Brilhante",
@@ -6918,59 +5317,97 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "handtrap",
           "image": "images/27204311.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
         }
       ],
       "extra": [],
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "Sai Troca de Almas×3, Droplet, Esfera×2 e Confronto×2. Entra Escalada, Vanity, Droll, Ash, Impermanência×2, Seleglare e Zaborg.",
+          "summary": "Sai Troca de Almas×3, Droplet, Esfera×2 e Confronto×2. Entra Escalada, Vanity, Droll, Ash, Imperm×2, Seleglare e Cosmic (Zaborg não está no side).",
           "out": [
             {
               "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "qty": 3,
+              "id": 15735108
             },
             {
               "name": "Forbidden Droplet",
-              "qty": 1
+              "namePt": "Gotícula Proibida",
+              "qty": 1,
+              "id": 24299458
             },
             {
               "name": "The Winged Dragon of Ra - Sphere Mode",
-              "qty": 2
+              "namePt": "Modo Esfera de Rá",
+              "qty": 2,
+              "id": 10000080
             },
             {
               "name": "Evenly Matched",
-              "qty": 2
+              "namePt": "Empate Técnico",
+              "qty": 2,
+              "id": 15693423
             }
           ],
           "inn": [
             {
               "name": "Escalation of the Monarchs",
-              "qty": 1
+              "namePt": "Escalada dos Monarcas",
+              "qty": 1,
+              "id": 18235309
             },
             {
               "name": "Vanity's Fiend",
-              "qty": 1
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
             },
             {
               "name": "Droll & Lock Bird",
-              "qty": 1
+              "namePt": "Droll & Pássaro Tranca",
+              "qty": 1,
+              "id": 94145021
             },
             {
               "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
+              "namePt": "Flor de Cinzas & Primavera Alegre",
+              "qty": 1,
+              "id": 14558128
             },
             {
               "name": "Infinite Impermanence",
-              "qty": 2
+              "namePt": "Impermanência Infinita",
+              "qty": 2,
+              "id": 10045474
             },
             {
               "name": "Seleglare the Luminous Lunar Dragon",
-              "qty": 1
+              "namePt": "Seleglare, o Dragão Lunar Brilhante",
+              "qty": 1,
+              "id": 29303524
             },
             {
-              "name": "Zaborg the Mega Monarch",
-              "qty": 1
+              "name": "Cosmic Cyclone",
+              "namePt": "Ciclone Cósmico",
+              "qty": 1,
+              "id": 8267140
             }
           ]
         },
@@ -6980,567 +5417,35 @@ window.MONARCA_DECK = {
           "out": [
             {
               "name": "Domain of the True Monarchs",
-              "qty": 2
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "qty": 2,
+              "id": 84171830
             },
             {
               "name": "Vanity's Fiend",
-              "qty": 1
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
             },
             {
               "name": "The Monarchs Erupt",
-              "qty": 1
+              "namePt": "A Erupção dos Monarcas",
+              "qty": 1,
+              "id": 48716527
             }
           ],
           "inn": [
             {
               "name": "Mulcharmy Fuwalos",
-              "qty": 2
+              "namePt": "Mulcharmy Fuwalos",
+              "qty": 2,
+              "id": 42141493
             },
             {
               "name": "Nibiru, the Primal Being",
-              "qty": 2
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "fut-handtrap",
-      "num": 22,
-      "title": "Ema Handtrap futuro",
-      "subtitle": "Ash · Imperm · Fuwalos · Nibiru",
-      "tag": "Futuro",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "Interação máxima no main: as handtraps que você já tem mais Fuwalos e Nibiru. Esfera e Confronto ficam no side.",
-      "notes": [
-        "Variação futura da Ema Handtrap.",
-        "Saem Véu×2, Tempestade e Prime. Entram Fuwalos×2 e Nibiru×2.",
-        "Droll continua em 1, limite da F/L.",
-        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "boss",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "boss",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "closer",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Ash Blossom & Joyous Spring",
-          "namePt": "Flor de Cinzas & Primavera Alegre",
-          "id": 14558128,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/14558128.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Droll & Lock Bird",
-          "namePt": "Droll & Pássaro Tranca",
-          "id": 94145021,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/94145021.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "draw",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tribute",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/48716527.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Mulcharmy Fuwalos",
-          "namePt": "Mulcharmy Fuwalos",
-          "id": 42141493,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/42141493.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Nibiru, the Primal Being",
-          "namePt": "Nibiru, o Ser Primordial",
-          "id": 27204311,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/27204311.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 3,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tribute",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Zaborg the Mega Monarch",
-          "namePt": "Zaborg, o Mega Monarca",
-          "id": 87602890,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/87602890.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Winged Dragon of Ra - Sphere Mode",
-          "namePt": "Modo Esfera de Rá",
-          "id": 10000080,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/10000080.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Evenly Matched",
-          "namePt": "Empate Técnico",
-          "id": 15693423,
-          "type": "Trap Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/15693423.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai Fuwalos×2, Nibiru×2, Ash e Impermanência. Entra Escalada, Zaborg×2, Vanity e Droplet×2.",
-          "out": [
-            {
-              "name": "Mulcharmy Fuwalos",
-              "qty": 2
-            },
-            {
-              "name": "Nibiru, the Primal Being",
-              "qty": 2
-            },
-            {
-              "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
-            },
-            {
-              "name": "Infinite Impermanence",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Escalation of the Monarchs",
-              "qty": 1
-            },
-            {
-              "name": "Zaborg the Mega Monarch",
-              "qty": 2
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Forbidden Droplet",
-              "qty": 2
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain×2, Erupção, Vanity e Droll. Entra Troca de Almas×3 e Esfera×2.",
-          "out": [
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            },
-            {
-              "name": "Droll & Lock Bird",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
-            },
-            {
-              "name": "The Winged Dragon of Ra - Sphere Mode",
-              "qty": 2
+              "namePt": "Nibiru, o Ser Primordial",
+              "qty": 2,
+              "id": 27204311
             }
           ]
         }
@@ -7549,16 +5454,15 @@ window.MONARCA_DECK = {
     {
       "id": "fut-hate",
       "num": 23,
-      "title": "Ema Hate Extra futuro",
-      "subtitle": "Zaborg Mega · Nibiru · Esfera",
-      "tag": "Futuro",
+      "title": "Ema Extra futuro",
+      "subtitle": "Nibiru · Zaborg · Cosmic",
+      "tag": "Futuro · Extra",
       "format": "TCG Advanced · Extra vazio",
-      "plan": "Linha contra Extra Deck: Zaborg Mega continua no main, com Nibiru e Esfera para punir invocação em série.",
+      "plan": "Contra Extra no campo e backrow: Zaborg + Nibiru no main, Cosmic×2 e Fuwalos no side com Confronto.",
       "notes": [
-        "Variação futura da Ema Hate Extra.",
-        "Saem Ash, Plano e Prime. Entram Nibiru×2 e Esfera.",
-        "Fuwalos e Confronto Justo ficam no side.",
-        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem."
+        "Papel: Elfnote/Artmage e boards Extra. Contra Angelechy, Cosmic no side importa mais que Mega sozinho.",
+        "Main: Zaborg×2, Nibiru×2, Sphere×1. Side: Fuwalos×2, Confronto×2, Cosmic×2 (no lugar de Escalada).",
+        "Faltam 7–8 cópias do pacote. Hipótese de lista."
       ],
       "main": [
         {
@@ -8013,22 +5917,6 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 2,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 2,
           "name": "Mulcharmy Fuwalos",
           "namePt": "Mulcharmy Fuwalos",
           "id": 42141493,
@@ -8058,39 +5946,67 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "break",
           "image": "images/15693423.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
         }
       ],
       "extra": [],
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "Sai Tempestade×2, Esfera e Ash. Entra Escalada×2, Véu e Impermanência.",
+          "summary": "Sai Tempestade×2, Esfera e Ash. Entra Cosmic×2, Véu e Impermanência (Escalada não está no side desta lista).",
           "out": [
             {
               "name": "The Monarchs Stormforth",
-              "qty": 2
+              "namePt": "A Tempestade dos Monarcas",
+              "qty": 2,
+              "id": 79844764
             },
             {
               "name": "The Winged Dragon of Ra - Sphere Mode",
-              "qty": 1
+              "namePt": "Modo Esfera de Rá",
+              "qty": 1,
+              "id": 10000080
             },
             {
               "name": "Ash Blossom & Joyous Spring",
-              "qty": 1
+              "namePt": "Flor de Cinzas & Primavera Alegre",
+              "qty": 1,
+              "id": 14558128
             }
           ],
           "inn": [
             {
-              "name": "Escalation of the Monarchs",
-              "qty": 2
+              "name": "Cosmic Cyclone",
+              "namePt": "Ciclone Cósmico",
+              "qty": 2,
+              "id": 8267140
             },
             {
               "name": "Effect Veiler",
-              "qty": 1
+              "namePt": "Véu de Efeitos",
+              "qty": 1,
+              "id": 97268402
             },
             {
               "name": "Infinite Impermanence",
-              "qty": 1
+              "namePt": "Impermanência Infinita",
+              "qty": 1,
+              "id": 10045474
             }
           ]
         },
@@ -8100,51 +6016,65 @@ window.MONARCA_DECK = {
           "out": [
             {
               "name": "Zaborg the Mega Monarch",
-              "qty": 2
+              "namePt": "Zaborg, o Mega Monarca",
+              "qty": 2,
+              "id": 87602890
             },
             {
               "name": "Domain of the True Monarchs",
-              "qty": 2
+              "namePt": "Domínio dos Verdadeiros Monarcas",
+              "qty": 2,
+              "id": 84171830
             },
             {
               "name": "The Monarchs Erupt",
-              "qty": 1
+              "namePt": "A Erupção dos Monarcas",
+              "qty": 1,
+              "id": 48716527
             },
             {
               "name": "Vanity's Fiend",
-              "qty": 1
+              "namePt": "Demônio da Vaidade",
+              "qty": 1,
+              "id": 47084486
             }
           ],
           "inn": [
             {
               "name": "Spell Card \"Soul Exchange\"",
-              "qty": 3
+              "namePt": "Card de Magia \"Troca de Almas\"",
+              "qty": 3,
+              "id": 15735108
             },
             {
               "name": "Forbidden Droplet",
-              "qty": 2
+              "namePt": "Gotícula Proibida",
+              "qty": 2,
+              "id": 24299458
             },
             {
               "name": "Evenly Matched",
-              "qty": 1
+              "namePt": "Empate Técnico",
+              "qty": 1,
+              "id": 15693423
             }
           ]
         }
       }
     },
     {
-      "id": "fut-domain",
-      "num": 24,
-      "title": "Ema Domain futuro",
-      "subtitle": "Base · Fuwalos e Esfera",
-      "tag": "Futuro",
+      "id": "fut-lock",
+      "num": 20,
+      "title": "Ema Lock futuro",
+      "subtitle": "Ir 1º · Domain · Vanity",
+      "tag": "Futuro · Ir 1º",
       "format": "TCG Advanced · Extra vazio",
-      "plan": "A base Ema Domain com Fuwalos e Esfera no main. Confronto e Nibiru ficam no side.",
+      "plan": "Fecho Domain×3 + Vanity×2 + Escalada×2 no main. Pacote novo e Cosmic no side para quando perder o dado ou enfrentar Angelechy.",
       "notes": [
-        "Variação futura da Ema Domain.",
-        "Saem Ash, Tempestade e Prime. Entram Fuwalos×2 e Esfera.",
-        "Seleglare permanece no main.",
-        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem."
+        "Papel: Ir 1º conhecido / Extra pesado no campo.",
+        "Pacote (Fuwalos, Esfera, Confronto, Nibiru) fica no side.",
+        "Side troca Seleglare e Droplet por Cosmic×2.",
+        "Faltam 8 cópias. Hipótese de lista."
       ],
       "main": [
         {
@@ -8212,7 +6142,7 @@ window.MONARCA_DECK = {
           "image": "images/31596518.jpg"
         },
         {
-          "qty": 1,
+          "qty": 2,
           "name": "Vanity's Fiend",
           "namePt": "Demônio da Vaidade",
           "id": 47084486,
@@ -8242,22 +6172,6 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "closer",
           "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
         },
         {
           "qty": 3,
@@ -8356,7 +6270,7 @@ window.MONARCA_DECK = {
           "image": "images/22842126.jpg"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "name": "Tenacity of the Monarchs",
           "namePt": "Tenacidade dos Monarcas",
           "id": 33609262,
@@ -8420,7 +6334,7 @@ window.MONARCA_DECK = {
           "image": "images/79844764.jpg"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "name": "Domain of the True Monarchs",
           "namePt": "Domínio dos Verdadeiros Monarcas",
           "id": 84171830,
@@ -8437,136 +6351,22 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
+          "name": "March of the Monarchs",
+          "namePt": "Marcha dos Monarcas",
+          "id": 19870120,
+          "type": "Spell Card",
+          "frameType": "spell",
           "desc": "",
           "atk": null,
           "def": null,
           "level": null,
           "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/48716527.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
+          "race": "Continuous",
+          "role": "going-1st",
+          "image": "images/19870120.jpg"
         },
         {
           "qty": 2,
-          "name": "Mulcharmy Fuwalos",
-          "namePt": "Mulcharmy Fuwalos",
-          "id": 42141493,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/42141493.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Winged Dragon of Ra - Sphere Mode",
-          "namePt": "Modo Esfera de Rá",
-          "id": 10000080,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/10000080.jpg"
-        }
-      ],
-      "side": [
-        {
-          "qty": 3,
-          "name": "Spell Card \"Soul Exchange\"",
-          "namePt": "Card de Magia \"Troca de Almas\"",
-          "id": 15735108,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/15735108.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tribute",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Dark Ruler No More",
-          "namePt": "Não Mais o Senhor das Trevas",
-          "id": 54693926,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/54693926.jpg"
-        },
-        {
-          "qty": 1,
           "name": "Escalation of the Monarchs",
           "namePt": "Escalada dos Monarcas",
           "id": 18235309,
@@ -8580,423 +6380,6 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "flex",
           "image": "images/18235309.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Zaborg the Mega Monarch",
-          "namePt": "Zaborg, o Mega Monarca",
-          "id": 87602890,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/87602890.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Infinite Impermanence",
-          "namePt": "Impermanência Infinita",
-          "id": 10045474,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/10045474.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Evenly Matched",
-          "namePt": "Empate Técnico",
-          "id": 15693423,
-          "type": "Trap Card",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "break",
-          "image": "images/15693423.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Nibiru, the Primal Being",
-          "namePt": "Nibiru, o Ser Primordial",
-          "id": 27204311,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "handtrap",
-          "image": "images/27204311.jpg"
-        }
-      ],
-      "extra": [],
-      "sets": {
-        "first": {
-          "title": "Ir 1º",
-          "summary": "Sai Fuwalos×2 e Esfera. Entra Escalada e Zaborg×2.",
-          "out": [
-            {
-              "name": "Mulcharmy Fuwalos",
-              "qty": 2
-            },
-            {
-              "name": "The Winged Dragon of Ra - Sphere Mode",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Escalation of the Monarchs",
-              "qty": 1
-            },
-            {
-              "name": "Zaborg the Mega Monarch",
-              "qty": 2
-            }
-          ]
-        },
-        "second": {
-          "title": "Ir 2º",
-          "summary": "Sai Domain×2, Erupção e Vanity. Entra Confronto×2 e Nibiru×2.",
-          "out": [
-            {
-              "name": "Domain of the True Monarchs",
-              "qty": 2
-            },
-            {
-              "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "Vanity's Fiend",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Evenly Matched",
-              "qty": 2
-            },
-            {
-              "name": "Nibiru, the Primal Being",
-              "qty": 2
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "fut-duel",
-      "num": 25,
-      "title": "Duel Evolution futuro",
-      "subtitle": "Motor puro · side com o pacote novo",
-      "tag": "Futuro",
-      "format": "TCG Advanced · Extra vazio",
-      "plan": "O main de referência Duel Evolution permanece motor puro. O side recebe o pacote novo e as saídas de ir segundo.",
-      "notes": [
-        "Variação futura da referência Duel Evolution.",
-        "O main não muda. O side, hoje vazio, passa a ter o pacote novo, Tempestade, Droplet, Escalada e Marcha.",
-        "A lista só fica completa depois das compras do pacote novo.",
-        "Hipótese de lista. Não há resultado de mesa para cravar esta montagem."
-      ],
-      "main": [
-        {
-          "qty": 3,
-          "name": "Demiurge Ema",
-          "namePt": "Demiurgo Ema",
-          "id": 26364381,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/26364381.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Erebus the Underworld Monarch",
-          "namePt": "Erebus, o Monarca do Submundo",
-          "id": 23064604,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "boss",
-          "image": "images/23064604.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Ehther the Heavenly Monarch",
-          "namePt": "Ehther, o Monarca Celestial",
-          "id": 96570609,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "boss",
-          "image": "images/96570609.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Vanity's Fiend",
-          "namePt": "Demônio da Vaidade",
-          "id": 47084486,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "lock",
-          "image": "images/47084486.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Seleglare the Luminous Lunar Dragon",
-          "namePt": "Seleglare, o Dragão Lunar Brilhante",
-          "id": 29303524,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
-          "atk": 2400,
-          "def": 1000,
-          "level": 6,
-          "attribute": "LIGHT",
-          "race": "Dragon",
-          "role": "tech",
-          "image": "images/29303524.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Eidos the Underworld Monarch",
-          "namePt": "Eidos, o Monarca do Submundo",
-          "id": 31596518,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/31596518.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Majesty's Fiend",
-          "namePt": "Demônio da Sua Majestade",
-          "id": 33746252,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "closer",
-          "image": "images/33746252.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Eidos the Underworld Squire",
-          "namePt": "Eidos, o Escudeiro do Submundo",
-          "id": 59463312,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "fodder",
-          "image": "images/59463312.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tessera the Primal Squire",
-          "namePt": "Tessera, a Escudeira Primordial",
-          "id": 67584223,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/67584223.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Edea the Heavenly Squire",
-          "namePt": "Edea, a Escudeira Celestial",
-          "id": 95457011,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "starter",
-          "image": "images/95457011.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "The Monarchs Revolt",
-          "namePt": "A Revolta dos Monarcas",
-          "id": 9283801,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/9283801.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Pantheism of the Monarchs",
-          "namePt": "Panteísmo dos Monarcas",
-          "id": 22842126,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "draw",
-          "image": "images/22842126.jpg"
-        },
-        {
-          "qty": 3,
-          "name": "Tenacity of the Monarchs",
-          "namePt": "Tenacidade dos Monarcas",
-          "id": 33609262,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "search",
-          "image": "images/33609262.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "The Monarchs Masterplan",
-          "namePt": "O Plano Principal dos Monarcas",
-          "id": 63899196,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "engine",
-          "image": "images/63899196.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "tribute",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "Return of the Monarchs",
-          "namePt": "Retorno dos Monarcas",
-          "id": 61466310,
-          "type": "Spell Card",
-          "role": "search",
-          "image": "images/61466310.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Domain of the True Monarchs",
-          "namePt": "Domínio dos Verdadeiros Monarcas",
-          "id": 84171830,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/84171830.jpg"
-        },
-        {
-          "qty": 1,
-          "name": "The Monarchs Erupt",
-          "namePt": "A Erupção dos Monarcas",
-          "id": 48716527,
-          "type": "Effect Monster",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "floodgate",
-          "image": "images/48716527.jpg"
         },
         {
           "qty": 1,
@@ -9016,15 +6399,54 @@ window.MONARCA_DECK = {
         },
         {
           "qty": 1,
-          "name": "Monarchic Perfection",
-          "namePt": "Perfeição Monárquica",
-          "id": 59983249,
-          "type": "Trap Card",
-          "role": "tech",
-          "image": "images/59983249.jpg"
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "floodgate",
+          "image": "images/48716527.jpg"
         }
       ],
       "side": [
+        {
+          "qty": 1,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
         {
           "qty": 2,
           "name": "Mulcharmy Fuwalos",
@@ -9090,10 +6512,10 @@ window.MONARCA_DECK = {
           "image": "images/27204311.jpg"
         },
         {
-          "qty": 2,
-          "name": "The Monarchs Stormforth",
-          "namePt": "A Tempestade dos Monarcas",
-          "id": 79844764,
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
           "type": "Effect Monster",
           "frameType": "effect",
           "desc": "",
@@ -9102,46 +6524,30 @@ window.MONARCA_DECK = {
           "level": null,
           "attribute": null,
           "race": null,
-          "role": "tribute",
-          "image": "images/79844764.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Forbidden Droplet",
-          "namePt": "Gotícula Proibida",
-          "id": 24299458,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/24299458.jpg"
-        },
-        {
-          "qty": 2,
-          "name": "Escalation of the Monarchs",
-          "namePt": "Escalada dos Monarcas",
-          "id": 18235309,
-          "type": "Unknown",
-          "frameType": "effect",
-          "desc": "",
-          "atk": null,
-          "def": null,
-          "level": null,
-          "attribute": null,
-          "race": null,
-          "role": "flex",
-          "image": "images/18235309.jpg"
+          "role": "floodgate",
+          "image": "images/48716527.jpg"
         },
         {
           "qty": 1,
-          "name": "March of the Monarchs",
-          "namePt": "Marcha dos Monarcas",
-          "id": 19870120,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "closer",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
           "type": "Spell Card",
           "frameType": "spell",
           "desc": "",
@@ -9149,40 +6555,22 @@ window.MONARCA_DECK = {
           "def": null,
           "level": null,
           "attribute": null,
-          "race": "Continuous",
-          "role": "going-1st",
-          "image": "images/19870120.jpg"
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
         }
       ],
       "extra": [],
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "O main de motor já serve para ir primeiro. Escalada e Marcha entram se o side pedir mais fecho.",
-          "out": [
-            {
-              "name": "The Monarchs Stormforth",
-              "qty": 1
-            },
-            {
-              "name": "The Prime Monarch",
-              "qty": 1
-            }
-          ],
-          "inn": [
-            {
-              "name": "Escalation of the Monarchs",
-              "qty": 1
-            },
-            {
-              "name": "March of the Monarchs",
-              "qty": 1
-            }
-          ]
+          "summary": "O main já é o plano de ir primeiro. O pacote novo permanece no side.",
+          "out": [],
+          "inn": []
         },
         "second": {
           "title": "Ir 2º",
-          "summary": "Sai Domain×2, Vanity, Erupção e Prime. Entra Droplet×2, Confronto×2 e Nibiru.",
+          "summary": "Sai Domain×2, Vanity×2 e Erupção. Entra Esfera×2, Confronto×2 e Nibiru.",
           "out": [
             {
               "name": "Domain of the True Monarchs",
@@ -9190,20 +6578,16 @@ window.MONARCA_DECK = {
             },
             {
               "name": "Vanity's Fiend",
-              "qty": 1
+              "qty": 2
             },
             {
               "name": "The Monarchs Erupt",
-              "qty": 1
-            },
-            {
-              "name": "The Prime Monarch",
               "qty": 1
             }
           ],
           "inn": [
             {
-              "name": "Forbidden Droplet",
+              "name": "The Winged Dragon of Ra - Sphere Mode",
               "qty": 2
             },
             {
@@ -9651,7 +7035,7 @@ window.MONARCA_DECK = {
       "notes": "Com Majesty no campo, NINGUÉM ativa efeito de monstro — nem você. Magias e Armadilhas ainda funcionam. Faça as buscas (Eidos, Ehther) ANTES; Majesty é o fecho."
     }
   ],
-  "recommended": "ema-motor",
+  "recommended": "ema-ht",
   "inventoryCatalog": [
     {
       "name": "Return of the Monarchs",
@@ -9732,6 +7116,2759 @@ window.MONARCA_DECK = {
       "type": "Effect Monster",
       "image": "images/22404675.jpg",
       "role": "owned"
+    }
+  ],
+  "archivedPersonal": [
+    {
+      "id": "custom-arquivo-duel-evo",
+      "title": "Arquivo — Duel Evolution",
+      "plan": "Arquivo pessoal: referência de motor puro. Fora do ranking de Listas porque no meta Advanced atual (Angelechy/Elfnote) não tem mão de Swiss. Editar aqui não muda a coleção.",
+      "baseId": "ref-domain-duel-evo",
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "boss",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "boss",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Seleglare the Luminous Lunar Dragon",
+          "namePt": "Seleglare, o Dragão Lunar Brilhante",
+          "id": 29303524,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
+          "atk": 2400,
+          "def": 1000,
+          "level": 6,
+          "attribute": "LIGHT",
+          "race": "Dragon",
+          "role": "tech",
+          "image": "images/29303524.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "closer",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "fodder",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "starter",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "starter",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "draw",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Masterplan",
+          "namePt": "O Plano Principal dos Monarcas",
+          "id": 63899196,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/63899196.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tribute",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Return of the Monarchs",
+          "namePt": "Retorno dos Monarcas",
+          "id": 61466310,
+          "type": "Spell Card",
+          "role": "search",
+          "image": "images/61466310.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "floodgate",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "floodgate",
+          "image": "images/48716527.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "recycle",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Monarchic Perfection",
+          "namePt": "Perfeição Monárquica",
+          "id": 59983249,
+          "type": "Trap Card",
+          "role": "tech",
+          "image": "images/59983249.jpg"
+        }
+      ],
+      "side": []
+    },
+    {
+      "id": "custom-arquivo-ema-motor",
+      "title": "Arquivo — Ema Motor",
+      "plan": "Arquivo pessoal: motor Reforço/Um por Um/Enterro. Fora do Swiss porque a linha competitiva atual é Handtrap + Domain. Editar aqui não muda a coleção.",
+      "baseId": "ema-motor",
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "starter",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "boss",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "boss",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Reinforcement of the Army",
+          "namePt": "Reforço do Exército",
+          "id": 32807846,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/32807846.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "One for One",
+          "namePt": "Um por Um",
+          "id": 2295440,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/2295440.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Foolish Burial",
+          "namePt": "Enterro Tolo",
+          "id": 81439173,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/81439173.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Return of the Monarchs",
+          "namePt": "Retorno dos Monarcas",
+          "id": 61466310,
+          "type": "Spell Card",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "engine",
+          "image": "images/61466310.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "draw",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "search",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "recycle",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/10045474.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "break",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "handtrap",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Seleglare the Luminous Lunar Dragon",
+          "namePt": "Seleglare, o Dragão Lunar Brilhante",
+          "id": 29303524,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/29303524.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/48716527.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Masterplan",
+          "namePt": "O Plano Principal dos Monarcas",
+          "id": 63899196,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "recycle",
+          "image": "images/63899196.jpg"
+        }
+      ]
+    },
+    {
+      "id": "custom-arquivo-ema-ht-claude",
+      "title": "Arquivo — Ema Handtrap Claude",
+      "plan": "Arquivo: clone da Síntese (main 40/40). Diferença era MST×1 no side. Fora do ranking de Listas; editar aqui não muda a coleção.",
+      "baseId": "ema-ht-claude",
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/48716527.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 2,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Zaborg the Mega Monarch",
+          "namePt": "Zaborg, o Mega Monarca",
+          "id": 87602890,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/87602890.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/8267140.jpg"
+        },
+        {
+          "name": "Mystical Space Typhoon",
+          "namePt": "Tufão Espacial Místico",
+          "id": 5318639,
+          "type": "Spell Card",
+          "image": "images/5318639.jpg",
+          "role": "owned",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "custom-arquivo-ema-ht-gpt",
+      "title": "Arquivo — Ema Handtrap ChatGPT",
+      "plan": "Arquivo: quase clone da Síntese (Cosmic×1 no main). Tese fraca demais para Listas. Editar aqui não muda a coleção.",
+      "baseId": "ema-ht-gpt",
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/48716527.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "tech",
+          "image": "images/8267140.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Zaborg the Mega Monarch",
+          "namePt": "Zaborg, o Mega Monarca",
+          "id": 87602890,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/87602890.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/8267140.jpg"
+        },
+        {
+          "name": "Mystical Space Typhoon",
+          "namePt": "Tufão Espacial Místico",
+          "id": 5318639,
+          "type": "Spell Card",
+          "image": "images/5318639.jpg",
+          "role": "owned",
+          "qty": 2
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "lock",
+          "image": "images/33746252.jpg"
+        }
+      ]
+    },
+    {
+      "id": "custom-arquivo-ema-domain",
+      "title": "Arquivo — Ema Domain",
+      "plan": "Arquivo: base antiga. Swiss migrou para Handtrap. Fora do ranking de Listas; editar aqui não muda a coleção.",
+      "baseId": "ema-domain",
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Seleglare the Luminous Lunar Dragon",
+          "namePt": "Seleglare, o Dragão Lunar Brilhante",
+          "id": 29303524,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
+          "atk": 2400,
+          "def": 1000,
+          "level": 6,
+          "attribute": "LIGHT",
+          "race": "Dragon",
+          "role": "tech",
+          "image": "images/29303524.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Masterplan",
+          "namePt": "O Plano Principal dos Monarcas",
+          "id": 63899196,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/63899196.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/48716527.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Zaborg the Mega Monarch",
+          "namePt": "Zaborg, o Mega Monarca",
+          "id": 87602890,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/87602890.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        }
+      ]
+    },
+    {
+      "id": "custom-arquivo-ema-mega",
+      "title": "Arquivo — Ema Hate Extra",
+      "plan": "Arquivo: absorvido por Zaborg Handtrap (overlap 38/40, meta pior). Fora do ranking de Listas; editar aqui não muda a coleção.",
+      "baseId": "ema-mega",
+      "main": [
+        {
+          "qty": 3,
+          "name": "Demiurge Ema",
+          "namePt": "Demiurgo Ema",
+          "id": 26364381,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/26364381.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Erebus the Underworld Monarch",
+          "namePt": "Erebus, o Monarca do Submundo",
+          "id": 23064604,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/23064604.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ehther the Heavenly Monarch",
+          "namePt": "Ehther, o Monarca Celestial",
+          "id": 96570609,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/96570609.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Eidos the Underworld Monarch",
+          "namePt": "Eidos, o Monarca do Submundo",
+          "id": 31596518,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/31596518.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Zaborg the Mega Monarch",
+          "namePt": "Zaborg, o Mega Monarca",
+          "id": 87602890,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/87602890.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Vanity's Fiend",
+          "namePt": "Demônio da Vaidade",
+          "id": 47084486,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/47084486.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Majesty's Fiend",
+          "namePt": "Demônio da Sua Majestade",
+          "id": 33746252,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33746252.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Tessera the Primal Squire",
+          "namePt": "Tessera, a Escudeira Primordial",
+          "id": 67584223,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/67584223.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Edea the Heavenly Squire",
+          "namePt": "Edea, a Escudeira Celestial",
+          "id": 95457011,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/95457011.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Eidos the Underworld Squire",
+          "namePt": "Eidos, o Escudeiro do Submundo",
+          "id": 59463312,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/59463312.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Droll & Lock Bird",
+          "namePt": "Droll & Pássaro Tranca",
+          "id": 94145021,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/94145021.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "Pantheism of the Monarchs",
+          "namePt": "Panteísmo dos Monarcas",
+          "id": 22842126,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/22842126.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Tenacity of the Monarchs",
+          "namePt": "Tenacidade dos Monarcas",
+          "id": 33609262,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/33609262.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Masterplan",
+          "namePt": "O Plano Principal dos Monarcas",
+          "id": 63899196,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/63899196.jpg"
+        },
+        {
+          "qty": 3,
+          "name": "The Monarchs Revolt",
+          "namePt": "A Revolta dos Monarcas",
+          "id": 9283801,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9283801.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "The Monarchs Stormforth",
+          "namePt": "A Tempestade dos Monarcas",
+          "id": 79844764,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/79844764.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Domain of the True Monarchs",
+          "namePt": "Domínio dos Verdadeiros Monarcas",
+          "id": 84171830,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/84171830.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Prime Monarch",
+          "namePt": "O Monarca Primordial",
+          "id": 54241725,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54241725.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "The Monarchs Erupt",
+          "namePt": "A Erupção dos Monarcas",
+          "id": 48716527,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/48716527.jpg"
+        }
+      ],
+      "side": [
+        {
+          "qty": 3,
+          "name": "Spell Card \"Soul Exchange\"",
+          "namePt": "Card de Magia \"Troca de Almas\"",
+          "id": 15735108,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/15735108.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Ash Blossom & Joyous Spring",
+          "namePt": "Flor de Cinzas & Primavera Alegre",
+          "id": 14558128,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/14558128.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Infinite Impermanence",
+          "namePt": "Impermanência Infinita",
+          "id": 10045474,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/10045474.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Forbidden Droplet",
+          "namePt": "Gotícula Proibida",
+          "id": 24299458,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/24299458.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Dark Ruler No More",
+          "namePt": "Não Mais o Senhor das Trevas",
+          "id": 54693926,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/54693926.jpg"
+        },
+        {
+          "qty": 2,
+          "name": "Escalation of the Monarchs",
+          "namePt": "Escalada dos Monarcas",
+          "id": 18235309,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/18235309.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Caius the Shadow Monarch",
+          "namePt": "Caius, o Monarca das Sombras",
+          "id": 9748752,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/9748752.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Kuraz the Light Monarch",
+          "namePt": "Kuraz, o Monarca da Luz",
+          "id": 57666212,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "",
+          "atk": 2400,
+          "def": 1000,
+          "level": 6,
+          "attribute": "LIGHT",
+          "race": "Warrior",
+          "role": "boss",
+          "image": "images/57666212.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Cosmic Cyclone",
+          "namePt": "Ciclone Cósmico",
+          "id": 8267140,
+          "type": "Spell Card",
+          "frameType": "spell",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/8267140.jpg"
+        },
+        {
+          "qty": 1,
+          "name": "Seleglare the Luminous Lunar Dragon",
+          "namePt": "Seleglare, o Dragão Lunar Brilhante",
+          "id": 29303524,
+          "type": "Effect Monster",
+          "frameType": "effect",
+          "desc": "You can Normal Summon/Set this card without Tributing, but its original ATK becomes 1500. During the Main Phase (Quick Effect): You can target 1 face-up monster your opponent controls with ATK less than or equal to this card; return this card to the hand, and if you do, take control of that opponent's monster until the End Phase. You can only use this effect of \"Seleglare the Luminous Lunar Dragon\" once per turn.",
+          "atk": 2400,
+          "def": 1000,
+          "level": 6,
+          "attribute": "LIGHT",
+          "race": "Dragon",
+          "role": "tech",
+          "image": "images/29303524.jpg"
+        }
+      ]
     }
   ]
 };

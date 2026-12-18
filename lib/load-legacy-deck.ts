@@ -63,12 +63,22 @@ export type LegacyVersion = {
   mainGuide?: Array<{ namePt: string; text: string }>;
 };
 
+export type LegacyArchivedPersonal = {
+  id: string;
+  title: string;
+  plan?: string;
+  baseId?: string;
+  main?: LegacyCard[];
+  side?: LegacyCard[];
+};
+
 export type LegacyDeck = {
   brand?: string;
   inventoryNote?: string;
   recommended?: string;
   shop?: LegacyShopItem[];
   versions?: LegacyVersion[];
+  archivedPersonal?: LegacyArchivedPersonal[];
   combos?: Array<{
     id: string;
     title?: string;
@@ -101,6 +111,11 @@ export function collectLegacyCards(deck: LegacyDeck): Map<number, LegacyCard> {
   for (const card of deck.inventoryCatalog ?? []) put(card);
   for (const version of deck.versions ?? []) {
     for (const card of [...(version.main ?? []), ...(version.side ?? []), ...(version.extra ?? [])]) {
+      put(card);
+    }
+  }
+  for (const archived of deck.archivedPersonal ?? []) {
+    for (const card of [...(archived.main ?? []), ...(archived.side ?? [])]) {
       put(card);
     }
   }
