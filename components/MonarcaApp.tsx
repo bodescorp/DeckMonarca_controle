@@ -41,26 +41,26 @@ function isExtraCard(type?: string) {
   return /fusion|synchro|xyz|link|extra/i.test(type || "");
 }
 
-const BUY_LANES: Array<{ id: keyof Pick<BuyPlan, "alvo" | "campeonato" | "opcional" | "sair">; title: string; hint: string }> = [
+const BUY_LANES: Array<{ id: keyof Pick<BuyPlan, "alvo" | "orfas" | "opcional" | "sair">; title: string; hint: string }> = [
   {
     id: "alvo",
-    title: "Listas futuras",
-    hint: "Cópias que faltam para as variações futuras ficarem jogáveis.",
-  },
-  {
-    id: "campeonato",
-    title: "Campeonato",
-    hint: "Faltas de listas de campeonato legais e próximas da sua coleção.",
+    title: "Pacote Swiss",
+    hint: "Ordem global: Fuwalos → Nibiru → Sphere → Evenly. Destrava as listas de Futuro.",
   },
   {
     id: "opcional",
     title: "Opcional",
-    hint: "Cartas extras que a coleção ainda não tem.",
+    hint: "Depois do pacote: Ghost Ogre, Solemn, Lightning Storm, Purulia, Terraforming, Golpe, Astrazma.",
+  },
+  {
+    id: "orfas",
+    title: "Órfãs / offmeta",
+    hint: "Só para Ema Órfãs / motor clássico: Retorno×1, Thestalos×1, Mobius Mega×1. Não é Swiss.",
   },
   {
     id: "sair",
-    title: "Extra Deck",
-    hint: "Só entra se você sair do Domain.",
+    title: "Sem Domain",
+    hint: "Ordem: Photon → Thrust → mill Zaborg (Garura/N'tss/…) → Links → Goddess/Prosperity. Só se abandonar Domain Extra 0.",
   },
 ];
 
@@ -695,7 +695,7 @@ export function MonarcaApp({
               currentSet={currentSet}
               ownedById={ownedById}
               view={openListId ? "deck" : "index"}
-              hint="Listas: Síntese (Swiss misto — mais competitiva), Meta Local (ajuste do campeonato 8 decks), Gemini, Zaborg HT, Lock, Break."
+              hint="Listas: Síntese (Swiss), Gemini, Zaborg HT, Lock, Break, Órfãs (offmeta). Meta Local está na Personalizada."
               backLabel="Voltar para a lista"
               onVersion={openDeck}
               onBack={backToLists}
@@ -751,7 +751,7 @@ export function MonarcaApp({
               currentSet={currentSet}
               ownedById={ownedById}
               view={openListId ? "deck" : "index"}
-              hint="Cinco papéis depois das compras: Swiss, pacote, Ir 2º, Extra, Ir 1º. Faltar carta não muda a nota."
+              hint="Futuro: Swiss, pacote, Ir 2º, Extra, Ir 1º, Ema Extra (sem Domain). Faltar carta não muda a nota."
               backLabel="Voltar para o futuro"
               onVersion={openDeck}
               onBack={backToLists}

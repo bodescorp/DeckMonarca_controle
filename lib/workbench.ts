@@ -3,7 +3,7 @@ import { loadCustomLists } from "./custom-lists";
 import { getAiStatus } from "./ai";
 import { loadGuide, type GuideCard, type GuidePayload } from "./guide";
 import { countIds, overlapAgainstInventory } from "./meta";
-import { CLOSE_META_OVERLAP } from "./deck-lanes";
+import { loadLegacyDeck } from "./load-legacy-deck";
 import {
   BANLIST_EFFECTIVE,
   BANLIST_SOURCE,
@@ -43,7 +43,7 @@ export type MetaView = {
   sideKnown: boolean;
 };
 
-export type BuyLane = "alvo" | "campeonato" | "opcional" | "sair";
+export type BuyLane = "alvo" | "orfas" | "opcional" | "sair";
 
 export type BuyRow = {
   id: number;
@@ -62,7 +62,7 @@ export type BuyRow = {
 
 export type BuyPlan = {
   alvo: BuyRow[];
-  campeonato: BuyRow[];
+  orfas: BuyRow[];
   opcional: BuyRow[];
   sair: BuyRow[];
   alvoCopies: number;
@@ -117,6 +117,9 @@ export async function loadWorkbench(): Promise<WorkbenchPayload> {
 
   const owned = ownedMap(guide.inventory);
   const cardById = new Map(cards.map((card) => [card.id, card]));
+  const legacySort = new Map(
+    (loadLegacyDeck().shop ?? []).map((item) => [item.id, item.sort ?? item.priority * 10]),
+  );
 
   const enrich = (version: GuidePayload["versions"][number]): PlayableVersion => {
     const overlap = overlapAgainstInventory(versionNeed(version), owned);
@@ -147,6 +150,7 @@ export async function loadWorkbench(): Promise<WorkbenchPayload> {
     const want = banned ? 0 : Math.min(item.qty || item.need, cap);
     return {
       ...item,
+      sort: legacySort.get(item.id),
       banned,
       have: haveLive,
       haveLive,
@@ -309,6 +313,10 @@ function buildBuyPlan({
 
   for (const version of versions) {
     if (!version.legal || version.playable) continue;
+    // Offmeta / Extra não entram no Pacote Swiss (faixas Órfãs e Sem Domain).
+    if ((version.extra?.length ?? 0) > 0) continue;
+    const laneHint = `${version.tag || ""} ${version.title} ${version.subtitle || ""}`;
+    if (/offmeta|órfã|orfã|orfas/i.test(laneHint)) continue;
     for (const item of version.missing) {
       const card = cardById.get(item.id);
       const acquire = copiesToAcquire(item.have + item.need, item.have, card?.banTcg);
@@ -320,27 +328,12 @@ function buildBuyPlan({
     }
   }
 
-  const close = meta.filter(
-    (deck) => deck.legal && deck.domainLine && deck.extraCount === 0 && deck.overlapPct >= CLOSE_META_OVERLAP,
+  // Meta/campeonato não gera compra automática (ruído Mobius×3 etc.). Referência só na aba Meta.
+  void meta;
+  const sideUnknown: string[] = [];
+  const shopGroup = new Map(
+    (loadLegacyDeck().shop ?? []).map((item) => [item.id, item.group ?? ""]),
   );
-  const sideUnknown = close.filter((deck) => !deck.sideKnown).map((deck) => deck.tournamentName || deck.name);
-  const champNeed = new Map<number, { needLive: number; sources: Set<string> }>();
-
-  for (const deck of close) {
-    for (const [rawId, qty] of Object.entries(deck.listNeed)) {
-      const id = Number(rawId);
-      const have = owned[id] || 0;
-      const card = cardById.get(id);
-      const acquire = copiesToAcquire(Number(qty), have, card?.banTcg);
-      const already = alvoNeed.get(id)?.needLive || 0;
-      const extra = Math.max(0, acquire - already);
-      if (!extra) continue;
-      const prev = champNeed.get(id);
-      const sources = prev?.sources ?? new Set<string>();
-      sources.add(deck.tournamentName || deck.name);
-      champNeed.set(id, { needLive: Math.max(prev?.needLive || 0, extra), sources });
-    }
-  }
 
   const row = (id: number, needLive: number, sources: Iterable<string>, why: string): BuyRow => {
     const card = cardById.get(id);
@@ -362,45 +355,56 @@ function buildBuyPlan({
   };
 
   const byNeed = (a: BuyRow, b: BuyRow) => b.needLive - a.needLive || a.namePt.localeCompare(b.namePt, "pt-BR");
+  const shopSort = (id: number) => {
+    const item = shopById.get(id) as { sort?: number; priority?: number } | undefined;
+    return item?.sort ?? (item?.priority === 1 ? 50 : 99);
+  };
 
   const alvo = [...alvoNeed.entries()]
-    .map(([id, item]) =>
-      row(
-        id,
-        item.needLive,
-        item.sources,
-        `Falta para ${[...item.sources].join(", ")}. Sem essas cópias a lista não fica completa.`,
-      ),
-    )
-    .sort(byNeed);
-
-  const campeonato = [...champNeed.entries()]
     .map(([id, item]) => {
-      const alvoCopies = alvoNeed.get(id)?.needLive || 0;
-      const why = alvoCopies
-        ? `Campeonato legal próximo pede mais ${item.needLive} além das ${alvoCopies} da próxima lista. Não libera a próxima lista.`
-        : `Aparece em lista legal próxima de Domain: ${[...item.sources].join(", ")}. Não entra na próxima lista.`;
+      const shopItem = shopById.get(id);
+      const why = shopItem?.why
+        ? `${shopItem.why} Falta para ${[...item.sources].join(", ")}.`
+        : `Falta para ${[...item.sources].join(", ")}. Sem essas cópias a lista não fica completa.`;
       return row(id, item.needLive, item.sources, why);
     })
-    .sort(byNeed);
+    .sort((a, b) => shopSort(a.id) - shopSort(b.id) || byNeed(a, b));
 
-  const claimed = new Set([...alvoNeed.keys(), ...champNeed.keys()]);
-  const fromShop = (item: (typeof shop)[number]): BuyRow =>
-    row(item.id, item.needLive, [item.priority === 3 ? "Sair do Domain" : "Catálogo"], item.why);
+  const claimed = new Set(alvoNeed.keys());
+  const fromShop = (item: (typeof shop)[number], source: string): BuyRow =>
+    row(item.id, item.needLive, [source], item.why);
+
+  const orfas = shop
+    .filter(
+      (item) =>
+        !item.banned &&
+        item.needLive > 0 &&
+        shopGroup.get(item.id) === "orfas" &&
+        !claimed.has(item.id),
+    )
+    .map((item) => fromShop(item, "Órfãs / offmeta"))
+    .sort((a, b) => shopSort(a.id) - shopSort(b.id) || byNeed(a, b));
 
   const opcional = shop
-    .filter((item) => !item.banned && item.needLive > 0 && item.priority <= 2 && !claimed.has(item.id))
-    .map(fromShop)
-    .sort(byNeed);
+    .filter(
+      (item) =>
+        !item.banned &&
+        item.needLive > 0 &&
+        item.priority <= 2 &&
+        shopGroup.get(item.id) !== "orfas" &&
+        !claimed.has(item.id),
+    )
+    .map((item) => fromShop(item, "Catálogo"))
+    .sort((a, b) => shopSort(a.id) - shopSort(b.id) || byNeed(a, b));
 
   const sair = shop
     .filter((item) => !item.banned && item.needLive > 0 && item.priority === 3)
-    .map(fromShop)
-    .sort(byNeed);
+    .map((item) => fromShop(item, "Sem Domain / Extra"))
+    .sort((a, b) => shopSort(a.id) - shopSort(b.id) || byNeed(a, b));
 
   return {
     alvo,
-    campeonato,
+    orfas,
     opcional,
     sair,
     alvoCopies: alvo.reduce((total, item) => total + item.needLive, 0),
