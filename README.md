@@ -2,7 +2,7 @@
 
 Sistema para montar Monarca competitivo com as cartas que você tem: coleção, variações locais, compras, listas de campeonato e contexto para IA.
 
-Linha ativa: Ema Handtrap (Síntese). Em Listas: Síntese, Meta Local (Exosister/Striker), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada.
+Linha ativa: Ema Handtrap (Síntese). Em Listas: Síntese, Gemini, Zaborg HT, Lock, Break. Meta Local e demais arquivos na Personalizada.
 
 ## O que o app faz
 
@@ -12,7 +12,7 @@ Linha ativa: Ema Handtrap (Síntese). Em Listas: Síntese, Meta Local (Exosister
 - Personalizada: suas listas e arquivos (Duel Evolution, Motor, Claude, ChatGPT, Domain, Hate Extra). Crie a partir de uma lista pronta, edite main e side.
 - Cada lista mantém os planos de side Ir 1º / Ir 2º.
 - Coleção editável
-- Compras recalculadas pelo inventário: primeiro o que falta para as variações futuras, depois o campeonato legal próximo
+- Compras: pacote Advanced global (Fuwalos → Nibiru → Sphere → Evenly), depois opcionais (Ghost Ogre, Solemn, LS…). Sem faixa Mobius/Kuraz nem tech só de store.
 - Meta: listas públicas TCG da YGOPRODeck, com overlap contra a coleção e checagem da F/L TCG atual. Só recomenda carta legal; Forbidden não aparece como falta.
 - Estudo: combos, guia e Markdown de contexto
 - Assistente: pronto para Groq ou OpenRouter; sem chave, só o contexto

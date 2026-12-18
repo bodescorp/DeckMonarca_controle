@@ -4,7 +4,7 @@ Use este arquivo como contexto para qualquer modelo de IA.
 O jogador quer montar um deck competitivo com as cartas que já tem, comparar variações e decidir compras.
 
 Linha ativa (Swiss / consenso): Ema Handtrap. Ranking bruto vs meta pode apontar outra lista (#1 atual: Ema Hybrid Gemini; score 77). Extra 0 para Domain of the True Monarchs.
-Domain Extra 0. Listas: Síntese (Swiss misto / mais competitiva), Meta Local (ajuste campeonato local 8 decks), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada. Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru.
+Domain Extra 0 Swiss: Síntese. Órfãs = offmeta coleção. Sem Domain = Photon/Thrust + mill Zaborg + Links. Compras: Swiss → opcional → órfãs → sem Domain.
 
 ## Regras do formato desta coleção
 
@@ -60,7 +60,7 @@ Domain Extra 0. Listas: Síntese (Swiss misto / mais competitiva), Meta Local (a
 - 1× Perfeição Monárquica (Monarchic Perfection)
 - 1× Raiza, a Mega Monarca (Raiza the Mega Monarch)
 - 1× Reforço do Exército (Reinforcement of the Army)
-- 3× Retorno dos Monarcas (Return of the Monarchs)
+- 2× Retorno dos Monarcas (Return of the Monarchs)
 - 1× Sacrifício de Cordas de Aço (Steel-Stringed Sacrifice)
 - 1× Seleglare, o Dragão Lunar Brilhante (Seleglare the Luminous Lunar Dragon)
 - 3× Tenacidade dos Monarcas (Tenacity of the Monarchs)
@@ -105,99 +105,115 @@ Domain Extra 0. Listas: Síntese (Swiss misto / mais competitiva), Meta Local (a
 
 ## Ranking das estratégias
 
-Listas owned: Síntese (Swiss geral), Meta Local (Exosister/Sky Striker: Cosmic/Zaborg no main), Gemini (Domain×3), Zaborg Handtrap, Lock e Break. Arquivos na Personalizada. A nota de motor não decide o #1. Ir 1º e Ir 2º são planos de side, não listas separadas.
+Listas owned: Síntese (Swiss), Gemini (Domain×3), Zaborg Handtrap, Lock e Break. Meta Local e clones estão na Personalizada. A nota de motor não decide o #1. Ir 1º e Ir 2º são planos de side, não listas separadas.
 
 - #1 Ema Hybrid Gemini: meta 77 · motor 64 · coleção completa · handtraps para o Swiss contra Extra. fecho Domain forte.
 - #2 Ema Handtrap: meta 75 · motor 60 · coleção completa · handtraps para o Swiss contra Extra. Domain no main.
-- #3 Ema Meta Local: meta 74 · motor 60 · coleção completa · handtraps para o Swiss contra Extra. Domain no main.
-- #4 Ema Zaborg Handtrap: meta 69 · motor 63 · coleção completa · handtraps para o Swiss contra Extra. Domain no main. Zaborg contra Extra no campo.
-- #5 Ema Lock: meta 66 · motor 81 · coleção completa · interação parcial no Game 1. fecho Domain forte.
-- #6 Ema Break: meta 61 · motor 66 · coleção completa · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º.
+- #3 Ema Zaborg Handtrap: meta 69 · motor 63 · coleção completa · handtraps para o Swiss contra Extra. Domain no main. Zaborg contra Extra no campo.
+- #4 Ema Lock: meta 66 · motor 81 · coleção completa · interação parcial no Game 1. fecho Domain forte.
+- #5 Ema Break: meta 61 · motor 66 · coleção completa · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º.
+- #6 Ema Órfãs: meta 54 · motor 71 · coleção completa · interação parcial no Game 1. Domain no main.
 
 ## Cartas principais (levar no case)
 
-Pool físico para montar qualquer lista meta owned (6 versões): 63 cópias / 29 nomes. União do máximo main+side de cada versão — não é uma lista registrada de 40/15.
+Pool físico para montar qualquer lista meta owned (6 versões): 77 cópias / 41 nomes. União do máximo main+side de cada versão — não é uma lista registrada de 40/15.
 
-- 3× A Revolta dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× A Tempestade dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Card de Magia "Troca de Almas" (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Demiurgo Ema (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Domínio dos Verdadeiros Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Eidos, o Monarca do Submundo (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Flor de Cinzas & Primavera Alegre (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Impermanência Infinita (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Panteísmo dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Tenacidade dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Tessera, a Escudeira Primordial (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Véu de Efeitos (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Demônio da Vaidade (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Edea, a Escudeira Celestial (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Ehther, o Monarca Celestial (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Eidos, o Escudeiro do Submundo (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Erebus, o Monarca do Submundo (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Escalada dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Gotícula Proibida (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 2× Zaborg, o Mega Monarca (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 1× A Erupção dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 1× Demônio da Sua Majestade (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 1× Droll & Pássaro Tranca (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 1× Não Mais o Senhor das Trevas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 1× O Monarca Primordial (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
-- 3× Ciclone Cósmico (flex) · Ema Meta Local, Ema Handtrap, Ema Hybrid Gemini
+- 3× A Revolta dos Monarcas (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Card de Magia "Troca de Almas" (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Demiurgo Ema (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Domínio dos Verdadeiros Monarcas (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Eidos, o Monarca do Submundo (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Florescer de Cinzas & Primavera Feliz (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Impermanência Infinita (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× O Monarca Avança (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Panteísmo dos Monarcas (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Tenacidade dos Monarcas (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Tessera, a Escudeira Primordial (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Demônio da Vaidade (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Edea, o Escudeiro Celestial (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Ehther, o Monarca Celestial (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Erebus, o Monarca do Submundo (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Escalada dos Monarcas (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Gota Proibida (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 2× Zaborg, o Mega Monarca (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 1× A Erupção dos Monarcas (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 1× Demônio da Sua Majestade (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 1× Droll & Pássaro Fechadura (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 1× O Monarca Primordial (núcleo) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Ciclone Cósmico (flex) · Ema Handtrap, Ema Hybrid Gemini, Ema Órfãs
+- 3× Véu de Efeitos (flex) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini
+- 2× Eidos, o Escudeiro do Submundo (flex) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini
+- 2× Mithra, o Vassalo do Trovão (flex) · Ema Órfãs
+- 2× Retorno dos Monarcas (flex) · Ema Órfãs
+- 1× Caius, o Mega Monarca (flex) · Ema Órfãs
+- 1× Caius, o Monarca das Sombras (flex) · Ema Órfãs
+- 1× Explosão Álgida dos Monarcas (flex) · Ema Órfãs
+- 1× Kuraz, o Monarca da Luz (flex) · Ema Órfãs
+- 1× Landrobe, o Vassalo da Rocha (flex) · Ema Órfãs
 - 1× Marcha dos Monarcas (flex) · Ema Lock
-- 1× O Plano Principal dos Monarcas (flex) · Ema Lock, Ema Break
-- 1× Seleglare, o Dragão Lunar Brilhante (flex) · Ema Lock, Ema Break, Ema Zaborg Handtrap
+- 1× Não Mais o Senhor das Trevas (flex) · Ema Zaborg Handtrap, Ema Lock, Ema Break, Ema Handtrap, Ema Hybrid Gemini
+- 1× O Plano Principal dos Monarcas (flex) · Ema Lock, Ema Break, Ema Órfãs
+- 1× O Primeiro Monarca (flex) · Ema Órfãs
+- 1× Perfeição Monárquica (flex) · Ema Órfãs
+- 1× Raiza, a Mega Monarca (flex) · Ema Órfãs
+- 1× Sacrifício de Cordas de Aço (flex) · Ema Órfãs
+- 1× Seleglare, o Dragão Lunar Brilhante (flex) · Ema Zaborg Handtrap, Ema Lock, Ema Break
+- 1× Zaborg o Trovão Monarca (flex) · Ema Órfãs
 
 ## Variações futuras
 
-Futuro tem cinco papéis com o pacote novo (Fuwalos, Esfera, Confronto Justo, Nibiru): Swiss (Handtrap), pacote no main (Alvo), Ir 2º (Break), Extra/backrow (Extra), Ir 1º (Lock). A nota vs meta já assume a lista montada; faltar cópia só diz que ainda não dá para jogar. Domain futuro e Duel Evolution futuro saíram: repetiam o pacote ou eram motor puro fraco no meta atual.
-Personalizada guarda listas do jogador e arquivos fora do Swiss (Duel Evolution, Ema Motor, Claude, ChatGPT, Domain, Hate Extra). Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.
+Futuro: Swiss (Handtrap), pacote no main (Alvo), Ir 2º (Break), Extra/backrow (Hate), Ir 1º (Lock), Ema Extra (sem Domain: Photon/Thrust + mill Zaborg + Links). A nota vs meta já assume a lista montada; faltar cópia só diz que ainda não dá para jogar.
+Listas inclui Ema Órfãs (offmeta da coleção). Personalizada guarda listas do jogador e arquivos fora do Swiss (Duel Evolution, Motor, Claude, ChatGPT, Domain, Hate Extra, Meta Local). Editar uma lista pessoal não muda a coleção, o ranking de Listas nem o plano de Compras.
 
 - #1 Ema Handtrap futuro: meta 87 · motor 58 · faltam 7 cópias · handtraps para o Swiss contra Extra. Domain no main. quebra de board para Ir 2º.
 - #2 Ema Alvo: meta 79 · motor 64 · faltam 7 cópias · handtraps para o Swiss contra Extra. quebra de board para Ir 2º.
 - #3 Ema Break futuro: meta 71 · motor 61 · faltam 7 cópias · pouca interação no Game 1. Domain no main. quebra de board para Ir 2º.
 - #4 Ema Extra futuro: meta 70 · motor 64 · faltam 6 cópias · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º. Zaborg contra Extra no campo.
 - #5 Ema Lock futuro: meta 66 · motor 81 · faltam 7 cópias · interação parcial no Game 1. fecho Domain forte.
+- #6 Ema Extra (sem Domain): meta 49 · motor 57 · faltam 20 cópias · handtraps para o Swiss contra Extra.
 
 ## Compras
 
-### Variações futuras
-- 2× Confronto Justo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
-- 2× Mulcharmy Fuwalos: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
-- 2× O Dragão Alado de Rá - Modo Esfera: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
-- 1× Nibiru, o Ser Primitivo: Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro. Sem essas cópias a lista não fica completa.
+### Pacote Swiss (ordem global)
+- 2× Mulcharmy Fuwalos: Pacote global #1. Compre ×2 primeiro (3º só depois do pacote). Handtrap vs Extra que estende. Não troque o pacote por Ghost Ogre. Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro.
+- 1× Nibiru, o Ser Primitivo: Pacote global #2. Você tem ×1; feche ×2. Corta extensão Extra. Mantenha 2, não 1. Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro.
+- 2× O Dragão Alado de Rá - Modo Esfera: Pacote global #3. Limpa board Ir 2º vs Extra. Compre ×2 no pacote. Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro.
+- 2× Confronto Justo: Pacote global #4. Ir 2º vs board/backrow. Compre ×2 no pacote. Falta para Ema Alvo, Ema Lock futuro, Ema Break futuro, Ema Handtrap futuro, Ema Extra futuro.
 
-### Campeonato legal próximo
-- 3× Mobius, o Mega Monarca: Aparece em lista legal próxima de Domain: Monarch (October 2026). Não entra na próxima lista.
-- 2× Caius, o Mega Monarca: Aparece em lista legal próxima de Domain: Monarch (October 2026). Não entra na próxima lista.
-- 2× Censura Solene: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
-- 2× Kuraz, o Monarca da Luz: Aparece em lista legal próxima de Domain: Domain Monarch 2016. Não entra na próxima lista.
-- 2× Landrobe, o Vassalo da Rocha: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
-- 1× Aviso Solene: Aparece em lista legal próxima de Domain: Domain Monarch 2016. Não entra na próxima lista.
-- 1× Confronto Justo: Campeonato legal próximo pede mais 1 além das 2 da próxima lista. Não libera a próxima lista.
-- 1× Eidos, o Escudeiro do Submundo: Aparece em lista legal próxima de Domain: Domain Monarch 2016. Não entra na próxima lista.
-- 1× Espanador de Penas da Harpia: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
-- 1× Espólios do Enterro Tolo: Aparece em lista legal próxima de Domain: Monarch (October 2026). Não entra na próxima lista.
-- 1× Fascinação das Trevas: Aparece em lista legal próxima de Domain: Domain Monarch 2016. Não entra na próxima lista.
-- 1× Grandmarg, o Monarca da Rocha: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
-- 1× Julgamento Solene: Aparece em lista legal próxima de Domain: Monarch. Não entra na próxima lista.
-- 1× Thestalos, o Mega Monarca: Aparece em lista legal próxima de Domain: Domain Monarch 2016, Monarch. Não entra na próxima lista.
+### Opcional (depois do pacote)
+- 2× Ogro Fantasma & Coelho da Neve: Depois do pacote. Anti-Angelechy / contínuos / backrow. Não compre Typhoon: MST×3 owned.
+- 1× Julgamento Solene: Limited 1. Depois do pacote. Protege Domain/Vanity/Majesty Ir 1º. Escalada/Imperm já ajudam.
+- 1× Tempestade de Relâmpagos: Depois do pacote. Wipe Ir 2º (ATK ou S/T). Cosmic×3 + MST×3 já cobrem; compre se quiser o wipe barato.
+- 2× Mulcharmy Purulia: Só se o meta Special Summon muito da mão. Compre Fuwalos do pacote primeiro.
+- 1× Transformação Campal: Luxo anti-brick: busca Domain. Tenacidade×3 + Eidos já acham Domain — baixa urgência.
+- 1× Ataque dos Monarcas: Protege Tribute / muda Atributo. Baixa urgência com Imperm/Veiler/Droplet owned.
+- 1× Astrazma Urania: 2400/1000 com negate. Seleglare já cobre o slot 2400 — compre só se quiser o efeito extra (×1 basta).
 
-### Opcional
-- 2× Astrazma Urania: 2400/1000 com negate. Ema Alvo não usa. Seleglare já cobre o slot. Compre só se quiser o efeito extra.
-- 2× Mulcharmy Purulia: Só se o meta Special Summon muito da mão. Compre Fuwalos primeiro.
-- 2× Ogro Fantasma & Coelho da Neve: Depois do pacote de 8. Anti-Angelechy/backrow contínuo. Não compre Typhoon: a coleção já tem MST×3.
-- 1× Ataque dos Monarcas: Protege Tribute / muda Atributo. Baixa urgência com Imperm/Veiler/Droplet.
-- 1× Tempestade de Relâmpagos: Limpa ATK ou S/T. Você já tem Cosmic×2 + MST×2 + Frost — compre só se quiser wipe barato Ir 2º.
-- 1× Transformação Campal: Busca Domain. Tenacidade×3 + Eidos já acham Domain — luxo anti-brick.
+### Órfãs / offmeta (não é Swiss)
+- 1× Retorno dos Monarcas: Órfã offmeta: você tem ×2; ×3 estabiliza buscas pós-Tribute na linha clássica/Motor. Não entra na Síntese.
+- 1× Thestalos, o Mega Monarca: Órfã offmeta: hand rip. Só para linha Mega/clássica — Síntese já tem Zaborg Mega×2.
+- 1× Mobius, o Mega Monarca: Órfã offmeta: ×1 para backrow. Não compre ×3 (ruído de lista online).
 
-### Só se sair do Domain
-- 2× Imperador Fóton: Linha Extra/Ema — não use com Domain Extra 0.
-- 1× Acessocodificar Transmissor: Extra — só se abandonar Domain Extra 0.
-- 1× Arsenal Divino AA-ZEUS - Trovão dos Céus: Extra — só se abandonar Domain Extra 0.
-- 1× I:P Mascarena: Extra — só se abandonar Domain Extra 0.
-- 1× S:P Little Knight: Extra — só se abandonar Domain Extra 0.
-Side fora do cache: Domain Monarch 2016.
+### Sem Domain / Extra
+- 2× Imperador Fóton: Sem Domain #1: extender Lv8. Ema manda pro GY → corpo + Normal Summon LIGHT. Sem isso a linha Extra não sobe.
+- 2× Triple Tactics Thrust: Sem Domain #2: Ir 2º. Busca Droplet/Cosmic/DRNM (você já tem). Talent está Forbidden — Thrust é o substituto legal.
+- 1× Garura, Asas da Vida Ressonante: Sem Domain #3: alvo de mill do Zaborg Mega (você tem ×2). Draw 1 ao ir pro GY. Melhor ROI do Extra.
+- 1× Entidade Anciã N'tss: Sem Domain #4: mill Zaborg Mega → destroy 1. Pacote mill clássico.
+- 1× Máquina Fóssil Vagão Caveira: Sem Domain #5: mill Zaborg → destroy Spell/Trap. Fecha o trio mill.
+- 1× Pégaso do Vento @Ignister: Sem Domain #6: mill Zaborg → bounce Spell/Trap. Flex no Extra mill.
+- 1× Anima Renunciado: Sem Domain #7: Link-1 barato para virar Photon/corpo em Accesscode path.
+- 1× I:P Mascarena: Sem Domain #8: Link de turn end → S:P / Accesscode no turno do oponente.
+- 1× S:P Little Knight: Sem Domain #9: banish/interrupt. Core do Extra moderno.
+- 1× Acessocodificar Transmissor: Sem Domain #10: OTK Link. Só depois do mill + I:P/S:P.
+- 1× Arsenal Divino AA-ZEUS - Trovão dos Céus: Sem Domain #11: board wipe XYZ (Photon + Monarca Lv8).
+- 1× Deusa do Submundo do Mundo Fechado: Sem Domain #12: out a boss com material do oponente. Cara — depois do core.
+- 1× Cavaleira do Pesadelo Fênix: Sem Domain #13: MST em Link. Barato no Extra.
+- 1× Cavaleiro do Pesadelo Unicórnio: Sem Domain #14: bounce em Link. Par do Phoenix.
+- 1× Selo Hierático das Esferas Celestes: Sem Domain #15: Link-2 dragão (Seleglare owned) → tribute do oponente.
+- 1× Linkuriboh: Sem Domain #16: Link-1 Limited. Ponte barata; compre por último no Extra.
+- 1× Pote da Prosperidade: Sem Domain #17: Limited 1. Consistência sem Domain. Cara — só se comprometer com Extra.
+- 1× Controlador de Inimigos: Sem Domain #18: tribute barato do oponente. Tech Ir 2º; não é core.
+
 
 ## Referências de campeonato
 
