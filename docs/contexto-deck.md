@@ -4,7 +4,7 @@ Use este arquivo como contexto para qualquer modelo de IA.
 O jogador quer montar um deck competitivo com as cartas que já tem, comparar variações e decidir compras.
 
 Linha ativa (Swiss / consenso): Ema Handtrap. Ranking bruto vs meta pode apontar outra lista (#1 atual: Ema Hybrid Gemini; score 77). Extra 0 para Domain of the True Monarchs.
-Domain Extra 0. Listas: Síntese (geral), Meta Local (Exosister/Striker), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada. Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru.
+Domain Extra 0. Listas: Síntese (Swiss misto / mais competitiva), Meta Local (ajuste campeonato local 8 decks), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada. Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru.
 
 ## Regras do formato desta coleção
 
@@ -108,14 +108,14 @@ Listas owned: Síntese (Swiss geral), Meta Local (Exosister/Sky Striker: Cosmic/
 
 - #1 Ema Hybrid Gemini: meta 77 · motor 64 · coleção completa · handtraps para o Swiss contra Extra. fecho Domain forte.
 - #2 Ema Handtrap: meta 75 · motor 60 · coleção completa · handtraps para o Swiss contra Extra. Domain no main.
-- #3 Ema Meta Local: meta 73 · motor 60 · coleção completa · handtraps para o Swiss contra Extra. Domain no main.
+- #3 Ema Meta Local: meta 74 · motor 60 · coleção completa · handtraps para o Swiss contra Extra. Domain no main.
 - #4 Ema Zaborg Handtrap: meta 69 · motor 63 · coleção completa · handtraps para o Swiss contra Extra. Domain no main. Zaborg contra Extra no campo.
 - #5 Ema Lock: meta 66 · motor 81 · coleção completa · interação parcial no Game 1. fecho Domain forte.
 - #6 Ema Break: meta 61 · motor 66 · coleção completa · interação parcial no Game 1. Domain no main. alguma pressão Ir 2º.
 
 ## Cartas principais (levar no case)
 
-Pool físico para montar qualquer lista meta owned (6 versões): 64 cópias / 30 nomes. União do máximo main+side de cada versão — não é uma lista registrada de 40/15.
+Pool físico para montar qualquer lista meta owned (6 versões): 63 cópias / 29 nomes. União do máximo main+side de cada versão — não é uma lista registrada de 40/15.
 
 - 3× A Revolta dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
 - 3× A Tempestade dos Monarcas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
@@ -143,7 +143,6 @@ Pool físico para montar qualquer lista meta owned (6 versões): 64 cópias / 30
 - 1× Não Mais o Senhor das Trevas (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
 - 1× O Monarca Primordial (núcleo) · Ema Meta Local, Ema Lock, Ema Break, Ema Zaborg Handtrap, Ema Handtrap, Ema Hybrid Gemini
 - 3× Ciclone Cósmico (flex) · Ema Meta Local, Ema Handtrap, Ema Hybrid Gemini
-- 1× Landrobe, o Vassalo da Rocha (flex) · Ema Meta Local
 - 1× Marcha dos Monarcas (flex) · Ema Lock
 - 1× O Plano Principal dos Monarcas (flex) · Ema Lock, Ema Break
 - 1× Seleglare, o Dragão Lunar Brilhante (flex) · Ema Lock, Ema Break, Ema Zaborg Handtrap
@@ -206,8 +205,8 @@ Side fora do cache: Domain Monarch 2016.
 - Domain Monarch 2016 · sem colocação · jogador n/d · overlap 85% · legal na F/L atual · https://ygoprodeck.com/deck/domain-monarch-2016-739937
 - Domain of the Kashtira · sem colocação · jogador n/d · overlap 63% · legal na F/L atual · https://ygoprodeck.com/deck/domain-of-the-kashtira-616367
 - Monarch · sem colocação · jogador n/d · overlap 98% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-622587
-- Monarch win regional · sem colocação · jogador n/d · overlap 95% · ilegal agora: Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-win-regional-659212
 - Monarch · sem colocação · jogador n/d · overlap 95% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-681368
+- Monarch win regional · sem colocação · jogador n/d · overlap 95% · ilegal agora: Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/monarch-win-regional-659212
 - Rochester WCQ Regional · Winner · Chandler Scott · overlap 93% · ilegal agora: Chamado da Cova, Droll & Pássaro Fechadura · https://ygoprodeck.com/deck/domain-monarch-659214
 - Monarch Peeps · sem colocação · jogador n/d · overlap 93% · ilegal agora: Chamado da Cova, Talento da Tática Tripla, Julgamento Solene · https://ygoprodeck.com/deck/monarch-peeps-628354
 - Mega monarch cometitive · sem colocação · jogador n/d · overlap 91% · ilegal agora: Limitar Invocação, Só Pode Haver Um · https://ygoprodeck.com/deck/mega-monarch-cometitive-708901

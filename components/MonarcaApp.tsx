@@ -695,7 +695,7 @@ export function MonarcaApp({
               currentSet={currentSet}
               ownedById={ownedById}
               view={openListId ? "deck" : "index"}
-              hint="Listas: Síntese (geral), Meta Local (Exosister/Striker), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada."
+              hint="Listas: Síntese (Swiss misto — mais competitiva), Meta Local (ajuste do campeonato 8 decks), Gemini, Zaborg HT, Lock, Break."
               backLabel="Voltar para a lista"
               onVersion={openDeck}
               onBack={backToLists}
