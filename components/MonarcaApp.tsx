@@ -5,13 +5,25 @@ import { banLabel, legalityIssues, maxCopies } from "@/lib/banlist";
 import { cardKind, cardSearchScore } from "@/lib/card-search";
 import type { GuideCard } from "@/lib/guide";
 import { bestPlayableId, rankLists, type RankedList } from "@/lib/list-rank";
+import type { CarryPool, CarryPoolCard } from "@/lib/carry-pool";
 import type { BuyPlan, BuyRow, MetaView, PlayableVersion, WorkbenchPayload } from "@/lib/workbench";
 
-type Panel = "listas" | "futuro" | "personalizada" | "colecao" | "compras" | "meta" | "estudo" | "assistente";
+type Panel =
+  | "listas"
+  | "principais"
+  | "futuro"
+  | "personalizada"
+  | "colecao"
+  | "compras"
+  | "meta"
+  | "estudo"
+  | "assistente";
 type PlanId = "g1" | "first" | "second";
+type CarryFilter = "all" | "core" | "flex" | "short";
 
 const PANELS: Array<{ id: Panel; label: string }> = [
   { id: "listas", label: "Listas" },
+  { id: "principais", label: "Cartas principais" },
   { id: "futuro", label: "Futuro" },
   { id: "personalizada", label: "Personalizada" },
   { id: "colecao", label: "Coleção" },
@@ -70,16 +82,17 @@ function sumQty(cards: Array<{ qty?: number }>) {
 }
 
 function listStatus(version: PlayableVersion, ranked?: RankedList) {
-  const place = ranked ? `#${ranked.rank} · ${ranked.score}` : "";
+  const place = ranked ? `#${ranked.rank} · meta ${ranked.score} · motor ${ranked.motorScore}` : "";
   if (!version.legal) return place ? `${place} · ilegal` : "ilegal na banlist";
   if (!version.playable) return place ? `${place} · faltam ${version.missingCopies}` : `faltam ${version.missingCopies}`;
   return place ? `${place} · completa` : "completa";
 }
 
 function rankLine(version: PlayableVersion, ranked: RankedList) {
-  if (!version.legal) return `${ranked.score} · ilegal`;
-  if (!version.playable) return `${ranked.score} · faltam ${version.missingCopies}`;
-  return `${ranked.score} · completa`;
+  const scores = `meta ${ranked.score} · motor ${ranked.motorScore}`;
+  if (!version.legal) return `${scores} · ilegal`;
+  if (!version.playable) return `${scores} · faltam ${version.missingCopies}`;
+  return `${scores} · completa`;
 }
 
 function planMap(list?: Array<{ name: string; qty: number }>) {
@@ -99,7 +112,13 @@ export function MonarcaApp({
 }) {
   const [workbench, setWorkbench] = useState<WorkbenchPayload>(data);
   const initialRank = rankLists(workbench.versions);
-  const initialId = bestPlayableId(workbench.versions, initialRank) || workbench.versions[0]?.id;
+  const recommendedPlayable = workbench.versions.find(
+    (version) => version.id === workbench.recommended && version.playable,
+  );
+  const initialId =
+    recommendedPlayable?.id ||
+    bestPlayableId(workbench.versions, initialRank) ||
+    workbench.versions[0]?.id;
   const customSource = workbench.customLists || [];
   const openedVersion =
     workbench.versions.find((version) => version.id === initialLista) ||
@@ -676,7 +695,7 @@ export function MonarcaApp({
               currentSet={currentSet}
               ownedById={ownedById}
               view={openListId ? "deck" : "index"}
-              hint="Estratégias deste deck que a coleção já monta."
+              hint="Listas: Síntese (Swiss), Gemini (Domain×3), Zaborg HT, Lock, Break. Claude/ChatGPT/Domain/Hate Extra na Personalizada."
               backLabel="Voltar para a lista"
               onVersion={openDeck}
               onBack={backToLists}
@@ -732,7 +751,7 @@ export function MonarcaApp({
               currentSet={currentSet}
               ownedById={ownedById}
               view={openListId ? "deck" : "index"}
-              hint="Variações futuras deste deck com as cartas novas."
+              hint="Cinco papéis depois das compras: Swiss, pacote, Ir 2º, Extra, Ir 1º. Faltar carta não muda a nota."
               backLabel="Voltar para o futuro"
               onVersion={openDeck}
               onBack={backToLists}
@@ -740,6 +759,10 @@ export function MonarcaApp({
               onOpen={openDeckCard}
               onGo={go}
             />
+          ) : null}
+
+          {panel === "principais" ? (
+            <CarryPoolPanel pool={workbench.carryPool} onOpen={openCard} />
           ) : null}
 
           {panel === "colecao" ? (
@@ -885,6 +908,117 @@ function compareCollection(
   return a.namePt.localeCompare(b.namePt, "pt-BR");
 }
 type CollectionKind = "all" | "monster" | "spell" | "trap";
+
+function CarryPoolPanel({
+  pool,
+  onOpen,
+}: {
+  pool: CarryPool;
+  onOpen: (card: ModalCard, extra?: string) => void;
+}) {
+  const [filter, setFilter] = useState<CarryFilter>("all");
+  const filters: Array<[CarryFilter, string]> = [
+    ["all", "Todas"],
+    ["core", "Núcleo"],
+    ["flex", "Flex"],
+    ["short", "Faltam"],
+  ];
+  const visible = pool.cards.filter((card) => {
+    if (filter === "core") return card.inAll;
+    if (filter === "flex") return !card.inAll;
+    if (filter === "short") return card.short > 0;
+    return true;
+  });
+  const copies = visible.reduce((total, card) => total + card.need, 0);
+
+  return (
+    <section>
+      <p className="plan-hint">
+        Leve {pool.copies} cópias ({pool.names} nomes) para montar qualquer das {pool.versionCount} listas meta
+        owned: {pool.versionTitles.join(", ")}. É o case do campeonato — não uma lista registrada de 40/15.
+        {pool.shortCopies ? ` Faltam ${pool.shortCopies} cópias na coleção.` : " Coleção cobre o pool."}
+      </p>
+      <div className="submenu-bar" role="tablist" aria-label="Filtro do pool">
+        {filters.map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            role="tab"
+            aria-selected={filter === id}
+            className={`pill ${filter === id ? "active" : ""}`}
+            onClick={() => setFilter(id)}
+          >
+            {label}
+            <small>
+              {id === "all"
+                ? pool.names
+                : id === "core"
+                  ? pool.cards.filter((card) => card.inAll).length
+                  : id === "flex"
+                    ? pool.cards.filter((card) => !card.inAll).length
+                    : pool.cards.filter((card) => card.short > 0).length}
+            </small>
+          </button>
+        ))}
+      </div>
+      <p className="plan-hint">
+        Mostrando {visible.length} nomes · {copies} cópias
+      </p>
+      {visible.length ? (
+        visible.map((card) => <CarryPoolRow key={card.id} card={card} onOpen={onOpen} />)
+      ) : (
+        <p className="empty-state">Nada neste filtro.</p>
+      )}
+    </section>
+  );
+}
+
+function CarryPoolRow({
+  card,
+  onOpen,
+}: {
+  card: CarryPoolCard;
+  onOpen: (card: ModalCard, extra?: string) => void;
+}) {
+  const tag = card.inAll ? "Núcleo" : "Flex";
+  return (
+    <article className="shop-item">
+      <button
+        type="button"
+        className={`card ${card.short ? "short" : "owned"}`}
+        onClick={() =>
+          onOpen(
+            {
+              id: card.id,
+              name: card.name,
+              namePt: card.namePt,
+              image: card.image,
+              type: card.type,
+              desc: "",
+              qty: card.need,
+              have: card.have,
+            },
+            `\n\nLevar ${card.need}× (${tag}). Você tem ${card.have}.${card.short ? ` Falta ${card.short}.` : ""} Versões: ${card.versions.join(", ")}.`,
+          )
+        }
+      >
+        <span className="qty">{card.need}</span>
+        <img src={card.image} alt={card.namePt} loading="lazy" width={108} height={157} />
+        <div className="card-name">{card.namePt}</div>
+      </button>
+      <div>
+        <span className={`prio ${card.inAll ? "" : "p2"}`}>{tag}</span>
+        <h3>{card.namePt}</h3>
+        <p className="why">{card.versions.join(" · ")}</p>
+        <p className="need">
+          Levar {card.need}× · você tem {card.have}
+          {card.coreQty > 0 ? ` · em todas: ${card.coreQty}×` : ""}
+          {card.short ? ` · falta ${card.short}` : ""}
+        </p>
+      </div>
+    </article>
+  );
+}
 
 function CollectionPanel({
   inventory,
@@ -1357,7 +1491,7 @@ function ListsPanel({
   if (view === "index") {
     return (
       <section className="lists-stage">
-        <aside className="rank-rail rank-index" aria-label="Ranking das estratégias">
+        <aside className="rank-rail rank-index" aria-label="Ranking vs meta Advanced">
           {ranked.length ? (
             <RankButtons versions={data.versions} ranked={ranked} hint={hint} onOpen={onVersion} />
           ) : (

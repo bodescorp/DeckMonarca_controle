@@ -12,6 +12,7 @@ import {
   legalityIssues,
   type LegalityIssue,
 } from "./banlist";
+import { buildCarryPool, type CarryPool } from "./carry-pool";
 
 export type PlayableVersion = GuidePayload["versions"][number] & {
   playable: boolean;
@@ -73,6 +74,7 @@ export type WorkbenchPayload = Omit<GuidePayload, "versions" | "shop"> & {
   customLists: PlayableVersion[];
   shop: Array<GuidePayload["shop"][number] & { haveLive: number; needLive: number }>;
   buyPlan: BuyPlan;
+  carryPool: CarryPool;
   meta: MetaView[];
   ai: ReturnType<typeof getAiStatus>;
   banlist: {
@@ -259,12 +261,15 @@ export async function loadWorkbench(): Promise<WorkbenchPayload> {
       a.missingCopies - b.missingCopies,
   );
 
+  const carryPool = buildCarryPool(versions, owned);
+
   return {
     ...guide,
     versions,
     customLists,
     shop,
     buyPlan,
+    carryPool,
     meta,
     ai: getAiStatus(),
     banlist: {
