@@ -1,6 +1,6 @@
 window.MONARCA_DECK = {
   "brand": "Monarca 2026",
-  "inventoryNote": "Domain Extra 0. Listas: Síntese (geral), Meta Local (Exosister/Striker), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada. Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru.",
+  "inventoryNote": "Domain Extra 0. Listas: Síntese (Swiss misto / mais competitiva), Meta Local (ajuste campeonato local 8 decks), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada. Futuro = pacote Fuwalos/Esfera/Confronto/Nibiru.",
   "shop": [
     {
       "name": "Evenly Matched",
@@ -1183,15 +1183,16 @@ window.MONARCA_DECK = {
       "id": "ema-local",
       "num": 2,
       "title": "Ema Meta Local",
-      "subtitle": "Exosister · Sky Striker",
+      "subtitle": "Campeonato local · 8 decks",
       "tag": "Meta · Local",
       "format": "TCG Advanced · Extra vazio",
-      "plan": "Meta local Exosister + Sky Striker. Cosmic×2 e Zaborg×1 no main para o Game 1. Véu sai do main; Landrobe×1 no side vs board de monstro. Não substitui a Síntese em meta aberto.",
+      "plan": "Recorte do campeonato local: Exosister, Enneacraft, Sky Striker, Doomz/Power Patron, Radiant Typhoon, Cyber Dragon, Floowandereeze, Jurrac. Cosmic×1 e Zaborg×1 no main (G1 vs Striker/Extra) sem brickar tanto vs Floo. A linha mais competitiva no Swiss misto continua sendo a Síntese — use esta se o store for bem Extra/spells.",
       "notes": [
-        "Alvo: Exosister e Sky Striker no Game 1.",
-        "Main vs Síntese: +Cosmic×2, +Zaborg×1; −Véu×2, −Tempestade×1.",
-        "Side: Cosmic×1, Zaborg×1, Landrobe×1, Véu×1, Tempestade×1 + SE/Droplet/Escalada/Vanity/Escudeiro/DRNM.",
-        "Ir 1º sobe Escalada/Vanity/Escudeiro. Ir 2º: SE/Droplet/DRNM; Cosmic vs Striker, Zaborg/Landrobe vs Exosister."
+        "Campo: Exosister, Enneacraft, Sky Striker, Doomz/Asmagama/Power Patron, Radiant Typhoon, Cyber Dragon, Floowandereeze, Jurrac.",
+        "Main vs Síntese: +Cosmic×1, +Zaborg×1; −Véu×1, −Tempestade×1. Sem Landrobe.",
+        "Striker/spells → Cosmic. Extra (Exo/Cyber/Jurrac/Patron) → Domain+Zaborg. Floo → Escalada/Vanity/Majesty, tire Cosmic/Zaborg mortos.",
+        "Ir 2º vs Cyber/OTK: SE/Droplet/DRNM. Pacote Sphere/Evenly/Nibiru ainda é o próximo salto.",
+        "Se o evento misturar os 8 de forma parecida, registre a Síntese."
       ],
       "main": [
         {
@@ -1355,6 +1356,22 @@ window.MONARCA_DECK = {
           "image": "images/94145021.jpg"
         },
         {
+          "qty": 1,
+          "name": "Effect Veiler",
+          "namePt": "Véu de Efeitos",
+          "id": 97268402,
+          "type": "Unknown",
+          "frameType": "effect",
+          "desc": "",
+          "atk": null,
+          "def": null,
+          "level": null,
+          "attribute": null,
+          "race": null,
+          "role": "flex",
+          "image": "images/97268402.jpg"
+        },
+        {
           "qty": 3,
           "name": "Infinite Impermanence",
           "namePt": "Impermanência Infinita",
@@ -1483,7 +1500,7 @@ window.MONARCA_DECK = {
           "image": "images/48716527.jpg"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "name": "Cosmic Cyclone",
           "namePt": "Ciclone Cósmico",
           "id": 8267140,
@@ -1629,7 +1646,7 @@ window.MONARCA_DECK = {
           "image": "images/47084486.jpg"
         },
         {
-          "qty": 1,
+          "qty": 2,
           "name": "Cosmic Cyclone",
           "namePt": "Ciclone Cósmico",
           "id": 8267140,
@@ -1675,28 +1692,19 @@ window.MONARCA_DECK = {
           "race": null,
           "role": "flex",
           "image": "images/79844764.jpg"
-        },
-        {
-          "name": "Landrobe the Rock Vassal",
-          "namePt": "Landrobe, o Vassalo da Rocha",
-          "id": 95993388,
-          "qty": 1,
-          "type": "Effect Monster",
-          "image": "images/95993388.jpg",
-          "role": "tech"
         }
       ],
       "extra": [],
       "sets": {
         "first": {
           "title": "Ir 1º",
-          "summary": "Sai Cosmic×2, Zaborg e 1 Ash. Entram Escalada×2, Vanity e Escudeiro.",
+          "summary": "Sai Cosmic, Zaborg e Ash×1. Entram Escalada×2 e Vanity. Vs Floo: priorize lock (Escalada/Vanity/Majesty); Cosmic/Zaborg fora.",
           "out": [
             {
               "name": "Cosmic Cyclone",
               "namePt": "Ciclone Cósmico",
               "id": 8267140,
-              "qty": 2
+              "qty": 1
             },
             {
               "name": "Zaborg the Mega Monarch",
@@ -1723,18 +1731,12 @@ window.MONARCA_DECK = {
               "namePt": "Demônio da Vaidade",
               "id": 47084486,
               "qty": 1
-            },
-            {
-              "name": "Eidos the Underworld Squire",
-              "namePt": "Eidos, o Escudeiro do Submundo",
-              "id": 59463312,
-              "qty": 1
             }
           ]
         },
         "second": {
           "title": "Ir 2º",
-          "summary": "Sai Domain×2, Erupção, Vanity, Majesty e Prime. Entram SE×3, Droplet×2 e DRNM. Striker: priorize Cosmic do side; Exosister: Zaborg/Landrobe.",
+          "summary": "Sai Domain×2, Erupção, Vanity, Majesty e Prime. Entram SE×3, Droplet×2 e DRNM. Striker: Cosmic do side; Extra: Zaborg; Floo Ir 2º: SE + HT, Domain ajuda pouco.",
           "out": [
             {
               "name": "Domain of the True Monarchs",
