@@ -27,6 +27,7 @@ export type LegacyShopItem = {
   need?: number;
   qty?: number;
   priority: number;
+  sort?: number;
   group?: string;
   why?: string;
   substitutes?: LegacyCard[];
