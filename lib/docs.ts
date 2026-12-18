@@ -50,7 +50,7 @@ export async function buildDocs() {
     recommended ? listBlock(`Side — ${recommended.title}`, recommended.side) : "",
     "## Ranking das estratégias",
     "",
-    "Listas tem cinco papéis owned: Síntese (Swiss), Gemini (Domain×3/Tenacity×3), Zaborg Handtrap, Lock e Break. Claude, ChatGPT, Domain base e Hate Extra foram para Personalizada (arquivo) — clones ou base morta. A nota de motor não decide o #1. Ir 1º e Ir 2º são planos de side, não listas separadas.",
+    "Listas owned: Síntese (Swiss geral), Meta Local (Exosister/Sky Striker: Cosmic/Zaborg no main), Gemini (Domain×3), Zaborg Handtrap, Lock e Break. Arquivos na Personalizada. A nota de motor não decide o #1. Ir 1º e Ir 2º são planos de side, não listas separadas.",
     "",
     ...rankLists(data.versions.filter((version) => version.playable)).map((item) => {
       const version = data.versions.find((entry) => entry.id === item.id);

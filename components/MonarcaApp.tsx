@@ -695,7 +695,7 @@ export function MonarcaApp({
               currentSet={currentSet}
               ownedById={ownedById}
               view={openListId ? "deck" : "index"}
-              hint="Listas: Síntese (Swiss), Gemini (Domain×3), Zaborg HT, Lock, Break. Claude/ChatGPT/Domain/Hate Extra na Personalizada."
+              hint="Listas: Síntese (geral), Meta Local (Exosister/Striker), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada."
               backLabel="Voltar para a lista"
               onVersion={openDeck}
               onBack={backToLists}

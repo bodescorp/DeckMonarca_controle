@@ -2,7 +2,7 @@
 
 Sistema para montar Monarca competitivo com as cartas que você tem: coleção, variações locais, compras, listas de campeonato e contexto para IA.
 
-Linha ativa: Ema Handtrap (Síntese). Em Listas: Síntese, Gemini, Zaborg HT, Lock, Break. Claude/ChatGPT/Domain/Hate Extra estão na Personalizada.
+Linha ativa: Ema Handtrap (Síntese). Em Listas: Síntese, Meta Local (Exosister/Striker), Gemini, Zaborg HT, Lock, Break. Arquivos na Personalizada.
 
 ## O que o app faz
 
